@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.11.0.dev202611291748
+
+Built 2026-11-29 18:12 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/1db37d4e22e700b5651a390d66a185aa3fb13871) (1db37d4e2)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/9a4c9814f48a06f24591ff95cddc42ce73076190) (9a4c9814f)
+
+### Server: no new commits
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/784aa9048c3e...9a4c9814f48a))
+
+- Playback quality: a shorter format line in the audio chain (#3371) ([5469cb9](https://github.com/jrhubott/music-assistant-frontend/commit/5469cb98029116c8ce2455295d332d14827cea37))
+
 ## 2.11.0.dev202611281856
 
 Built 2026-11-28 19:23 UTC from:
