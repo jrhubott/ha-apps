@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.11.0.dev202611302231
+
+Built 2026-11-30 22:58 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/1db37d4e22e700b5651a390d66a185aa3fb13871) (1db37d4e2)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/aaabdb86db9af59d451355e9766dfd0b6ae91ab5) (aaabdb86d)
+
+### Server: no new commits
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/9a4c9814f48a...aaabdb86db9a))
+
+- Pick the right plural form in background task schedule labels (#3372) ([bbdc41f](https://github.com/jrhubott/music-assistant-frontend/commit/bbdc41f97239440d21c9801439233909211faafe))
+
 ## 2.11.0.dev202611291748
 
 Built 2026-11-29 18:12 UTC from:
