@@ -1,5 +1,30 @@
 # Changelog
 
+## 2.11.0.dev202612021049
+
+Built 2026-12-02 11:09 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/1db37d4e22e700b5651a390d66a185aa3fb13871) (1db37d4e2)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/ade2c704484bafe961a6e984326c04f3f2c83792) (ade2c7044)
+
+### Server: no new commits
+
+### Frontend: 13 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/aaabdb86db9a...ade2c704484b))
+
+- Bump marked from 18.2.1 to 18.3.0 (#3377) ([8d70fc5](https://github.com/jrhubott/music-assistant-frontend/commit/8d70fc585f0e0e4fc382bf123ea116116ae92af4))
+- Bump dompurify from 3.4.17 to 3.5.0 (#3381) ([29c46c3](https://github.com/jrhubott/music-assistant-frontend/commit/29c46c3516331e6f0a3ffa28e574314a3ddc7727))
+- Bump @vue/test-utils from 2.5.1 to 2.6.0 (#3382) ([9dbe8a3](https://github.com/jrhubott/music-assistant-frontend/commit/9dbe8a39598a6e9264f6d28aa788149d598d530e))
+- Bump vite from 8.3.8 to 8.4.0 (#3384) ([503b858](https://github.com/jrhubott/music-assistant-frontend/commit/503b85880066e97ba14a8b73c2f8719101685173))
+- Bump typescript-eslint from 8.73.0 to 8.74.0 (#3379) ([53157ce](https://github.com/jrhubott/music-assistant-frontend/commit/53157ce504c93757f4212a673551debc9d6ae8fd))
+- Bump eslint from 10.15.0 to 10.16.0 (#3383) ([cf7214d](https://github.com/jrhubott/music-assistant-frontend/commit/cf7214d3a3ee95c787a38a37a125389dbc370518))
+- Bump @tanstack/vue-form from 1.33.5 to 1.33.6 (#3378) ([c917ed2](https://github.com/jrhubott/music-assistant-frontend/commit/c917ed2fbe40e8b2378e25fe13de4b201f156e45))
+- Bump vue-i18n from 11.4.23 to 11.4.24 (#3386) ([f2a8f31](https://github.com/jrhubott/music-assistant-frontend/commit/f2a8f31808344a994662dabf452bc51ebb0b9c15))
+- Bump lint-staged from 17.6.1 to 17.6.2 (#3385) ([5f4b4d7](https://github.com/jrhubott/music-assistant-frontend/commit/5f4b4d701d43e99be3d617613787a0b76529cb32))
+- Show "Add to the mix" when the queue plays a mix (#3388) ([d718f37](https://github.com/jrhubott/music-assistant-frontend/commit/d718f3790f773fa5e66e0bb4e894e1a85cb7525c))
+- Display disc subtitles in album track headings (#3375) ([d393e9a](https://github.com/jrhubott/music-assistant-frontend/commit/d393e9aa62f6a15b96208e041a8ab64f1de02cc5))
+- Make the header of a player's settings page compact on a phone (#3387) ([8690dca](https://github.com/jrhubott/music-assistant-frontend/commit/8690dcab52c82856f62821f9880bedf09d7b0a11))
+- Make the header of a provider's settings page compact on a phone (#3374) ([614903a](https://github.com/jrhubott/music-assistant-frontend/commit/614903abd5886e3dd8175e6e9f4b59872faada86))
+
 ## 2.11.0.dev202611302231
 
 Built 2026-11-30 22:58 UTC from:
