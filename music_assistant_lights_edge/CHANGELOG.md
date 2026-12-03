@@ -1,5 +1,31 @@
 # Changelog
 
+## 2.11.0.dev202612031321
+
+Built 2026-12-03 13:38 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/1db37d4e22e700b5651a390d66a185aa3fb13871) (1db37d4e2)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/4df6b6e0d3d955d4e165a50358c89791b2204c70) (4df6b6e0d)
+
+### Server: no new commits
+
+### Frontend: 14 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/ade2c704484b...4df6b6e0d3d9))
+
+- Keep every settings form in step with the server the same way (#3405) ([e195090](https://github.com/jrhubott/music-assistant-frontend/commit/e19509049634795d69abd4dec417f1281201deb8))
+- Show the crossfade button as unavailable when the player can not crossfade (#3404) ([92cc73d](https://github.com/jrhubott/music-assistant-frontend/commit/92cc73d2dde9db3b7db5108c56eced1399af5acb))
+- Open Sendspin Sync from the troubleshooter's out of sync step (#3400) ([1b098f8](https://github.com/jrhubott/music-assistant-frontend/commit/1b098f8049e45904c8e47b554753de12e9ab2897))
+- Fix several cramped layouts on phones (#3392) ([73480ed](https://github.com/jrhubott/music-assistant-frontend/commit/73480ed178c21b208dc277e1867ef53d4a53f63b))
+- Fix a false "Unsaved changes" bar and outdated values on settings pages (#3395) ([72cb1b9](https://github.com/jrhubott/music-assistant-frontend/commit/72cb1b9397a959da263429e4b315029d15e5a52c))
+- Set up the provider a provider needs first, and offer what builds on it (#3398) ([6f583f6](https://github.com/jrhubott/music-assistant-frontend/commit/6f583f6ece65c10d2d6f95fcdda82863d54d4dfe))
+- Show a read-only choice without the default marker (#3399) ([082a0ac](https://github.com/jrhubott/music-assistant-frontend/commit/082a0ac35ac264b815f5f5aa05c90cc226fad514))
+- Add the Sendspin Sync page to line up speaker timing (#3277) ([add0831](https://github.com/jrhubott/music-assistant-frontend/commit/add0831f61bb1d5f6b54f15a417e3ee961506f14))
+- Describe a problem in your own words in the troubleshooter (#3397) ([763a781](https://github.com/jrhubott/music-assistant-frontend/commit/763a7814b9c2f3e9f62a808ef439912bd436e8bd))
+- Troubleshoot players, music sources and plugins from the settings (#3394) ([511d35e](https://github.com/jrhubott/music-assistant-frontend/commit/511d35ee400f65815dd682e1cfd2f06aaca93deb))
+- Match the reconnect footer icon to its caption in dark mode (#3390) ([53f889a](https://github.com/jrhubott/music-assistant-frontend/commit/53f889ab98a61067454836bb422860d7f29d7aa0))
+- Ask before running destructive settings actions (#3391) ([f02d67a](https://github.com/jrhubott/music-assistant-frontend/commit/f02d67acb9adaf8af6a0ffcde4124c0e71524b2c))
+- Lokalise translations update (#3376) ([0173ab3](https://github.com/jrhubott/music-assistant-frontend/commit/0173ab3ff399f2825231f5c7c3859c1712d133e0))
+- Add a troubleshooter for playback problems to a player's settings (#3389) ([0439345](https://github.com/jrhubott/music-assistant-frontend/commit/043934510af28b8e7fec7fb021fc642430e2726e))
+
 ## 2.11.0.dev202612021049
 
 Built 2026-12-02 11:09 UTC from:
