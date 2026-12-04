@@ -1,5 +1,58 @@
 # Changelog
 
+## 2.11.0.dev202612040835
+
+Built 2026-12-04 09:01 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/1db37d4e22e700b5651a390d66a185aa3fb13871) (1db37d4e2)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/ded1077e655acf4f9d4788764d37b51ee23230f7) (ded1077e6)
+
+### Server: no new commits
+
+### Frontend: 85 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/4df6b6e0d3d9...ded1077e655a))
+
+- Show links in the credits of a community provider (#3408) ([e72c947](https://github.com/jrhubott/music-assistant-frontend/commit/e72c94794ae132e6cadeb9c400b1dc1ef3c1f8ef))
+- Show a podcast's episode count from the server (#3373) ([057bdf2](https://github.com/jrhubott/music-assistant-frontend/commit/057bdf2fcb3e1120d75ca0f532f093d587e6baa8))
+- Fix the new sync group dialog hiding speakers depending on which one is picked first (#3403) ([07d3b83](https://github.com/jrhubott/music-assistant-frontend/commit/07d3b83e86b9b1bcdd35968ecfb66f89a96cfa6a))
+- Show the automatic volume normalization by its new name (#3490) ([b53bf51](https://github.com/jrhubott/music-assistant-frontend/commit/b53bf51489cef9d42255531bab9ebeda055b28f3))
+- Lock the weekday checkboxes while a task schedule is saving (#3483) ([06e577c](https://github.com/jrhubott/music-assistant-frontend/commit/06e577c5ad9985ded0cd989aae261c5b8cf3012d))
+- Stop a long-press on a list row from also opening the row (#3485) ([a4fe1e7](https://github.com/jrhubott/music-assistant-frontend/commit/a4fe1e7666f35910bd2dfa3935c784b6e05ed2f0))
+- Show long player names as far as they fit (#3486) ([62ae113](https://github.com/jrhubott/music-assistant-frontend/commit/62ae1131ec8a68ec327a2c5f8f95443c582a2792))
+- Select a playlist track by clicking its row in selection mode (#3488) ([c474e34](https://github.com/jrhubott/music-assistant-frontend/commit/c474e34c3f34802979045fd9412094a304ae7b94))
+- Remove unused stubs from the player settings test (#3489) ([f9a37fb](https://github.com/jrhubott/music-assistant-frontend/commit/f9a37fb0f7c012f7a6a92f48d1f72a270415e2e0))
+- Remove sidebar icon size rules that never apply (#3487) ([1d821c0](https://github.com/jrhubott/music-assistant-frontend/commit/1d821c054ced92568e54bebfef6ce20dc4764bd8))
+- Line up the detail page back button with the menu button (#3484) ([4c4a307](https://github.com/jrhubott/music-assistant-frontend/commit/4c4a307c9cb92b797dcd2583ac00ef3205e037c7))
+- Lay out the party screen with utility classes (#3482) ([01739ca](https://github.com/jrhubott/music-assistant-frontend/commit/01739ca7f10e1a9e1a9588734b4b737753ed8f63))
+- Make the Import playlist source checkboxes work again (#3479) ([1974cc7](https://github.com/jrhubott/music-assistant-frontend/commit/1974cc7dc843b5db5274c0329d535b57a6658de4))
+- Make the label on warning buttons easier to read (#3478) ([7a48156](https://github.com/jrhubott/music-assistant-frontend/commit/7a4815623c98f8fc499e95acab934da6608b4cba))
+- Use the warning colour for warning messages (#3477) ([b322123](https://github.com/jrhubott/music-assistant-frontend/commit/b322123b87ef8cc64f112f59214dd996244a6114))
+- Guest role details and dashboards no longer offer what a guest can't do (#3475) ([fdd5fca](https://github.com/jrhubott/music-assistant-frontend/commit/fdd5fca8f3bc6294a23e67594c0a6172b2c49f78))
+- Show the page you are on at the end of the breadcrumb trail (#3472) ([3e24a18](https://github.com/jrhubott/music-assistant-frontend/commit/3e24a1893ef2984666bdf0e5698379e809c9143d))
+- Keep toasts above the player bar and navigation on phones and tablets (#3459) ([e274e8f](https://github.com/jrhubott/music-assistant-frontend/commit/e274e8f0a7b301bd0e6a72463384bdcb8662754c))
+- Let the disabled player banner fit on a phone (#3465) ([aa65f1f](https://github.com/jrhubott/music-assistant-frontend/commit/aa65f1f80c58363c507721808d010a7670d93769))
+- Fix the failing overflow menu test on main (#3476) ([15ed6e1](https://github.com/jrhubott/music-assistant-frontend/commit/15ed6e1a6e1a4e1d057460a5cb72328a16e1ec5d))
+- Keep track titles and artists visible while selecting items (#3461) ([cda9a23](https://github.com/jrhubott/music-assistant-frontend/commit/cda9a230fefeb60d0499140ca8cc6a4e1e87e0a4))
+- Line up the Artists and Genres labels in the main menu (#3469) ([f2b00ee](https://github.com/jrhubott/music-assistant-frontend/commit/f2b00eea0552e19f43a90702c3eb8a22ad66b55d))
+- Keep menus and popovers off the screen edge (#3470) ([1d8bfe9](https://github.com/jrhubott/music-assistant-frontend/commit/1d8bfe9988ef20405211c666aa7d10769d660807))
+- Say where a problem report about a community provider goes (#3474) ([34a37d2](https://github.com/jrhubott/music-assistant-frontend/commit/34a37d26fd2e040432dd7e4da60dadafc635de86))
+- Keep the search Sources picker in view on a phone (#3473) ([c28fc9c](https://github.com/jrhubott/music-assistant-frontend/commit/c28fc9c423091b1028a936ca89676b912fc8f837))
+- Keep the kind of player with its dot in the player header (#3452) ([0a67a27](https://github.com/jrhubott/music-assistant-frontend/commit/0a67a273e6d5437c083093385a1a3f7f0305aeb7))
+- Line up the end of every control in settings forms (#3449) ([d21646b](https://github.com/jrhubott/music-assistant-frontend/commit/d21646b2bf4328132a31c4faf7ca48534cb93906))
+- Use pill tabs for users and audiobooks (#3471) ([0a3d66f](https://github.com/jrhubott/music-assistant-frontend/commit/0a3d66f97f6e05bfe1fbda609dd42eda49642bad))
+- Left-align the help text in the Import playlist dialog on phones (#3457) ([cd5a453](https://github.com/jrhubott/music-assistant-frontend/commit/cd5a453f2d4dbd538aa2be83165944fbc1f57293))
+- Show where other versions come from in their subtitle on a phone (#3460) ([875fa92](https://github.com/jrhubott/music-assistant-frontend/commit/875fa920ada80e8725be842cc7c14cbd2cf4e509))
+- Fit the failed tracks list on a phone (#3458) ([9cf0847](https://github.com/jrhubott/music-assistant-frontend/commit/9cf0847b1879f05908e15023713646e6fc66429a))
+- Keep the party screen clear of the player bar and top bar on a phone (#3462) ([5e4689a](https://github.com/jrhubott/music-assistant-frontend/commit/5e4689a16fdfa89632a959d03d040daa49ace850))
+- Give the Discover warning banners the page width on a phone (#3463) ([ef118ce](https://github.com/jrhubott/music-assistant-frontend/commit/ef118ce316905a775b73ab8e4b44c06edace12b2))
+- Let the audiobook chapter list fit the queue on a short phone (#3464) ([9735c1b](https://github.com/jrhubott/music-assistant-frontend/commit/9735c1b585676e6ca0f575a0000f829b42b89055))
+- Keep settings text readable beside its button on a phone (#3466) ([51d89a1](https://github.com/jrhubott/music-assistant-frontend/commit/51d89a17f6a3360255462222346aef5fa6a6033e))
+- Give output protocol settings the full width on a phone (#3468) ([d6989d7](https://github.com/jrhubott/music-assistant-frontend/commit/d6989d77f011bf6abdc4abc0a03d252f4ec57640))
+- Keep the item count visible next to long list titles (#3467) ([9fc0ed1](https://github.com/jrhubott/music-assistant-frontend/commit/9fc0ed13d732dffc8302c90d7a63a3ed85b2f84f))
+- Keep the Statistics back arrow beside the title on a small phone (#3453) ([fee8e69](https://github.com/jrhubott/music-assistant-frontend/commit/fee8e6936b9a8347d243be75ca1e382d82f284a5))
+- Stack the party and quiz confirm buttons on a phone like other dialogs (#3455) ([24378fa](https://github.com/jrhubott/music-assistant-frontend/commit/24378fa5ecb43d3e3d02924d4f61a13c24c2130d))
+- Wrap the sign-in footer evenly on a small phone (#3454) ([48f9a21](https://github.com/jrhubott/music-assistant-frontend/commit/48f9a2127444af4dc65603c53f7af368acda44e4))
+- …and more, see the compare link
+
 ## 2.11.0.dev202612031321
 
 Built 2026-12-03 13:38 UTC from:
