@@ -1,5 +1,58 @@
 # Changelog
 
+## 2.11.0.dev202612060031
+
+Built 2026-12-06 00:49 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/371139aec9ed5c4de4f7a957c11c4e2bcd1def6b) (371139aec)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/ded1077e655acf4f9d4788764d37b51ee23230f7) (ded1077e6)
+
+### Server: at least 243 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/1db37d4e22e7...371139aec9ed))
+
+- Play each Spotify track in its own Soloist run (#8622) ([4035c57](https://github.com/jrhubott/music-assistant-server/commit/4035c575d8102861a31e1d012c639f0676901cb4))
+- Make what clicking an item does a personal setting (#8635) ([6dca42e](https://github.com/jrhubott/music-assistant-server/commit/6dca42ea2c1d1145d72373a012113debc4ad8753))
+- Remove the unused lyrics parameter of the TIDAL track parser (#8641) ([695d24e](https://github.com/jrhubott/music-assistant-server/commit/695d24e29df31c236223779cdca09904cd65821c))
+- Don't count the saved power and mute of a squeezelite player as a user setting (#8640) ([46c1174](https://github.com/jrhubott/music-assistant-server/commit/46c11745bcb9daef7e0f6481e4c5b1d4fc490cac))
+- Add a README for the WiiM provider (#8642) ([c3c2fe3](https://github.com/jrhubott/music-assistant-server/commit/c3c2fe37e7d73cfe7ff7c5569de2070b90b956ed))
+- Make the streams README easier to read (#8638) ([83940fd](https://github.com/jrhubott/music-assistant-server/commit/83940fda653fcedf04e885a38db41f5b253f6d76))
+- Fix center and rear channels of Sendspin line-ins with 3 or 4 channels (#8547) ([1c64474](https://github.com/jrhubott/music-assistant-server/commit/1c644745704e7a07a8d4802a582b80a961413867))
+- Check a stream request for a queue in one shared step (#8631) ([a602b16](https://github.com/jrhubott/music-assistant-server/commit/a602b163c95e993ba43e4966970bf4351e2abcd3))
+- Squeezelite: offer the mute to Music Assistant again and keep it (#8528) ([9035c54](https://github.com/jrhubott/music-assistant-server/commit/9035c54a55afcff6dfd7c7271ffd7c085281e5d6))
+- Use the saved streaming mode of an AirPlay speaker whose AirPlay 2 record arrives late (#8284) ([2e9d0e5](https://github.com/jrhubott/music-assistant-server/commit/2e9d0e5275dca8db8e18609259ba6c2ec4b8c44b))
+- TIDAL: Switch getting lyrics to TIDAL's official OpenAPI (#8594) ([f6c37aa](https://github.com/jrhubott/music-assistant-server/commit/f6c37aada44083cd0d3fa260024a23613561c1b6))
+- Reach an artist's older releases on Deezer by scrolling past the newest 100 (#8634) ([1961613](https://github.com/jrhubott/music-assistant-server/commit/1961613a8c9a1e6f9491e17e27d68431e57ce014))
+- Give the list of kept streams its own file and names that fit (#8616) ([e3e4a33](https://github.com/jrhubott/music-assistant-server/commit/e3e4a33d0e948d45638dce19d696561740c6d8b8))
+- Share the crossfade size and mode rules between the two queue streams (#8628) ([ee95169](https://github.com/jrhubott/music-assistant-server/commit/ee9516925f62571451f7517f982b65f0cc0f0ea1))
+- Move the radio station code into its own file (#8623) ([30e10d0](https://github.com/jrhubott/music-assistant-server/commit/30e10d00a2a999b7020da73b4124dab706d11ae4))
+- One rule for crossfading a single track, for every player (#8624) ([5c5d244](https://github.com/jrhubott/music-assistant-server/commit/5c5d24478fb700ef7becce2452f933bb11acea2b))
+- Move the choice of which copy of a track plays into its own file (#8614) ([ff484e2](https://github.com/jrhubott/music-assistant-server/commit/ff484e23d42b1b939c4d251d74a5c631449d4520))
+- Fix crossfades ending up shorter than set on players that get one continuous stream (#8603) ([34eb3e5](https://github.com/jrhubott/music-assistant-server/commit/34eb3e5f76a5c1f188668c4c207224767427722d))
+- Keep the numbers that pace a stream together in one place (#8602) ([40643ad](https://github.com/jrhubott/music-assistant-server/commit/40643adf302724274bdeb8279bc6629574873a58))
+- Alexa: send the player id and track timing to the skill (#8252) ([424b0b8](https://github.com/jrhubott/music-assistant-server/commit/424b0b8a8e8b467f15f481ed3cd7673a6420532d))
+- Clear stale Chromecast playback after reconnect (#8590) ([63af14c](https://github.com/jrhubott/music-assistant-server/commit/63af14c139c31b58b2da277101ef3d6f38512682))
+- Make the radio title timing test independent of how fast it runs (#8633) ([b08af3d](https://github.com/jrhubott/music-assistant-server/commit/b08af3d1a545f6fe0c31999f25cb586f2e0d063a))
+- Crossfade the first songs from Spotify and YouTube Music on Sendspin players (#8596) ([2e98b97](https://github.com/jrhubott/music-assistant-server/commit/2e98b9716b0060d8ec2bbdbf36f9d2f360e4ace4))
+- ⬆️ Update music-assistant-frontend to 2.17.391 (#8630) ([4ff0228](https://github.com/jrhubott/music-assistant-server/commit/4ff02283a605390bec949803ce6ad733af8617a6))
+- Stop offering Sendspin on a Cast speaker that can't start it (#8585) ([8d7b9d2](https://github.com/jrhubott/music-assistant-server/commit/8d7b9d28180e8f758086d638395facfbb7f4734c))
+- Keep a fixed group playing while one of its speakers plays an announcement (#8592) ([42f85e3](https://github.com/jrhubott/music-assistant-server/commit/42f85e336b807d9418b2c291b63a675fbe7c2807))
+- Bump `aiosendspin` to 12.1.1 to stop losing a sample when audio is resent (#8503) ([17575bb](https://github.com/jrhubott/music-assistant-server/commit/17575bbcf71735358da741cb5b2856ad0061db16))
+- Show the current image of library items in recently played lists (#8588) ([7376f4d](https://github.com/jrhubott/music-assistant-server/commit/7376f4d5da773043f0cd635ffba7b7c73b420369))
+- Faster playlist migration with Prefer local: skip streaming searches for songs found locally (#8612) ([9818c9b](https://github.com/jrhubott/music-assistant-server/commit/9818c9bdd6ecfdf714e903c68909f6c65b4fa3ea))
+- Keep a used-up proxy budget from holding back a provider's other requests (#8606) ([a373175](https://github.com/jrhubott/music-assistant-server/commit/a373175d6a4c7694e58b65f286692363be792b27))
+- Follow the volume and playback of an Apple HomeView (#8593) ([0b073a0](https://github.com/jrhubott/music-assistant-server/commit/0b073a04d8e19e4fd565b8b53f3ee9500680bb72))
+- Mask decryption keys and cookies in ffmpeg's verbose log lines (#8619) ([3105ac4](https://github.com/jrhubott/music-assistant-server/commit/3105ac4bfeab59d2fd20e16829a5206aa548f345))
+- Find the next playlist song from an album saved without an artist (#8548) ([41ccd77](https://github.com/jrhubott/music-assistant-server/commit/41ccd77ff5955fe4416b588858d6e603e9a01a07))
+- Explain the stream pacing and the other usage policy guards in the streams README (#8620) ([5de8ee1](https://github.com/jrhubott/music-assistant-server/commit/5de8ee1a9cce960c01a46d82cf9c3d00bf7467d1))
+- Wake Bot-MArley's gate on pushes (#8621) ([fb2da0f](https://github.com/jrhubott/music-assistant-server/commit/fb2da0fdaa94d75db5d57398e1a0259275210b63))
+- Fix some radio stations, like BBC from TuneIn, stopping after a few minutes (#8575) ([7f72abb](https://github.com/jrhubott/music-assistant-server/commit/7f72abb9247f3220d5f4ababb4e73df2ee3b609b))
+- Show the current cover when a provider changes an album or track image (#8617) ([add4f45](https://github.com/jrhubott/music-assistant-server/commit/add4f45861805387d0275099144c9169b96a9043))
+- Add tests for a live source that plays as a queue item (#8604) ([8dcd8f4](https://github.com/jrhubott/music-assistant-server/commit/8dcd8f4aee18999f931bb99668b23e6f85cd0e1a))
+- Show the title of a radio stream when the listener hears it (#8527) ([bfcbf98](https://github.com/jrhubott/music-assistant-server/commit/bfcbf9827dc54ebab29b1dfcf3c5dd1dc81447bb))
+- Tell clients when the server CPU is unsupported (#8600) ([54dec31](https://github.com/jrhubott/music-assistant-server/commit/54dec313046ce8fadde2ac435d9650954721285c))
+- …and more, see the compare link
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612040835
 
 Built 2026-12-04 09:01 UTC from:
