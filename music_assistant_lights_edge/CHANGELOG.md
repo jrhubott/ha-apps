@@ -1,5 +1,58 @@
 # Changelog
 
+## 2.11.0.dev202612061706
+
+Built 2026-12-06 17:32 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/3a843912ecc55da52cd03e0c3cd11bb845e8c734) (3a843912e)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/ded1077e655acf4f9d4788764d37b51ee23230f7) (ded1077e6)
+
+### Server: 59 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/371139aec9ed...3a843912ecc5))
+
+- Make two sentences in the streams README exact (#8684) ([028b41b](https://github.com/jrhubott/music-assistant-server/commit/028b41b20242445b268470a131c8f4f76ea291a0))
+- Resume a single AirPlay speaker by itself when its stream drops (#8053) ([7af83bb](https://github.com/jrhubott/music-assistant-server/commit/7af83bbcf8b7fe9940452aee7f561adace00b23a))
+- Cover repeat one in the streams tests (#8683) ([8cc1e6d](https://github.com/jrhubott/music-assistant-server/commit/8cc1e6d8d7d4bc21aa25ceefc3d05edd1f04ba30))
+- Bump astral-sh/setup-uv from 10.4.0 to 10.4.2 (#8608) ([c159f3e](https://github.com/jrhubott/music-assistant-server/commit/c159f3e9982a6f430228b17a8a5ee9f9764c4ac1))
+- Route Tidal catalog lookups through the Music Assistant proxy (switched off) (#8679) ([84f2aee](https://github.com/jrhubott/music-assistant-server/commit/84f2aeefc2631a4d269c24a038f77e4eb5789035))
+- Release Spotify Connect when a speaker that streams over HLS is stopped (#8677) ([e8e3f47](https://github.com/jrhubott/music-assistant-server/commit/e8e3f47919af04bf0e7968a768625119694c6a81))
+- Let Home Assistant browse music as the person using it (#8680) ([b30a27c](https://github.com/jrhubott/music-assistant-server/commit/b30a27c26eca1568f80d347a1a2e4f579a932589))
+- squeezelite: show the current title and cover of a live stream on the player (#7941) ([60d6632](https://github.com/jrhubott/music-assistant-server/commit/60d66328a67390d7a9c0d0e4e3309c9843b86db0))
+- Route TuneIn searches and station details through the Music Assistant proxy (switched off) (#8678) ([4ee4005](https://github.com/jrhubott/music-assistant-server/commit/4ee4005b74a854e2b950aa6e69e3abc4dec86168))
+- Send squeezelite players set to mono, left or right one channel in a group (#8660) ([0540b00](https://github.com/jrhubott/music-assistant-server/commit/0540b00d4a38cb109ec586ffd9570c62294a0098))
+- Bump chardet from 7.6.0 to 7.7.0 (#8611) ([4d172f8](https://github.com/jrhubott/music-assistant-server/commit/4d172f8451645b992d3231dac0639b67940fd489))
+- Bump alexapy from 1.37.0 to 1.40.0 (#8609) ([0341466](https://github.com/jrhubott/music-assistant-server/commit/0341466d27b493f199734966537445bbc08cd8c2))
+- Keep a sync group from pulling speakers back after its leader switches to TV (#8290) ([f3d5323](https://github.com/jrhubott/music-assistant-server/commit/f3d5323ab0703fdcad9f0942878dd1133173f89e))
+- Add a party mode to Hue and LIFX Lights Sync (#8288) ([83f9909](https://github.com/jrhubott/music-assistant-server/commit/83f99093acdf5a8f094864ae7f45601819d6973f))
+- Fix group tests that sometimes failed to start playing (#8675) ([193d1e4](https://github.com/jrhubott/music-assistant-server/commit/193d1e42c3bac2bdf5886d464e85c48aba958f6f))
+- Pace live sources before ffmpeg, so a Spotify Connect skip plays sooner (#8537) ([25274d3](https://github.com/jrhubott/music-assistant-server/commit/25274d3aeffd0a64a02767dc4ecf50f3b4fef50c))
+- Share the ffmpeg check and the encoder bypass of the stream tests (#8674) ([d9a5be1](https://github.com/jrhubott/music-assistant-server/commit/d9a5be18dcf735cde08ef1b8eea8759e837b55c0))
+- Split the stream of a queue item into small steps (#8671) ([23b3d75](https://github.com/jrhubott/music-assistant-server/commit/23b3d75111b84d1c908cc3ba6264ce02d2b9aaf3))
+- Let the provider proxy answer MusicBrainz lookups in one go (#8659) ([38156e8](https://github.com/jrhubott/music-assistant-server/commit/38156e8eb3af4b53f0f97fd3df625e38aa014a2b))
+- Prepare the stream of a queue item in one step (#8654) ([93527a0](https://github.com/jrhubott/music-assistant-server/commit/93527a0bed14a41cd1ab3d9da92d079628fc7728))
+- Route Internet Archive and Phish.in lookups through the Music Assistant proxy (switched off) (#8673) ([a6cfeb7](https://github.com/jrhubott/music-assistant-server/commit/a6cfeb7ef0b3320bc5ae13b0b089baabbf7a0789))
+- Route RadioBrowser lookups through the Music Assistant proxy (switched off) (#8670) ([9fc5887](https://github.com/jrhubott/music-assistant-server/commit/9fc5887f07e848291202aed9a7525a0ebceeeb1f))
+- Yield to the event loop while listing podcast feed episodes (#8672) ([0fdc679](https://github.com/jrhubott/music-assistant-server/commit/0fdc6797b677c6a7c1b13930a3d041f29daa7b6f))
+- Route Last.fm recommendation lookups through the Music Assistant proxy (switched off) (#8669) ([d484a9c](https://github.com/jrhubott/music-assistant-server/commit/d484a9cda3e2ccd377fdc4635d2e2032ac4005e9))
+- Align the VRT MAX tracklist with the audio that is served (#8625) ([8927847](https://github.com/jrhubott/music-assistant-server/commit/892784742f0f6720d46bd2e191ce2f32868d0543))
+- Share the stream test helpers instead of importing them from other tests (#8668) ([f57572b](https://github.com/jrhubott/music-assistant-server/commit/f57572b6669b8d1504b0e0eb6ea1a4d343fedbaf))
+- Route TheAudioDB lookups through the Music Assistant proxy (switched off) (#8667) ([cc457c4](https://github.com/jrhubott/music-assistant-server/commit/cc457c46348a6d2a99dd9728b3e8efdee2e6dd96))
+- Find a VRT MAX station by the names other directories use (#8627) ([7901d87](https://github.com/jrhubott/music-assistant-server/commit/7901d87bd5434c10662f4b332d868f558b91a655))
+- Add iHeartRadio playlists (#8282) ([b4e92cd](https://github.com/jrhubott/music-assistant-server/commit/b4e92cdd9161ca7ccdd445c106d899f147b6ef98))
+- Show the fallback cover when an image's source is not loaded (#8613) ([d592ecb](https://github.com/jrhubott/music-assistant-server/commit/d592ecbf8013f4775c82635963acc9e5a3d98b59))
+- Update the Hue Entertainment library to 0.6.1 (#8657) ([3a82d85](https://github.com/jrhubott/music-assistant-server/commit/3a82d8591a5e4dfefee3ef8282533b1a0472b1c0))
+- Ignore playback buttons during announcements (#8643) ([b76b352](https://github.com/jrhubott/music-assistant-server/commit/b76b352ccd0b82e77e68f1f7f3f679112a543372))
+- Serve the VRT MAX station logos at a rendition instead of full size (#8626) ([e397f62](https://github.com/jrhubott/music-assistant-server/commit/e397f620697b198f88eb5ca6f52e62cac5587439))
+- Select and release a live source in one place for every player (#8615) ([f0c9787](https://github.com/jrhubott/music-assistant-server/commit/f0c978770c95433b0282704a131aa81bdaafc726))
+- ⬆️ Update music-assistant-models to 1.1.259 (#8661) ([460ae8c](https://github.com/jrhubott/music-assistant-server/commit/460ae8cf3cc0723032761b05a6723246dc69054d))
+- Only offer players that play audio in the player troubleshooter (#8664) ([2ddab9b](https://github.com/jrhubott/music-assistant-server/commit/2ddab9b6bf9a982a7872407c4889ce6ece5a9f08))
+- Resolve the playback owner of a player in one place (#8591) ([fa91699](https://github.com/jrhubott/music-assistant-server/commit/fa91699cdcec631ae93f3e2c25105030fe319e80))
+- Update airplay-cli to v0.5.23 (#8656) ([2dd93df](https://github.com/jrhubott/music-assistant-server/commit/2dd93df437005890e8ecefb970a108dc32260644))
+- Describe Plex by what it plays: music, audiobooks and podcasts (#8662) ([5964735](https://github.com/jrhubott/music-assistant-server/commit/59647355965b5dac3308c26be94151bb74c731f1))
+- Spotify lookups the proxy answers no longer wait their turn (#8646) ([8a3992e](https://github.com/jrhubott/music-assistant-server/commit/8a3992e701fe6abc35885afbd4a2f0d3c5be08d1))
+- …and more, see the compare link
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612060031
 
 Built 2026-12-06 00:49 UTC from:
