@@ -1,5 +1,42 @@
 # Changelog
 
+## 2.11.0.dev202612072151
+
+Built 2026-12-07 22:12 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/39058f658c0fe7314d2c5476cabf35a8f0428a77) (39058f658)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/ded1077e655acf4f9d4788764d37b51ee23230f7) (ded1077e6)
+
+### Server: 25 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/1c3cbe12d436...39058f658c0f))
+
+- Show each audiobook once when searching the library (#8748) ([c7e8a96](https://github.com/jrhubott/music-assistant-server/commit/c7e8a96451750614357bafc1b37612dcf7549e6c))
+- Keep syncing an Apple Music library when one page keeps timing out (#8746) ([8b98609](https://github.com/jrhubott/music-assistant-server/commit/8b98609584bff8e6cd2bf6be5c8a355e72f82902))
+- Bump `aiosendspin` to 13.0.0 and retune Hue, LIFX and WLED Lights Sync (#8740) ([416bc18](https://github.com/jrhubott/music-assistant-server/commit/416bc18e10f1d69d19595c00a409edcd96c93bbd))
+- Raumfeld: default a room to FLAC instead of uncompressed WAV (#8736) ([65facb0](https://github.com/jrhubott/music-assistant-server/commit/65facb026e54888ad21542ed78d1b989a6895017))
+- Local files: work out a missing album artist from the album's own tracks (#8720) ([05ad77a](https://github.com/jrhubott/music-assistant-server/commit/05ad77aa5f83fe20e6c6bdbc36311a39e5d5f127))
+- Stop retrying an unreachable AirPlay speaker without end (#8737) ([0cf9f6f](https://github.com/jrhubott/music-assistant-server/commit/0cf9f6fa73a1dcdb76b209cbfa887d90a80134c8))
+- Update FFmpeg to 9.0.3 (#8738) ([495a3a3](https://github.com/jrhubott/music-assistant-server/commit/495a3a3831fefe729c25eb34d3f9e9e9740de1f3))
+- Start an AirPlay group without the speakers that fail to connect (#7970) ([abe7bc9](https://github.com/jrhubott/music-assistant-server/commit/abe7bc9378f3fac4e766f24da4351f73a3508aa0))
+- Tidy up small repeats in the stream routes (#8735) ([f14b160](https://github.com/jrhubott/music-assistant-server/commit/f14b16060049506393917ed9c9b5a09c45f49e82))
+- Tidy up how the server hands raw audio to AirPlay, Sendspin and Snapcast (#8734) ([2370b01](https://github.com/jrhubott/music-assistant-server/commit/2370b0116371676dcf6759c628047f41eadba49f))
+- Check in one place whether a live source stream is still the one playing (#8733) ([99786ad](https://github.com/jrhubott/music-assistant-server/commit/99786ad2b51c8cffccc773030af26152e1d7262d))
+- Tidy up the streams code and its tests (#8732) ([0027e23](https://github.com/jrhubott/music-assistant-server/commit/0027e2367ae7f751ddc1abbd082bfa500b870804))
+- Move the code for live sources on a player into its own file (#8730) ([0221160](https://github.com/jrhubott/music-assistant-server/commit/0221160ff4a2c668cd3746c90527880883b30ef3))
+- Give the bookkeeping of open stream requests its own file (#8729) ([b527d63](https://github.com/jrhubott/music-assistant-server/commit/b527d634cbd3b9e0fe46041529dd63f81e820958))
+- Fix AcoustID's minimum match score being saved as 1.0 (#8665) ([29a1f3c](https://github.com/jrhubott/music-assistant-server/commit/29a1f3c7ad86feb94026f79f8930123fd1372c4c))
+- Bring the streams documentation up to date (#8731) ([4a0e0ee](https://github.com/jrhubott/music-assistant-server/commit/4a0e0eecd6cda47b2f6211ca48e54d6610b3f997))
+- ⬆️ Update music-assistant-models to 1.1.260 (#8728) ([ef735a6](https://github.com/jrhubott/music-assistant-server/commit/ef735a6a4e39f85c342ec1e4235e009e9fd79b24))
+- ⬆️ Update music-assistant-frontend to 2.17.393 (#8727) ([61ab3cb](https://github.com/jrhubott/music-assistant-server/commit/61ab3cb6f42759eabd17b2d6e0483811d08ea280))
+- Tidy up the single-track stream code (#8716) ([3b63d0d](https://github.com/jrhubott/music-assistant-server/commit/3b63d0d8ce17d754c64bad584962939967ee9789))
+- End a continuous or live source stream cleanly when its encode fails (#8706) ([884a07b](https://github.com/jrhubott/music-assistant-server/commit/884a07b26d17a9450904b06173dc110338a37ed1))
+- Add tests for three recent player fixes (#8726) ([d30d79c](https://github.com/jrhubott/music-assistant-server/commit/d30d79c76eea516f08b10cd7db6d28add25e6f47))
+- Make the streaming tests check the real crossfade (#8725) ([5405c86](https://github.com/jrhubott/music-assistant-server/commit/5405c86606373a02517c1a3c6a3e327b8ea492c8))
+- Report crossfaded tracks to Qobuz, Deezer and Yandex Music only when they play (#8723) ([44ac5fb](https://github.com/jrhubott/music-assistant-server/commit/44ac5fb44126c061cbc0a6e2d2dceb51d25fd7e0))
+- Steadier radio titles when a station repeats its title or reconnects (#8722) ([96d7b90](https://github.com/jrhubott/music-assistant-server/commit/96d7b9056a2dd0cde0d52283b11ea75f05251f26))
+- Move Spotify Connect playback to the player that selects it, at its position (#8690) ([0fdf3de](https://github.com/jrhubott/music-assistant-server/commit/0fdf3de6379c60210a2ab68944f91950324b5026))
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612070047
 
 Built 2026-12-07 01:11 UTC from:
