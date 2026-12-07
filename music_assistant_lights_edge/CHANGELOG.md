@@ -1,5 +1,58 @@
 # Changelog
 
+## 2.11.0.dev202612070047
+
+Built 2026-12-07 01:11 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/1c3cbe12d436bc6568505dbd7d5183ed9337c396) (1c3cbe12d)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/ded1077e655acf4f9d4788764d37b51ee23230f7) (ded1077e6)
+
+### Server: 42 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/3a843912ecc5...1c3cbe12d436))
+
+- Add Vivid colors and Color hop options to Hue Party Auto ([4ce8339](https://github.com/jrhubott/music-assistant-server/commit/4ce833950fc32012a6114c886a02de870419baf7))
+- Keep LinkPlay speakers playing in a group that uses AirPlay (#8718) ([a075021](https://github.com/jrhubott/music-assistant-server/commit/a075021d4a3cc5235bc0ed0a3622e2c1a3f06950))
+- A wrong ISRC or MusicBrainz id in a file's tags no longer mixes up tracks and artists (#8704) ([31214d1](https://github.com/jrhubott/music-assistant-server/commit/31214d10f567a97891e13bc78f850a288b55c44c))
+- Keep Internet Archive lookups on the Music Assistant proxy after a download error (switched off) (#8719) ([c7e362a](https://github.com/jrhubott/music-assistant-server/commit/c7e362a3635dcb84a9248b6bc16f314061593c16))
+- Pace RadioBrowser requests (#8717) ([cf1206e](https://github.com/jrhubott/music-assistant-server/commit/cf1206ed441b58770e70dd75186e60ad1d8e1df2))
+- Write each remaining crossfade rule once (#8707) ([048f77f](https://github.com/jrhubott/music-assistant-server/commit/048f77f205500454f76b64972c471d58432938e9))
+- Warn only once about a Sonos speaker that keeps running out of audio (#8709) ([dd32bb8](https://github.com/jrhubott/music-assistant-server/commit/dd32bb80f75724406e8eb11f5bf2fbf5e41f1a0e))
+- Move the choice how a queue item goes out into its own file (#8708) ([1a554e4](https://github.com/jrhubott/music-assistant-server/commit/1a554e4e2af69d25f1613051f9805c412e865a2b))
+- Clean up the old way live sources like Spotify Connect played from the queue (#8698) ([2c8bc0b](https://github.com/jrhubott/music-assistant-server/commit/2c8bc0b8b6cfef0e111d37a78461ddd28a55c0b3))
+- Split the continuous stream of a queue into small steps (#8703) ([c1699d4](https://github.com/jrhubott/music-assistant-server/commit/c1699d4ea1d780fb0bb2519c7e8cc8aab5a02c49))
+- Show the right play time for radio on Sonos speakers (#8712) ([33334c6](https://github.com/jrhubott/music-assistant-server/commit/33334c6c0715ef35c1115ae8d500b1d79a5cdd53))
+- Remove unused code from audio streaming (#8696) ([59fb84d](https://github.com/jrhubott/music-assistant-server/commit/59fb84da2ab9456b64ce24ef6d0c1642673216b3))
+- Make the playback owner lookup a public players method (#8714) ([0c92e02](https://github.com/jrhubott/music-assistant-server/commit/0c92e020b4c0794494ab45b9576a2e53f0e5c554))
+- Bump torchaudio from 2.11.0 to 2.11.1 (#7444) ([e6c1bbb](https://github.com/jrhubott/music-assistant-server/commit/e6c1bbba80b692f0b3b72dac9869c3a1d3f52926))
+- Pace Phish.in requests and let background lookups wait out a used-up proxy budget (#8715) ([e5558f8](https://github.com/jrhubott/music-assistant-server/commit/e5558f8a0058be6ecaa3de51034be127476e36eb))
+- Retry provider loads after a connection failure without a traceback (#6567) ([016a83f](https://github.com/jrhubott/music-assistant-server/commit/016a83fa074edb4570dec36cdd043cb6d682516f))
+- Keep all user accounts when the login database can't be read at startup (#8713) ([6906439](https://github.com/jrhubott/music-assistant-server/commit/69064391a362b9f66f58d663e015d940c8438ec1))
+- Report an external streaming session on a WiiM as the active source (#8233) ([c9d403a](https://github.com/jrhubott/music-assistant-server/commit/c9d403a39195ff44c0ceb54156a828be1d4eb4d5))
+- Skip tracks with the Bose SoundTouch remote while Music Assistant plays (#8469) ([2f60b97](https://github.com/jrhubott/music-assistant-server/commit/2f60b9746c1e49b204a02029fffe1bb53af76cc1))
+- Bump transformers from 5.23.0 to 5.25.1 (#8700) ([25e9459](https://github.com/jrhubott/music-assistant-server/commit/25e94596ca3733d75a077bf5e29aea19efd3364f))
+- Bump mypy from 2.3.0 to 2.4.1 (#8701) ([864337b](https://github.com/jrhubott/music-assistant-server/commit/864337bd95a38809a2a163b384ec455e9b8f7136))
+- Let a user with limited music sources start a live source from Home Assistant (#8710) ([0adbe87](https://github.com/jrhubott/music-assistant-server/commit/0adbe87bbe3bc11cc9f06b87cc124707361785d8))
+- Fix an AirPlay test that made other tests fail at random (#8711) ([1166ea8](https://github.com/jrhubott/music-assistant-server/commit/1166ea853d0ab09b36fe2439ae7a584f22f6fffb))
+- Let go of Spotify Connect and line-in sooner when a speaker stops on its own (#8694) ([61c1f57](https://github.com/jrhubott/music-assistant-server/commit/61c1f572c78dff62be2178252ad1c4d5f2da558c))
+- Bump python-google-drive-api from 0.1.0 to 0.2.1 (#8610) ([69fe8dc](https://github.com/jrhubott/music-assistant-server/commit/69fe8dc88f7841324293b634a01cfde7453f866c))
+- Parse podcast feeds in a worker thread (#8689) ([79200a2](https://github.com/jrhubott/music-assistant-server/commit/79200a24c7416a68fd8e24a635f183a7752787a2))
+- Stop a live source right away, also while it plays no audio (#8692) ([c5b8991](https://github.com/jrhubott/music-assistant-server/commit/c5b899186c6b8893ff2b24cb2c48c026353f95fd))
+- Hear a seek in the Spotify app right away on AirPlay speakers (#8144) ([cfe846e](https://github.com/jrhubott/music-assistant-server/commit/cfe846ee38ba24fce864defebd298f909efd0bc4))
+- Show the release year of tracks in Music Assistant playlists (#8702) ([e967804](https://github.com/jrhubott/music-assistant-server/commit/e967804aa73144e0d71c1932f884acb2f8255bf2))
+- Explain why explicit Apple Music tracks don't play (#8699) ([61133d8](https://github.com/jrhubott/music-assistant-server/commit/61133d8981913e0e7a4f09a84cd0ae4c28f0430a))
+- Fix Alexa failing the first play after an idle gap (#8697) ([1272760](https://github.com/jrhubott/music-assistant-server/commit/1272760612b4da77b1b62c3ed5dabab9e53b7c66))
+- Keep the cache when the library database is upgraded (#8695) ([527cb84](https://github.com/jrhubott/music-assistant-server/commit/527cb8465f83c9ea21ca1ad3c1faddf86b52232a))
+- Ask MusicBrainz once per title when looking up a track by name (#8693) ([9cbbd5d](https://github.com/jrhubott/music-assistant-server/commit/9cbbd5d057e70984c8e800c26b2a56f2578aed9e))
+- No server error when a speaker asks for a live source that is gone (#8681) ([c7740d7](https://github.com/jrhubott/music-assistant-server/commit/c7740d77d6c8c9a9ec69212daf0a13187935af7e))
+- Clearer names in the streams code for the streams of a queue (#8682) ([46bc0a2](https://github.com/jrhubott/music-assistant-server/commit/46bc0a29915dbec47c9835228058b785c97dd5e2))
+- Ask to switch to Spotify Soloist when Spotify refuses an account on librespot (#8666) ([65cf933](https://github.com/jrhubott/music-assistant-server/commit/65cf93390e056c4ccfc7e993eebb0ee25a92180a))
+- Fix a MusicBrainz test that counted a repeated search (#8691) ([5eb49b9](https://github.com/jrhubott/music-assistant-server/commit/5eb49b9bcb1fddef6ad943a0802a4141d4bc48fc))
+- Give a Sendspin speaker its own player again when it leaves a set during its setup (#8685) ([da64c39](https://github.com/jrhubott/music-assistant-server/commit/da64c395793cffb8e49b694121c02a75d290a26f))
+- Keep playback smooth while large playlists are fetched from a music service (#8688) ([beb772f](https://github.com/jrhubott/music-assistant-server/commit/beb772ffdc1aed52998577d14e1dcb71ef778fe3))
+- Run more of the real streams code in the stream route tests (#8687) ([4afc992](https://github.com/jrhubott/music-assistant-server/commit/4afc992905e895fd2be58d153bc7d8da6a1bd2ba))
+- …and more, see the compare link
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612061706
 
 Built 2026-12-06 17:32 UTC from:
