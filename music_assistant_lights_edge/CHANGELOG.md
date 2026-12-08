@@ -1,5 +1,47 @@
 # Changelog
 
+## 2.11.0.dev202612082024
+
+Built 2026-12-08 20:45 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/56b00981030a1b12c77f666fb3a325b60b824e6f) (56b009810)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/ded1077e655acf4f9d4788764d37b51ee23230f7) (ded1077e6)
+
+### Server: 30 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/39058f658c0f...56b00981030a))
+
+- Make more clock-based tests independent of machine load (#8776) ([474176e](https://github.com/jrhubott/music-assistant-server/commit/474176ef50c1024583a5037ef510dcb80b0cc646))
+- Report replays to the music service on speakers that fetch tracks as files (#8766) ([798e56a](https://github.com/jrhubott/music-assistant-server/commit/798e56ab0545374e055028092ab4cf66f173bb15))
+- MusicBrainz: recognise an album by its track list (#8770) ([c1714ed](https://github.com/jrhubott/music-assistant-server/commit/c1714eda00e9b901d3cc888e93f1f5860502e73e))
+- Show Bluesound library playback as a Library source (#7291) ([20b895c](https://github.com/jrhubott/music-assistant-server/commit/20b895c83412e5eec32f8e3b68ab8a83e39fc627))
+- Keep a Sendspin stereo pair together when one speaker switches groups (#8771) ([f790005](https://github.com/jrhubott/music-assistant-server/commit/f790005391eaf9795ba49d174057e20653de5cad))
+- Make your own browser or app player available over remote access (#8769) ([b90c83c](https://github.com/jrhubott/music-assistant-server/commit/b90c83cef9507862829f5714d7060fe8108c9bc9))
+- Local files: album and artist from the folder for files without those tags (#8767) ([d401f33](https://github.com/jrhubott/music-assistant-server/commit/d401f3315378b9672249c9635bbecafd178ad859))
+- Bump yandex-music to 3.2.3 for KION Music (v3.0.13) and Yandex Music (#8759) ([7ba6f3f](https://github.com/jrhubott/music-assistant-server/commit/7ba6f3f23add3d6bbf6226dc111f6ba15db561dd))
+- Update Yandex Station provider to v1.8.1: skip link-local addresses when selecting Glagol host (#8760) ([5fe80ee](https://github.com/jrhubott/music-assistant-server/commit/5fe80ee2fefed0aa2a5bd1cc611e25571c2fc987))
+- Fix missing untrusted code warning when pairing Sendspin devices (#8764) ([41f45b7](https://github.com/jrhubott/music-assistant-server/commit/41f45b756ab262e100003f8c36e6034e3bd17617))
+- Keep a Sendspin speaker that left its group out until the next play (#8761) ([56ad74d](https://github.com/jrhubott/music-assistant-server/commit/56ad74da6a721be9bd278ef4623260c310597a25))
+- Clear Sendspin artwork that belongs to another item (#8763) ([8e8cabb](https://github.com/jrhubott/music-assistant-server/commit/8e8cabba12f45a61257d02d2ab89d119ed92fa7c))
+- Update Zvuk Music provider to v1.8.12: Reorder playlist tracks (PLAYLIST_TRACKS_MOVE) (#8749) ([cf2c59b](https://github.com/jrhubott/music-assistant-server/commit/cf2c59bb443b1d059b64039bdb5351b355856fae))
+- Show the new position on Sendspin displays after a seek in an external source (#8762) ([51beeb9](https://github.com/jrhubott/music-assistant-server/commit/51beeb9295215a8d873241f823773020cea4999a))
+- Local files: better titles, artists and track numbers for files without tags (#8756) ([d0ae480](https://github.com/jrhubott/music-assistant-server/commit/d0ae4802186ed32239c7187b3685f9a5533d1851))
+- Show artist images in the statistics (#8750) ([47e2080](https://github.com/jrhubott/music-assistant-server/commit/47e20800c478afad88dd2191cc451ea4dff13f77))
+- Keep syncing an Apple Music library when a rate limit follows a page that keeps timing out (#8758) ([83dde6a](https://github.com/jrhubott/music-assistant-server/commit/83dde6a3b488eda2a89df6a4e7b5b4110b449459))
+- Lokalise translations update (#8757) ([7cb9fab](https://github.com/jrhubott/music-assistant-server/commit/7cb9fabd5cdb08cee73dc93dada08d761ec304aa))
+- Make two timing-sensitive tests independent of machine load (#8743) ([fb8bc3b](https://github.com/jrhubott/music-assistant-server/commit/fb8bc3baf6868098e8166e6bc3c7b14feaf0418f))
+- Connect a remote player to Sendspin once its session is signed in (#8755) ([52fa23a](https://github.com/jrhubott/music-assistant-server/commit/52fa23a25db14980bb9e397b3051aeac75bb1604))
+- Test the audio format ffmpeg detects on a real file (#8739) ([eef3631](https://github.com/jrhubott/music-assistant-server/commit/eef363173addfc5cba56522d9bf44b883784fb7a))
+- Make the WiiM and Sendspin position tests independent of machine load (#8744) ([5caa567](https://github.com/jrhubott/music-assistant-server/commit/5caa5673d774b8f0b42bf3ea3005e3be6ad5de89))
+- Cast speakers show the right time after a seek or resume (#8754) ([695f1fb](https://github.com/jrhubott/music-assistant-server/commit/695f1fb968394379e0a410d6d158176afdd3758b))
+- Name the half-second burst of a live source once (#8745) ([8ada063](https://github.com/jrhubott/music-assistant-server/commit/8ada063beb0ace01c5b840c1a9d2b97bc0d4d850))
+- Make weak streams tests check the real code (#8742) ([6ed1c70](https://github.com/jrhubott/music-assistant-server/commit/6ed1c709b47ea1755e5d713b573007a3a8bc95c9))
+- Report every replay of a track to its music service (#8741) ([905d22f](https://github.com/jrhubott/music-assistant-server/commit/905d22fbf393a05a0c24b0aeb51805090fc1469d))
+- Describe how browsers and apps connect in the Sendspin README (#8751) ([08133c9](https://github.com/jrhubott/music-assistant-server/commit/08133c982159b80e030983029b41b247711b08b3))
+- Make the shuffle and repeat buttons work on AirPlay screens such as the HomeView (#8747) ([6badb32](https://github.com/jrhubott/music-assistant-server/commit/6badb32aa39a564531ca20c40c8af603ab7671fe))
+- Update airplay-cli to v0.5.24 (#8752) ([7549375](https://github.com/jrhubott/music-assistant-server/commit/7549375b502a0e5756a649fea71508089f0b6a51))
+- Give a browser player's Sendspin controls only to users who may control players (#8510) ([44bc6bc](https://github.com/jrhubott/music-assistant-server/commit/44bc6bc0394c7bf7c2aaee03b4b0447036aecf9e))
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612072151
 
 Built 2026-12-07 22:12 UTC from:
