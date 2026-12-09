@@ -1,5 +1,58 @@
 # Changelog
 
+## 2.11.0.dev202612090545
+
+Built 2026-12-09 06:11 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/56b00981030a1b12c77f666fb3a325b60b824e6f) (56b009810)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/6602aa42ab1ec76726dc58417534a0dcc546fbc7) (6602aa42a)
+
+### Server: no new commits
+
+### Frontend: 113 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/ded1077e655a...6602aa42ab1e))
+
+- Bring your browser's player back after Sendspin reloads (#3609) ([37685ce](https://github.com/jrhubott/music-assistant-frontend/commit/37685cec49592f66cc042ce33c606301cab33123))
+- Show the log levels and Play & queue settings in columns on wide screens (#3602) ([ae48082](https://github.com/jrhubott/music-assistant-frontend/commit/ae480828077037e33e6468400115b2520b964050))
+- Let a row of choice buttons fill its setting (#3603) ([783c4ac](https://github.com/jrhubott/music-assistant-frontend/commit/783c4acd63f2a53d74414b046b9a923aa0914ea2))
+- Give the name of a setting the full width of its row (#3604) ([7cfc5d0](https://github.com/jrhubott/music-assistant-frontend/commit/7cfc5d07703e0c5542207bd5eca521357f14ea89))
+- Lokalise translations update (#3596) ([7c39a96](https://github.com/jrhubott/music-assistant-frontend/commit/7c39a967717673b342660160fd3686c02219a618))
+- Name each service in the detail page header on hover and focus (#3601) ([7289867](https://github.com/jrhubott/music-assistant-frontend/commit/72898672a1ef0bbef4afffef8569128689bcb238))
+- Wake Bot-MArley's gate on pushes (#3597) ([cbcf64e](https://github.com/jrhubott/music-assistant-frontend/commit/cbcf64e68f76a664f503ac9a4601bb2e719188d8))
+- Show the services in the detail page header as icons only (#3599) ([48b1f54](https://github.com/jrhubott/music-assistant-frontend/commit/48b1f5443de785e0eaf66abf195579dadf7d4b8c))
+- Give Speaker sync a clearer, step-by-step look (#3600) ([40d8198](https://github.com/jrhubott/music-assistant-frontend/commit/40d8198979c56a1214f4c4334d07cdd6f47dabe8))
+- Bump actions/setup-node from 7.1.0 to 7.2.0 (#3598) ([264ed86](https://github.com/jrhubott/music-assistant-frontend/commit/264ed86ed68a77d26cf5c10a5bbbc727be6e569d))
+- Open a service's page from the provider icons in the banner (#3311) ([6a20744](https://github.com/jrhubott/music-assistant-frontend/commit/6a20744c67716337bfb927914444a91b9afd6dab))
+- Add custom genre image upload and rendering (#2539) ([45bb114](https://github.com/jrhubott/music-assistant-frontend/commit/45bb1147a0d7e22f8933c366a8fecc46f2066940))
+- Show each analysis module's progress like a background task (#3595) ([1097b59](https://github.com/jrhubott/music-assistant-frontend/commit/1097b59faa91173c62cc34b5ea1409effd9642ce))
+- Fit the failed tracks list on every screen (#3594) ([3e94944](https://github.com/jrhubott/music-assistant-frontend/commit/3e9494459129a9abec270d02fd59a21a684d2807))
+- Centre the status icon and badges in background task rows (#3593) ([a36a5a0](https://github.com/jrhubott/music-assistant-frontend/commit/a36a5a04a3eb5c4165d83a48f2148337407af8e5))
+- Stop Vuetify painting secondary fills teal (#3591) ([f79092e](https://github.com/jrhubott/music-assistant-frontend/commit/f79092e6980a9aa97d02f24f0390719bbe08e79b))
+- Remove unused InfoHeader and volume slider colour prop (#3589) ([38db2cc](https://github.com/jrhubott/music-assistant-frontend/commit/38db2ccc026aa732d5d84b3ea99f282d3a9cb284))
+- Show a music source's stage the same way everywhere (#3590) ([a411522](https://github.com/jrhubott/music-assistant-frontend/commit/a411522a76e9f3696b2d3895b4ebfebc2b5dc218))
+- Make amber and blue pills readable in light mode (#3592) ([afeabe5](https://github.com/jrhubott/music-assistant-frontend/commit/afeabe5f05592dcf13c108a261d89fb084c3b042))
+- Use the primary blue for pills that showed up teal (#3588) ([e8fab93](https://github.com/jrhubott/music-assistant-frontend/commit/e8fab93dd47937b858f3c412669d6858d3281739))
+- Rename Transfer queue to Move queue to (#3584) ([25bafc6](https://github.com/jrhubott/music-assistant-frontend/commit/25bafc60140d5147455ae72808ebaed8a28d1d8c))
+- Show only what a music source is set up for in its labels and on empty library pages (#3587) ([06180a0](https://github.com/jrhubott/music-assistant-frontend/commit/06180a001d1f18a198052a3621a1256d4a21fc94))
+- Let screen readers use the interface language (#3586) ([a8d4b20](https://github.com/jrhubott/music-assistant-frontend/commit/a8d4b20474ddf67d255ccc62fdce9fdefb94fd93))
+- Give Tap & play its own page in your profile (#3585) ([9f9a684](https://github.com/jrhubott/music-assistant-frontend/commit/9f9a6846941aa92b0835c3d2c992fc5211891c36))
+- Warn Guess the Song players to send their guess before time runs out (#3583) ([2e1bcb5](https://github.com/jrhubott/music-assistant-frontend/commit/2e1bcb5d348726cad202318a5474d1c264d513bb))
+- Fit the Music Quiz finale podium on a phone held sideways (#3582) ([2208c11](https://github.com/jrhubott/music-assistant-frontend/commit/2208c119d5e793b30697860b274e169984b0e941))
+- Make the Music Quiz award and stat icons easier to see in light mode (#3581) ([be62551](https://github.com/jrhubott/music-assistant-frontend/commit/be62551a4ec2e2cc6ef5b15bceb64433a9b40f08))
+- Warn Music Timeline players to lock in before time runs out (#3568) ([d7e000e](https://github.com/jrhubott/music-assistant-frontend/commit/d7e000eecf54880b23da1ac53ad2ce8fade24602))
+- Fit the Music Quiz finale on 960x540 TVs and phones (#3575) ([0be9086](https://github.com/jrhubott/music-assistant-frontend/commit/0be9086272df46fa6d42d5129e8d5b140c34943c))
+- Make the Music Quiz green ticks and points easier to read in light mode (#3572) ([db70d27](https://github.com/jrhubott/music-assistant-frontend/commit/db70d2792c291d3fc4452a907f364d2a8593186f))
+- Show covers in a queue that another user started (#3557) ([5d4286f](https://github.com/jrhubott/music-assistant-frontend/commit/5d4286f759f5687997d29b6fa3f67c1f5da0b3b8))
+- Let decimal setting sliders move in finer steps (#3580) ([a894e2d](https://github.com/jrhubott/music-assistant-frontend/commit/a894e2dcf089902c23093bebf2c001c52bd888c1))
+- Hide Troubleshoot for screens, lights and audio inputs (#3579) ([e1b0569](https://github.com/jrhubott/music-assistant-frontend/commit/e1b05694839e545fc0599fac4f51eb5869adb889))
+- Hide the playback and DSP settings for screens, lights and audio inputs (#3578) ([d91a6f8](https://github.com/jrhubott/music-assistant-frontend/commit/d91a6f822bcfa2d67a2b81aee951dce267a17d6a))
+- Hide the play button on live sources on touch, since a tap already plays them (#3577) ([dbb44ef](https://github.com/jrhubott/music-assistant-frontend/commit/dbb44efbe9a23952940c49b646ddbdd160eed746))
+- Fix the group and volume panels opening on top of each other on phones (#3576) ([4235797](https://github.com/jrhubott/music-assistant-frontend/commit/423579732da91d8e404a8338595f6759be57fa7e))
+- Choose in your profile what clicking an item does (#3566) ([7d7f560](https://github.com/jrhubott/music-assistant-frontend/commit/7d7f5601226dd5931a2d2f1687b3c9cadf436562))
+- Skip the Music Quiz confetti when nobody scored (#3574) ([fecbfc2](https://github.com/jrhubott/music-assistant-frontend/commit/fecbfc211408b2591f957d74ab95f2ee136b9e2f))
+- Use the right heading level on the Music Quiz status cards (#3573) ([72a6cd6](https://github.com/jrhubott/music-assistant-frontend/commit/72a6cd64abf0bdec06a9a8977fd106f96139cd83))
+- Fit the Music Quiz TV finale on a 720p screen (#3570) ([bfd2801](https://github.com/jrhubott/music-assistant-frontend/commit/bfd28015ed370203f3e853c599ffbde66da59322))
+- …and more, see the compare link
+
 ## 2.11.0.dev202612082024
 
 Built 2026-12-08 20:45 UTC from:
