@@ -1,5 +1,60 @@
 # Changelog
 
+## 2.10.15.post202612092054
+
+Built 2026-12-09 21:16 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/ef3b682ca5cc7400af1b482a7515275b59f93e3f) (ef3b682ca)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/440b64bc0a1d8d0e512d270747d25187840499f2) (440b64bc0)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.10.15
+
+### Server: at least 242 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/8880fa73d713...ef3b682ca5cc))
+
+- ⬆️ Update music-assistant-frontend to 2.17.394 (#8829) ([5b5d365](https://github.com/jrhubott/music-assistant-server/commit/5b5d3651671295e20c3c4e2ef18b1768f2e424f9))
+- ⬆️ Update music-assistant-models to 1.1.261 (#8830) ([622e4d7](https://github.com/jrhubott/music-assistant-server/commit/622e4d77be130a6c9a39ea447f4bc60643691650))
+- Make the pause scenarios easier to read (#8828) ([c61a87e](https://github.com/jrhubott/music-assistant-server/commit/c61a87eb052db49e520905d0eed228997ec41f65))
+- Make the group power-on scenarios easier to read (#8827) ([5185c6f](https://github.com/jrhubott/music-assistant-server/commit/5185c6ffd0e1c8e6d3f27fc7aeb870e23873a8ae))
+- Make the smart plug scenarios easier to read (#8826) ([5b93de4](https://github.com/jrhubott/music-assistant-server/commit/5b93de4cee854a9f838725084b36c1f05240b417))
+- Make the player scenario tests check what their descriptions say (#8825) ([7aa66c1](https://github.com/jrhubott/music-assistant-server/commit/7aa66c159a56acdb3cdeca687e34feb9cc1d9fb8))
+- Make the player tests check what their names say (#8824) ([2f0aa88](https://github.com/jrhubott/music-assistant-server/commit/2f0aa88013fb57d928ec4952e2cb5c9d65bacacf))
+- Move the player model's helper functions to a file of their own (#8811) ([642de33](https://github.com/jrhubott/music-assistant-server/commit/642de33f0602dfa7d6cca53cb61b820627e6f930))
+- Make the lock ordering part of the players README easier to follow (#8815) ([09eecd1](https://github.com/jrhubott/music-assistant-server/commit/09eecd1cf5e0c585bfc1573c2e0f863c2c0350f2))
+- Sort the player scenarios into chapters by topic (#8810) ([6fe1ff0](https://github.com/jrhubott/music-assistant-server/commit/6fe1ff08d1ef5e326207196b8af8c69ba13124e3))
+- Keep an AirPlay group playing when one of its speakers stops responding (#8784) ([5af9785](https://github.com/jrhubott/music-assistant-server/commit/5af978538832fbf2d8af9067c7c5b4fb262eac51))
+- Make the power and announcement parts of the players README easier to read (#8807) ([f6e1de7](https://github.com/jrhubott/music-assistant-server/commit/f6e1de7e0ba9cbbd0808338337fee92a8fcf032b))
+- Tidy up leftovers in the player tests (#8804) ([cdcc47f](https://github.com/jrhubott/music-assistant-server/commit/cdcc47fe5ed7af951cb526eb2e32b95e8e6654a8))
+- Correct the docstrings and comments of the players controller (#8797) ([4d22afb](https://github.com/jrhubott/music-assistant-server/commit/4d22afb4da8773e4278e50e5d6f79a856ebc1059))
+- Make the volume and idle power off tests independent of machine load (#8805) ([ce262c8](https://github.com/jrhubott/music-assistant-server/commit/ce262c84716b297c3141a091fc3128a4004b5e2d))
+- Correct the docstrings of the player models (#8794) ([68c29d0](https://github.com/jrhubott/music-assistant-server/commit/68c29d032d6c4d627aaa640680bf49216f1dddb6))
+- Make the player scenario texts match their tests (#8795) ([36969a6](https://github.com/jrhubott/music-assistant-server/commit/36969a696fb323da0873af092b8b3f31d2113918))
+- Correct the players controller README (#8792) ([5c0c4e7](https://github.com/jrhubott/music-assistant-server/commit/5c0c4e7ad2e5b08566beb25262a3f0a6ac4554b6))
+- Measure items without a loudness value under Measured loudness (#8789) ([053c9ee](https://github.com/jrhubott/music-assistant-server/commit/053c9ee0042eabed7c374af74870a02e150f5fae))
+- Play the original file from Jellyfin, without a server transcode (#8788) ([2e3984f](https://github.com/jrhubott/music-assistant-server/commit/2e3984f7c3a55bb360432a0853b86a0e306b763e))
+- Local files: a recognised album gets its track titles and artists from MusicBrainz (#8785) ([9c809e5](https://github.com/jrhubott/music-assistant-server/commit/9c809e5ec303e76c9209f68ab8aadbea97d13107))
+- Make the native source skip test independent of machine load (#8787) ([bbc7723](https://github.com/jrhubott/music-assistant-server/commit/bbc7723896912070054811e24ac1ea6c47eb84a4))
+- Make the Sendspin timer tests independent of machine load (#8783) ([98183a8](https://github.com/jrhubott/music-assistant-server/commit/98183a8ce2f77ff28911a91e2ea5ecdf61acf9cb))
+- Update Yandex Music Connect (Ynison) provider to v4.4.13: Ynison go-away handling and official-client alignment (#7220) ([d454fdb](https://github.com/jrhubott/music-assistant-server/commit/d454fdbc3f4b3c2c4e6c1446d571a86f810ac292))
+- Measure radio stations again on every play with Automatic volume normalization (#8778) ([940cdcd](https://github.com/jrhubott/music-assistant-server/commit/940cdcddaac3cf9d9397f03230364c0040ffe7eb))
+- Bump aioslimproto to 3.6.13 (#8782) ([444f98a](https://github.com/jrhubott/music-assistant-server/commit/444f98ad85736a58824f01a56ce5649f67a88038))
+- Keep your own browser or app player available after a reconnect (#8781) ([e32d0ad](https://github.com/jrhubott/music-assistant-server/commit/e32d0ad9f90fdbfdf9a98db5a719aa9e86bf7a2e))
+- Explain in the streams README when a crossfade mode change takes effect (#8779) ([d3c3370](https://github.com/jrhubott/music-assistant-server/commit/d3c3370775334e35e04db2e153d82f8e96764383))
+- Local files: recognise an album without album tags through MusicBrainz (#8777) ([dcf32ba](https://github.com/jrhubott/music-assistant-server/commit/dcf32bab77051c5a0864125a75746c66163a228e))
+- Make more clock-based tests independent of machine load (#8776) ([474176e](https://github.com/jrhubott/music-assistant-server/commit/474176ef50c1024583a5037ef510dcb80b0cc646))
+- Report replays to the music service on speakers that fetch tracks as files (#8766) ([798e56a](https://github.com/jrhubott/music-assistant-server/commit/798e56ab0545374e055028092ab4cf66f173bb15))
+- MusicBrainz: recognise an album by its track list (#8770) ([c1714ed](https://github.com/jrhubott/music-assistant-server/commit/c1714eda00e9b901d3cc888e93f1f5860502e73e))
+- Show Bluesound library playback as a Library source (#7291) ([20b895c](https://github.com/jrhubott/music-assistant-server/commit/20b895c83412e5eec32f8e3b68ab8a83e39fc627))
+- Keep a Sendspin stereo pair together when one speaker switches groups (#8771) ([f790005](https://github.com/jrhubott/music-assistant-server/commit/f790005391eaf9795ba49d174057e20653de5cad))
+- Make your own browser or app player available over remote access (#8769) ([b90c83c](https://github.com/jrhubott/music-assistant-server/commit/b90c83cef9507862829f5714d7060fe8108c9bc9))
+- Local files: album and artist from the folder for files without those tags (#8767) ([d401f33](https://github.com/jrhubott/music-assistant-server/commit/d401f3315378b9672249c9635bbecafd178ad859))
+- Bump yandex-music to 3.2.3 for KION Music (v3.0.13) and Yandex Music (#8759) ([7ba6f3f](https://github.com/jrhubott/music-assistant-server/commit/7ba6f3f23add3d6bbf6226dc111f6ba15db561dd))
+- Update Yandex Station provider to v1.8.1: skip link-local addresses when selecting Glagol host (#8760) ([5fe80ee](https://github.com/jrhubott/music-assistant-server/commit/5fe80ee2fefed0aa2a5bd1cc611e25571c2fc987))
+- Fix missing untrusted code warning when pairing Sendspin devices (#8764) ([41f45b7](https://github.com/jrhubott/music-assistant-server/commit/41f45b756ab262e100003f8c36e6034e3bd17617))
+- Keep a Sendspin speaker that left its group out until the next play (#8761) ([56ad74d](https://github.com/jrhubott/music-assistant-server/commit/56ad74da6a721be9bd278ef4623260c310597a25))
+- …and more, see the compare link
+
+### Frontend: no new commits
+
 ## 2.10.14.post202611281856
 
 Built 2026-11-28 19:23 UTC from:

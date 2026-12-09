@@ -1,5 +1,60 @@
 # Changelog
 
+## 2.11.0.dev202612092054
+
+Built 2026-12-09 21:16 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/0ee4e1d68f9b0c218a5ec4863df25937b8ed0940) (0ee4e1d68)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/11d29926c42cb9883f5ccc94bf5af6a7fcf9235d) (11d29926c)
+
+### Server: 64 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/56b00981030a...0ee4e1d68f9b))
+
+- Update Sendspin over Cast to Sendspin 1.0.0-rc2 (#8846) ([e7a27b3](https://github.com/jrhubott/music-assistant-server/commit/e7a27b33374d57d63a47124bbd7227ea811b413b))
+- Fix flaky Snapcast play-out test (#8847) ([ebfd22c](https://github.com/jrhubott/music-assistant-server/commit/ebfd22cfd6219eb9c9fa39438adac7e0fd1fc8aa))
+- Correct a WiiM start that steps after it was measured, instead of restarting its stream (#8835) ([9b21c74](https://github.com/jrhubott/music-assistant-server/commit/9b21c749852c837d189bcb16c8e0003b358aee00))
+- Keep Sendspin line-in pitch steady after network stalls (#8836) ([94fa863](https://github.com/jrhubott/music-assistant-server/commit/94fa8638639b6dfa2392ffcf04b21effb0f33859))
+- Split two long player state methods into smaller parts (#8818) ([1e5aaca](https://github.com/jrhubott/music-assistant-server/commit/1e5aaca5c6caa0859c08c5d51088c9aba9aae623))
+- Tidy up how announcements remember and restore what a player was doing (#8840) ([13890aa](https://github.com/jrhubott/music-assistant-server/commit/13890aacd8c566f98ce7af1c8d82fe8d39c29140))
+- Write the shared rules of the player queue once (#8839) ([b85b6aa](https://github.com/jrhubott/music-assistant-server/commit/b85b6aafd99bba50bfc8597faea449bf05bae0be))
+- Tidy up the player queues code (#8838) ([84f10c2](https://github.com/jrhubott/music-assistant-server/commit/84f10c2238654ea86e44b19cff4f2e8d1cf908f8))
+- Tidy up the player grouping code (#8823) ([d9a39eb](https://github.com/jrhubott/music-assistant-server/commit/d9a39eb8789b2f6efb722f73c45454d98eb70824))
+- Keep the Sendspin stream running on seeks and skips (#8842) ([1c88322](https://github.com/jrhubott/music-assistant-server/commit/1c88322d7d05bfb118c07cba4640853d1fdc9476))
+- Remove unused code from the player models and controller (#8819) ([62971c2](https://github.com/jrhubott/music-assistant-server/commit/62971c27cb537fd448a02c0cad13584cbe0f538e))
+- Show a newly formed speaker group right away instead of after two seconds (#8803) ([93b0855](https://github.com/jrhubott/music-assistant-server/commit/93b0855580cf1fd51ca03777d1a1ab508b034fd5))
+- Tidy up small parts of the players controller (#8820) ([37d6469](https://github.com/jrhubott/music-assistant-server/commit/37d646901b8e28bfc1a828b629413c698087fbed))
+- Clearer descriptions of the player queue commands in the API docs (#8837) ([27327d6](https://github.com/jrhubott/music-assistant-server/commit/27327d6b39ec538a7f11e5bce9f71952fd6dee74))
+- Bring the player queues README in line with the code (#8793) ([06d8e3e](https://github.com/jrhubott/music-assistant-server/commit/06d8e3ed6ca4ed0e13648f3da2a7c66c101e7966))
+- Show a clear message when a queue item can no longer be moved or removed (#8817) ([2f4121d](https://github.com/jrhubott/music-assistant-server/commit/2f4121d526bdaedf26e03cd034ef075e7553ab03))
+- Apply a Discover row's filters when browsing it in full (#8780) ([2c99cf8](https://github.com/jrhubott/music-assistant-server/commit/2c99cf8659a831c74252805ec8fcc3b857023961))
+- Identify more albums on MusicBrainz by their barcode (#8832) ([7af780e](https://github.com/jrhubott/music-assistant-server/commit/7af780ecedb7229cc0356a2549d74629a3787529))
+- Skip tracks in a Spotify Connect session on WiiM speakers (#8831) ([d01c748](https://github.com/jrhubott/music-assistant-server/commit/d01c7483be2fff598b027596338139d758a0e595))
+- Remember "play next" picks and the Smart Fades order after a restart (#8813) ([50ed13a](https://github.com/jrhubott/music-assistant-server/commit/50ed13a07c87f3df67740533df1111e5132f48a8))
+- Make the code that starts a queue easier to follow (#8822) ([775fd5a](https://github.com/jrhubott/music-assistant-server/commit/775fd5a2ebe633ed8456169b1b36758984b06389))
+- Resume a switched-off player only once when auto play is on (#8799) ([cf14098](https://github.com/jrhubott/music-assistant-server/commit/cf14098b4b3da9f7a204233b3c26362623eb677e))
+- Check the chime address and the player access of two player commands (#8790) ([8cd2f0a](https://github.com/jrhubott/music-assistant-server/commit/8cd2f0aad665e71712d9d8fe0097c36889b31373))
+- Fix the position of a repeating track on players that play one continuous stream (#8806) ([13bc093](https://github.com/jrhubott/music-assistant-server/commit/13bc0932016c27be0d8bc637fbbb02aa2a5a0a12))
+- Keep a WiiM that plays over Squeezelite in its sync group (#8772) ([53d6adc](https://github.com/jrhubott/music-assistant-server/commit/53d6adc2fb7d0f10e36e59cedb1935b721686aa0))
+- Switching shuffle off puts the queue back in its original order (#8802) ([f1870d0](https://github.com/jrhubott/music-assistant-server/commit/f1870d0a0d6f4c04a205e8e84fd139cf0226a0b6))
+- Fix "Play next", "Move to end" and "Remove" on a stopped queue (#8801) ([cb44ce0](https://github.com/jrhubott/music-assistant-server/commit/cb44ce03a109c408bd139a5addcbe3bcb2be22b4))
+- Play each track of a genre only once (#8800) ([8d32867](https://github.com/jrhubott/music-assistant-server/commit/8d3286733acbefab3eec6e16c48333562eabd712))
+- Keep saved queues longer than 30 days (#8798) ([75178a8](https://github.com/jrhubott/music-assistant-server/commit/75178a84c3224d44580eed07e56d93a72620beb4))
+- Keep playlists in your Endless Mix when their service is briefly unavailable (#8791) ([a3d14cc](https://github.com/jrhubott/music-assistant-server/commit/a3d14cc94959f2dd045b1c1d22ae1d90fb6b58a8))
+- Add tests that keep the queue's usage policy guards in place (#8814) ([06cf6fd](https://github.com/jrhubott/music-assistant-server/commit/06cf6fda0f520a1ba07fe8630d5457c3d768a172))
+- Test that saved queues keep restoring after an upgrade (#8809) ([19a6f92](https://github.com/jrhubott/music-assistant-server/commit/19a6f92dab24d1b4af3abd0ba37f718aa65ffa3c))
+- Tidy up the player queue tests (#8808) ([69af284](https://github.com/jrhubott/music-assistant-server/commit/69af284bcbfc3072af15ef6135935dd1d62b6760))
+- Play the opening intro and first transition of an AI Radio show (#8773) ([2d23622](https://github.com/jrhubott/music-assistant-server/commit/2d23622f8bef9fbf3d6cd639bbf0bd6ffc345e6d))
+- Hide the playback quality setting of Sendspin over Squeezelite (#8833) ([c6a0fb7](https://github.com/jrhubott/music-assistant-server/commit/c6a0fb7842f9d6bccca0e81042154567332e6f5b))
+- ⬆️ Update music-assistant-frontend to 2.17.394 (#8829) ([5b5d365](https://github.com/jrhubott/music-assistant-server/commit/5b5d3651671295e20c3c4e2ef18b1768f2e424f9))
+- ⬆️ Update music-assistant-models to 1.1.261 (#8830) ([622e4d7](https://github.com/jrhubott/music-assistant-server/commit/622e4d77be130a6c9a39ea447f4bc60643691650))
+- Make the pause scenarios easier to read (#8828) ([c61a87e](https://github.com/jrhubott/music-assistant-server/commit/c61a87eb052db49e520905d0eed228997ec41f65))
+- Make the group power-on scenarios easier to read (#8827) ([5185c6f](https://github.com/jrhubott/music-assistant-server/commit/5185c6ffd0e1c8e6d3f27fc7aeb870e23873a8ae))
+- Make the smart plug scenarios easier to read (#8826) ([5b93de4](https://github.com/jrhubott/music-assistant-server/commit/5b93de4cee854a9f838725084b36c1f05240b417))
+- …and more, see the compare link
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/6602aa42ab1e...11d29926c42c))
+
+- Remove sidebar shortcuts to deleted items (#3611) ([488636d](https://github.com/jrhubott/music-assistant-frontend/commit/488636d3d90535368fbbe839254786d7e5e93db4))
+
 ## 2.11.0.dev202612090545
 
 Built 2026-12-09 06:11 UTC from:
