@@ -1,5 +1,64 @@
 # Changelog
 
+## 2.11.0.dev202612110324
+
+Built 2026-12-11 03:50 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/b2ab0b35fa0282e133ed719fce6b70fd679c4690) (b2ab0b35f)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/9d3f51715e5ee59f7843da78fef1ab55c3a7e5ec) (9d3f51715)
+
+### Server: 41 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/0ee4e1d68f9b...b2ab0b35fa02))
+
+- Let a manual release choose its base image (#8885) ([8109772](https://github.com/jrhubott/music-assistant-server/commit/8109772755029407def825bac16b6cdacfd702e6))
+- Use the patched meteorjson fork in place of orjson (#8883) ([c503bd8](https://github.com/jrhubott/music-assistant-server/commit/c503bd89759039d5dceccd4ee3a73b93964fc607))
+- Ask password-protected Macs for their AirPlay password instead of a pairing code (#8879) ([59b5002](https://github.com/jrhubott/music-assistant-server/commit/59b50027d23e56e5d91c55f3152ed721cac027ef))
+- Fix pause being ignored on WiiM while a track loads (#8880) ([3bec1f8](https://github.com/jrhubott/music-assistant-server/commit/3bec1f806bc84d88e85c00b2d85f19442b290489))
+- Yandex Music Connect (Ynison): add volume sync and harden WebSocket client (#8855) ([4651281](https://github.com/jrhubott/music-assistant-server/commit/4651281c23ba7632a4b927e717433cb00d705cce))
+- Keep track names whole when a dash sits inside brackets (#8877) ([d6e130f](https://github.com/jrhubott/music-assistant-server/commit/d6e130ff83e48eced5a8b3dc5e233be371d208b0))
+- Keep an enabled admin when admins disable or delete each other (#8864) ([2f2dae9](https://github.com/jrhubott/music-assistant-server/commit/2f2dae921dc8c81a8849813a40b0bb5473629604))
+- Refresh the Plex Discover rows after a library change is synced (#8848) ([f622a1b](https://github.com/jrhubott/music-assistant-server/commit/f622a1b607aea665df55958dfc9b42a323965e00))
+- Drop playlist artwork the built-in provider refuses to serve (#8775) ([9099978](https://github.com/jrhubott/music-assistant-server/commit/90999785ea7f58336dfb9ae1c0cda6bc41fd9f31))
+- Use fewer MusicBrainz requests when an album is opened by its MusicBrainz id (#8705) ([7e48357](https://github.com/jrhubott/music-assistant-server/commit/7e4835722ec3f1d499324dab15be1b4f1f0aa63e))
+- Keep the next track playing when a speaker group gets a new leader (#8868) ([956661e](https://github.com/jrhubott/music-assistant-server/commit/956661eccbd1a4a5384128db48d86fdca77d4ecf))
+- Log where an HLS segment gets stuck on its way to the speaker (#8869) ([c77171f](https://github.com/jrhubott/music-assistant-server/commit/c77171f015df29441551a8041d19b47ea26a3644))
+- No false 'running out of audio' warning for a Sonos speaker that plays on (#8866) ([d3d40b6](https://github.com/jrhubott/music-assistant-server/commit/d3d40b63fe5a46ca54743e59f2de4075a70eb558))
+- Point Sendspin pairing texts at setting the player up again (#8876) ([97f86f9](https://github.com/jrhubott/music-assistant-server/commit/97f86f9ef8487649d2b9a65e677e6f0203da3afb))
+- Test that a Sendspin bridged speaker follows a new group leader (#8875) ([51d50b6](https://github.com/jrhubott/music-assistant-server/commit/51d50b6475c5558e67e90e8762c37ccffad8f52d))
+- Keep live audio source sessions in a part of their own in the players controller (#8858) ([f45698c](https://github.com/jrhubott/music-assistant-server/commit/f45698c2646718193b3e31ed349769c23937454f))
+- Use one name in the code for a player's own output (#8859) ([0a1ffea](https://github.com/jrhubott/music-assistant-server/commit/0a1ffea5bb861a22200e525f23108bd662f06531))
+- Remove an unused playback hook from the player model (#8857) ([9dd0aaf](https://github.com/jrhubott/music-assistant-server/commit/9dd0aafa64ac6aeae4eed117bf660b193037b1bb))
+- Fix builtin playlist tracks playing from the wrong Local files source while a share is down (#8845) ([5d5a878](https://github.com/jrhubott/music-assistant-server/commit/5d5a878186918b910bab754508cfb339370512e2))
+- Share smart playlists with your household, like built-in playlists (#8774) ([8b7f3d5](https://github.com/jrhubott/music-assistant-server/commit/8b7f3d55297d3342f7acf335081c45e1e45e36a4))
+- ⬆️ Update music-assistant-models to 1.1.262 (#8873) ([131a982](https://github.com/jrhubott/music-assistant-server/commit/131a9822e112280f2a7352752bd7124db51c19ab))
+- ⬆️ Update music-assistant-frontend to 2.17.395 (#8872) ([4376131](https://github.com/jrhubott/music-assistant-server/commit/437613128adf8bc4d43176cd632d4573f161a3de))
+- Work out the playing position of the player queue in one place (#8862) ([9b3791c](https://github.com/jrhubott/music-assistant-server/commit/9b3791c82ff2d7c737431dedcb56c4d4110cea23))
+- Local files: look up albums in folders named like "Hits Vol. 2" on MusicBrainz (#8870) ([af253f2](https://github.com/jrhubott/music-assistant-server/commit/af253f24034f305289ba689da1d4d37a6326864e))
+- Less stutter risk during Local files metadata updates of big artists (#8867) ([31c94b6](https://github.com/jrhubott/music-assistant-server/commit/31c94b66fa66b04560789dd9bb4e2d3a508464c1))
+- Local files: complete an album with missing tags through MusicBrainz (#8812) ([577f5b7](https://github.com/jrhubott/music-assistant-server/commit/577f5b7bca65736c7642e7d918602478814491c9))
+- Make the player queue tracker easier to read (#8861) ([d818453](https://github.com/jrhubott/music-assistant-server/commit/d818453f4f791fd7975b26b8c26f3a7cdf93ebde))
+- Find songs on your other local sources when migrating a playlist (#8865) ([876fd03](https://github.com/jrhubott/music-assistant-server/commit/876fd0357a36abc8e907c8da87ef5d3192da7ee3))
+- Move and restore a queue's content through one shared step (#8854) ([760f100](https://github.com/jrhubott/music-assistant-server/commit/760f100f122dcad093f565442a44f4a77fef1be1))
+- Move MSX Bridge, FastMCP Server and Yandex Smart Home to the community catalog (#8852) ([9515f92](https://github.com/jrhubott/music-assistant-server/commit/9515f92722a45963dd8ab06c4f030e0a34dd5ca9))
+- Let providers declare protocol and bridge capabilities (#8853) ([aede191](https://github.com/jrhubott/music-assistant-server/commit/aede1916f73379b15673393b7d2078c0c8af6417))
+- Open an issue when a provider is ready to move to the community catalog (#8851) ([8455dcf](https://github.com/jrhubott/music-assistant-server/commit/8455dcfab6db84884e166e53e58c515a58667eed))
+- Keep the "play next" picks when the Music Quiz gives a queue back (#8850) ([21ab8f8](https://github.com/jrhubott/music-assistant-server/commit/21ab8f8341dbf2b6e828b017f6ad5d2134033194))
+- Make the player lock tests wait for the command instead of a fixed time (#8860) ([03eef3e](https://github.com/jrhubott/music-assistant-server/commit/03eef3e55c9935d7416512fd96ddcdd69e805122))
+- Tell three doubled player scenarios once (#8856) ([9623d2c](https://github.com/jrhubott/music-assistant-server/commit/9623d2c1816641f1bc8b57c79dc53a90375a9a82))
+- Keep the player queue's stream slot rules in one place (#8844) ([4922261](https://github.com/jrhubott/music-assistant-server/commit/4922261304537ea580430de1cca8b13a1cc2dbf6))
+- Move the sleep timer of the player queue into a file of its own (#8843) ([989525b](https://github.com/jrhubott/music-assistant-server/commit/989525b7c6ad61194570bb2335675de4764fe337))
+- Keep Cast speakers in sync on the new Sendspin Cast receiver (#8849) ([d1e1601](https://github.com/jrhubott/music-assistant-server/commit/d1e16014807db3c16f53bacfaf946edb850dbc9f))
+- Log the full error when a clean-up step of a player fails (#8821) ([a6db1f2](https://github.com/jrhubott/music-assistant-server/commit/a6db1f2b2474c332762d219d534a7a11f60f9805))
+- Bring the demo player provider template up to date (#8796) ([34b146d](https://github.com/jrhubott/music-assistant-server/commit/34b146dc80f78105e7efca9f832fbe6a2d6c6722))
+- …and more, see the compare link
+
+### Frontend: 5 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/11d29926c42c...9d3f51715e5e))
+
+- Show info in the menu of a radio station (#3614) ([3916c42](https://github.com/jrhubott/music-assistant-frontend/commit/3916c42fc12ed5e292c3bbae22f896a4db81346f))
+- Keep a smart playlist's track limit when you edit its rules (#3612) ([af32b52](https://github.com/jrhubott/music-assistant-frontend/commit/af32b52cd9a380031aed057d1a1c352f9bf7bd37))
+- Use Discover's scroll rows for the marketplace suggestions (#3606) ([64917ea](https://github.com/jrhubott/music-assistant-frontend/commit/64917ead82cad8e166e6e50e5250535b5cb74cd2))
+- Keep a Discover row's filters on its View all page (#3608) ([2c04306](https://github.com/jrhubott/music-assistant-frontend/commit/2c0430693f5aac99d70f233153ec0b6b55bd7862))
+- Share smart playlists with your household, like built-in playlists (#3607) ([77a64b8](https://github.com/jrhubott/music-assistant-frontend/commit/77a64b8176cc7e558a2f770fe1b32d8fcdb08d88))
+
 ## 2.11.0.dev202612092054
 
 Built 2026-12-09 21:16 UTC from:
