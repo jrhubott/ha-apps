@@ -1,5 +1,39 @@
 # Changelog
 
+## 2.11.0.dev202612121103
+
+Built 2026-12-12 11:19 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/3113bab4ac56ef5745a15648653b3eb251e99dd5) (3113bab4a)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/d696f5fb09f428ecbfdbc9f31317f49d6b21da07) (d696f5fb0)
+
+### Server: 16 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/b2ab0b35fa02...3113bab4ac56))
+
+- Faster seek and skip on AirPlay speakers in a Sendspin group (#8906) ([2a6fa05](https://github.com/jrhubott/music-assistant-server/commit/2a6fa05635a08631c63f45f54cbe24bc34dfe972))
+- Bring an AirPlay stereo pair back into its group after a short dropout (#8898) ([313af5e](https://github.com/jrhubott/music-assistant-server/commit/313af5e9c8ed91e7056567ba77f7b023194c0dd2))
+- Hide the Spotify recently played rows on the home screen by default (#8915) ([7337b97](https://github.com/jrhubott/music-assistant-server/commit/7337b97fca3c75961932d6e6bd442ecef584c647))
+- Link album tracks added after the album was matched on MusicBrainz (#8768) ([4d1b583](https://github.com/jrhubott/music-assistant-server/commit/4d1b583b74723a5515d0652b6217003ef14ae02f))
+- Update Yandex Music provider to v3.8.31: UGC similar artists and ID3v2 seek fixes (#8897) ([753220a](https://github.com/jrhubott/music-assistant-server/commit/753220ae0822ff37f5ad0d89a26d27da66231aac))
+- Keep live radio now-playing info up to date on Sonos S1 (#8878) ([2143377](https://github.com/jrhubott/music-assistant-server/commit/2143377867e5e04e8d051656f8187ed6f8bfd6e9))
+- ⬆️ Update music-assistant-frontend to 2.17.397 (#8895) ([18f9972](https://github.com/jrhubott/music-assistant-server/commit/18f9972201d2cec0d11563f68dcae8a46be9148a))
+- Keep an AirPlay group playing when a stereo pair in it loses a speaker (#8816) ([a4a1f63](https://github.com/jrhubott/music-assistant-server/commit/a4a1f63c05ab4b68a8e8add44a32302744d23ff4))
+- Alexa: ask the skill to start in French instead of only naming it (#8881) ([feb775d](https://github.com/jrhubott/music-assistant-server/commit/feb775d28a96769c7dfa30a94daadb571ba0e2ce))
+- Show Sonos home theater options only on soundbars and the Amp (#8892) ([78aca4a](https://github.com/jrhubott/music-assistant-server/commit/78aca4a5fe81d4bbe8ce23a41b369b1797c7f052))
+- ⬆️ Update music-assistant-frontend to 2.17.396 (#8891) ([bc07af0](https://github.com/jrhubott/music-assistant-server/commit/bc07af0a5a467310cdc0f9df62dbe89b26f50a77))
+- Release candidates from their own rc branch, so stable stays the stable line (#8886) ([805ba08](https://github.com/jrhubott/music-assistant-server/commit/805ba084dc096a03849167951cdadc3f80709efa))
+- Make 3 seconds the shortest crossfade duration (#8888) ([98eab44](https://github.com/jrhubott/music-assistant-server/commit/98eab44b813ec91a19844902b0bdff036f611422))
+- Keep audio inputs out of Home Assistant and the player list (#8889) ([f5083cd](https://github.com/jrhubott/music-assistant-server/commit/f5083cd6031099e2c4fc26598b02befd8222fbb3))
+- Reach MusicBrainz the same way from every part of the server (#8871) ([0db9b6e](https://github.com/jrhubott/music-assistant-server/commit/0db9b6eeba3f645147dca582c9ee3ce222899193))
+- Playing a track keeps the queue only while it is in use (#8884) ([2b14783](https://github.com/jrhubott/music-assistant-server/commit/2b14783dbdb6c3d737efbb09aa61380a70fa11cb))
+
+### Frontend: 5 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/9d3f51715e5e...d696f5fb09f4))
+
+- Show the sources of playlist tracks as an optional column (#3619) ([93c0534](https://github.com/jrhubott/music-assistant-frontend/commit/93c053477905f9882fd3b5bd38cca3af45f8be5c))
+- Keep menus above the player bar (#3618) ([56458d7](https://github.com/jrhubott/music-assistant-frontend/commit/56458d72931244b1a1ae0e74fb7604d448bad162))
+- Let members add to playlists they can edit (#3615) ([e3ba55e](https://github.com/jrhubott/music-assistant-frontend/commit/e3ba55e0d5872738e0132ffb47a13ee32e23830a))
+- Let the server decide how Play now plays from an item's menu (#3617) ([f06469c](https://github.com/jrhubott/music-assistant-frontend/commit/f06469cbf9408b0e982a511e7d1f8ca50bef43b1))
+- Keep Play now in a track's menu with the automatic play default (#3616) ([cd3d0a3](https://github.com/jrhubott/music-assistant-frontend/commit/cd3d0a3c0443e482312c045270aaf03fcad9706f))
+
 ## 2.11.0.dev202612110324
 
 Built 2026-12-11 03:50 UTC from:
