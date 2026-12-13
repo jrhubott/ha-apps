@@ -1,5 +1,46 @@
 # Changelog
 
+## 2.11.0.dev202612132041
+
+Built 2026-12-13 21:05 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/8db01f1bbe74b94f9e314e5378660013a608ff55) (8db01f1bb)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/fbd1bb73ec041727da10f0abc7d55e3fec663c95) (fbd1bb73e)
+
+### Server: 26 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/05e1bc189ee6...8db01f1bbe74))
+
+- Mark Audible as unmaintained (#8976) ([1464a61](https://github.com/jrhubott/music-assistant-server/commit/1464a615e8dd6564d228e133e24b0018c3738cbf))
+- Fix WiiM volume going up a step when AirPlay starts (#8977) ([0b59b79](https://github.com/jrhubott/music-assistant-server/commit/0b59b7905dcdb7dfffc52dc19459a0323aadd96b))
+- Refresh item downloads the feed of an RSS podcast again (#8962) ([87d7fee](https://github.com/jrhubott/music-assistant-server/commit/87d7feecd2a4862f742181a3899c3b290deaf961))
+- Fix the documentation link of five providers (#8974) ([9ff5c07](https://github.com/jrhubott/music-assistant-server/commit/9ff5c073093a94f4a4e191c4d15dc87bf3af85c8))
+- Grey out track by track again on Samsung WAM speakers (#8971) ([f8b1d67](https://github.com/jrhubott/music-assistant-server/commit/f8b1d6774b4b850bffea51eea32861eea01827dc))
+- Use one shared check for which output handles a player's volume (#8963) ([4a836bf](https://github.com/jrhubott/music-assistant-server/commit/4a836bfaa9390708923f0bde82e95555d683665b))
+- Leave bootlegs and other unfindable releases out of the artist discography (#8965) ([ff38fd3](https://github.com/jrhubott/music-assistant-server/commit/ff38fd3b559264da0f6811e8256bd5eb333e5ba3))
+- Add a second maintainer for Jellyfin (#8964) ([eab9493](https://github.com/jrhubott/music-assistant-server/commit/eab9493bb4d90381094debeb1214c7e582ee187b))
+- Fix WiiM volume jumping back when it plays over Squeezelite (#8959) ([b6cb7be](https://github.com/jrhubott/music-assistant-server/commit/b6cb7be2b9406fd23b8e375eba2a791e1fa6ccb5))
+- Transferring an empty queue no longer clears the other player's queue (#8948) ([cab79ab](https://github.com/jrhubott/music-assistant-server/commit/cab79ab52d9e52567a74b6238ffb6c28b7fd434b))
+- Show a speaker in a Google Cast group as playing while the group plays (#8953) ([1209b28](https://github.com/jrhubott/music-assistant-server/commit/1209b282a2ede92da32bf0118f75786662cb28e7))
+- Shorter garbage collection pauses on slow hosts (#8957) ([f5da5a3](https://github.com/jrhubott/music-assistant-server/commit/f5da5a3a8ec1ebfbc2a83266197073fbf6e773d3))
+- Update airplay-cli to v0.5.29 (#8960) ([4b32e80](https://github.com/jrhubott/music-assistant-server/commit/4b32e806259059c67d9cc64d575b9c91e67698e4))
+- Update airplay-cli to v0.5.28 (#8950) ([a3a9b27](https://github.com/jrhubott/music-assistant-server/commit/a3a9b27db7a63be01e34053bc35a95f356d46628))
+- Keep cached artwork for unchanged local files during a full re-read (#8956) ([3107508](https://github.com/jrhubott/music-assistant-server/commit/3107508b159e715e7e62736017ca0fba2a63af8b))
+- Don't run commands from Snapcast, Sonos, Samsung WAM and MPD players as the user who connected them (#8952) ([668f9d5](https://github.com/jrhubott/music-assistant-server/commit/668f9d5fe982e13a64065ddd67bdd115bba90b81))
+- ⬆️ Update music-assistant-frontend to 2.17.399 (#8955) ([e77500d](https://github.com/jrhubott/music-assistant-server/commit/e77500d8c89ca0344c22601c58c1cdc36fecd34f))
+- Clearer help texts for the power control and play media override settings (#8954) ([ba3345b](https://github.com/jrhubott/music-assistant-server/commit/ba3345b4a5d6c80f768b83f8082981cf98081083))
+- Don't run background work as the user who triggered it (#8951) ([67d4463](https://github.com/jrhubott/music-assistant-server/commit/67d44639d80d9c06bce96ab3149c5579ebaffe44))
+- Fill in the release year for tracks already in your playlists (#8947) ([3b66d0e](https://github.com/jrhubott/music-assistant-server/commit/3b66d0e2a12cd656da687030d26ca459d6af7478))
+- Let AirPlay speakers join a playing group sooner (#8949) ([aebcd52](https://github.com/jrhubott/music-assistant-server/commit/aebcd52a6b210514a41873cbc1df0b4674cbe416))
+- Fix WiiM showing as paused after stopping Chromecast playback (#8944) ([66e9c0a](https://github.com/jrhubott/music-assistant-server/commit/66e9c0ab5a3ff6fe838c63ac5c733437c0b0fcb3))
+- Open the Music Assistant app from an iPhone's AirPlay widget (#8943) ([4fcbccf](https://github.com/jrhubott/music-assistant-server/commit/4fcbccf911a183e8cab15e53b170e732f70274fe))
+- Don't run AirPlay remote control commands as the user who started playback (#8941) ([b867ada](https://github.com/jrhubott/music-assistant-server/commit/b867ada896e8ee1f99529a31a8d459506d84db2b))
+- Guard the Home Assistant username auto-link (#7871) ([9c5f4e5](https://github.com/jrhubott/music-assistant-server/commit/9c5f4e58cba2699fc3c732991ada262b94438e29))
+- Clearer description for the artist play order setting (#8940) ([6f99657](https://github.com/jrhubott/music-assistant-server/commit/6f9965715dd0ce923e630d571ebd72057d47f639))
+
+### Frontend: 2 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/3e779275073e...fbd1bb73ec04))
+
+- Skip the song a thumbs down dislikes ([62deaf8](https://github.com/jrhubott/music-assistant-frontend/commit/62deaf8f105fc96af5635645f80fbb4dd897d044))
+- Hidden players are no longer offered in the group controls (#3627) ([13e59d7](https://github.com/jrhubott/music-assistant-frontend/commit/13e59d76c4b7bcc1073f9e7fd281cef29863736d))
+
 ## 2.11.0.dev202612131905
 
 Built 2026-12-13 19:25 UTC from:
