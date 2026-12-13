@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.11.0.dev202612131905
+
+Built 2026-12-13 19:25 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/05e1bc189ee6a6f9b2836eea60066311481063ca) (05e1bc189)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/3e779275073ee82416483db1f88bed7f7b9bbabf) (3e7792750)
+
+### Server: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-server/compare/5d92bea79802...05e1bc189ee6))
+
+- Add a setting to keep new players out of Home Assistant ([6dd344b](https://github.com/jrhubott/music-assistant-server/commit/6dd344b728cff4b04970de7b1156389c4a2966c0))
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/2ff53ceaefac...3e779275073e))
+
+- Make the thumbs the default rating controls ([f190045](https://github.com/jrhubott/music-assistant-frontend/commit/f1900455b98b895ee2383e241994838bd680c961))
+
 ## 2.11.0.dev202612131815
 
 Built 2026-12-13 18:30 UTC from:
