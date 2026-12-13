@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.11.0.dev202612131815
+
+Built 2026-12-13 18:30 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/5d92bea798022316e447757bedb01e183b81b521) (5d92bea79)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/2ff53ceaefac3ed1483e52317c35f8719cca39c3) (2ff53ceae)
+
+### Server: no new commits
+
+### Frontend: 2 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/2b7005935902...2ff53ceaefac))
+
+- Show the signed-in user's favorite state of the playing item ([5b18fa3](https://github.com/jrhubott/music-assistant-frontend/commit/5b18fa35e3fb38284b25ce025ac5e8556a5d82b4))
+- Add an optional thumbs up and down to the players ([88344c4](https://github.com/jrhubott/music-assistant-frontend/commit/88344c46f4b0c7ea381d55247475dcb7869b87a8))
+
 ## 2.11.0.dev202612131736
 
 Built 2026-12-13 18:02 UTC from:
