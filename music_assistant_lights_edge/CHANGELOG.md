@@ -1,5 +1,44 @@
 # Changelog
 
+## 2.11.0.dev202612130103
+
+Built 2026-12-13 01:29 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/5d92bea798022316e447757bedb01e183b81b521) (5d92bea79)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/68a1be4510bf514db97cfdf382bcac5b857fc1f6) (68a1be451)
+
+### Server: 25 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/3113bab4ac56...5d92bea79802))
+
+- Give a playlist add the retries of a user action ([deb7fee](https://github.com/jrhubott/music-assistant-server/commit/deb7feed386d0f67468e6b1fbc6e9d3ed2b66676))
+- Update airplay-cli to v0.5.27 (#8945) ([013c53c](https://github.com/jrhubott/music-assistant-server/commit/013c53c2fa91b69b1e1b7269bf91e9fcffa40288))
+- Update airplay-cli to v0.5.26 (#8942) ([c9168a7](https://github.com/jrhubott/music-assistant-server/commit/c9168a7defb8feeaa5f12aa10b0fe9c1723be368))
+- Don't drop AirPlay speakers that are still on the network (#8936) ([ee211a5](https://github.com/jrhubott/music-assistant-server/commit/ee211a51f5982ae9bcab0efb6a8eec3761644487))
+- Start an Endless Mix right away while a music service is rate limited (#8938) ([8bbafb2](https://github.com/jrhubott/music-assistant-server/commit/8bbafb211fdec0b40c0300f8560cffde4620a7ef))
+- Keep library views fast after a big sync or an unclean shutdown (#8939) ([7efeb0d](https://github.com/jrhubott/music-assistant-server/commit/7efeb0dc57f2ae91163aceb4d36299854709f4c0))
+- Keep an album's details when one of its tracks is refreshed (#8893) ([af51bfd](https://github.com/jrhubott/music-assistant-server/commit/af51bfde3dafb954782a9cf5571e01e7b1413874))
+- Match a combined artist credit to a track's separate artists (#8909) ([1a5e764](https://github.com/jrhubott/music-assistant-server/commit/1a5e764e8b3bee02dd41bb04d74cd5246591f570))
+- Prefer a library copy when resuming an audiobook (#8927) ([7fe804c](https://github.com/jrhubott/music-assistant-server/commit/7fe804c126db1177d7faad9d3c4fd0aefde27f3b))
+- Avoid unnecessary Audible license requests when saving progress (#8923) ([0897ba5](https://github.com/jrhubott/music-assistant-server/commit/0897ba5ec83c34b873a829eeec22ef2e9101fc0e))
+- Add missing player information to ListenBrainz scrobble reports (#8899) ([920422c](https://github.com/jrhubott/music-assistant-server/commit/920422c34b5d98851d59c06010c26214e55cc9cf))
+- Fix slow artists list with the Album Artist filter (#8937) ([abd5577](https://github.com/jrhubott/music-assistant-server/commit/abd5577c7acb707074d683166aa6006e415f5db0))
+- Show album and track versions even when one music service fails (#8935) ([8e09c4d](https://github.com/jrhubott/music-assistant-server/commit/8e09c4d2c8092fc9c03ac5cabf95f73fe95e4ff7))
+- Alexa: let alexapy restore the saved Amazon session (#8890) ([3413552](https://github.com/jrhubott/music-assistant-server/commit/3413552df61f0e92e5dc7d5b4adea284cc3ef3d6))
+- Fix short gaps in Sendspin groups at the start of Spotify playback (#8930) ([44daa56](https://github.com/jrhubott/music-assistant-server/commit/44daa560ccbdaa418ddcf0b55d8ffcfa27b9b8dc))
+- Recognise more doorbell and notification clips as sound effects (#8933) ([9081a26](https://github.com/jrhubott/music-assistant-server/commit/9081a263253e61809628c7ea3ebb34dc46f09215))
+- Keep audio flowing at crossfades into Spotify tracks (#8931) ([f810a77](https://github.com/jrhubott/music-assistant-server/commit/f810a774a540f3cc0b65a899951f7689ff080b81))
+- Share new Music Assistant playlists with all users by default (#8928) ([02ed343](https://github.com/jrhubott/music-assistant-server/commit/02ed343d925917b3cee00dacd5d4a62d6ef50e99))
+- Turn Autoplay on by default (#8917) ([0e50194](https://github.com/jrhubott/music-assistant-server/commit/0e50194e088e0a7d75fd9ec5d95bfbd9d2b05ee7))
+- Play the tracks you add before the Autoplay tracks (#8929) ([1d66aa8](https://github.com/jrhubott/music-assistant-server/commit/1d66aa8df4593825c091e3f473ed803324629dc8))
+- Show fewer recommendation rows on the home screen by default (#8918) ([396fd9d](https://github.com/jrhubott/music-assistant-server/commit/396fd9da263aed630e24a9ea2ffff54ca95d8881))
+- Update NetEase Cloud Music provider maintainers (#8920) ([9fdeda5](https://github.com/jrhubott/music-assistant-server/commit/9fdeda50796f69332b328541d9310af8adef8487))
+- ⬆️ Update music-assistant-frontend to 2.17.398 (#8919) ([1046cbe](https://github.com/jrhubott/music-assistant-server/commit/1046cbe565e56439139e1476b22eb7ac343e491b))
+- Update the Hue Entertainment library to 0.6.2 (#8916) ([e53b636](https://github.com/jrhubott/music-assistant-server/commit/e53b63699d09689df30432a4163f7616dea63bea))
+- Update airplay-cli to v0.5.25 (#8914) ([4697676](https://github.com/jrhubott/music-assistant-server/commit/4697676e51b34e69ad6fb2f7ffa2fb74a67c6457))
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/d696f5fb09f4...68a1be4510bf))
+
+- Show Autoplay tracks in their own section below the queue (#3621) ([5f8db88](https://github.com/jrhubott/music-assistant-frontend/commit/5f8db88827a89068827b6fb5b522081551779a4b))
+
 ## 2.11.0.dev202612121103
 
 Built 2026-12-12 11:19 UTC from:
