@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.11.0.dev202612132159
+
+Built 2026-12-13 22:16 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/3da9a85345d20abbed2dffc0ea7b388f03a5c2c0) (3da9a8534)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/fbd1bb73ec041727da10f0abc7d55e3fec663c95) (fbd1bb73e)
+
+### Server: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-server/compare/8db01f1bbe74...3da9a85345d2))
+
+- Add a radio segue style to the standard crossfade ([6a796b9](https://github.com/jrhubott/music-assistant-server/commit/6a796b936634d0a4d2c000d6f6070a814ebace77))
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612132041
 
 Built 2026-12-13 21:05 UTC from:
