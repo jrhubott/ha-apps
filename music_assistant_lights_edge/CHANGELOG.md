@@ -1,5 +1,27 @@
 # Changelog
 
+## 2.11.0.dev202612131736
+
+Built 2026-12-13 18:02 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/5d92bea798022316e447757bedb01e183b81b521) (5d92bea79)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/2b7005935902b3a3e4a062cdef4b9f014558df8c) (2b7005935)
+
+### Server: no new commits
+
+### Frontend: 10 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/68a1be4510bf...2b7005935902))
+
+- Keep queue toasts usable over the search dialog ([2efb3ac](https://github.com/jrhubott/music-assistant-frontend/commit/2efb3ac9bb315c1720b1e9b74b3357570f083757))
+- Test the queue actions and keep existing tests focused ([aa613be](https://github.com/jrhubott/music-assistant-frontend/commit/aa613be61ae95cc8baa4dd315f49a465f3a07714))
+- Add queue button settings and queue a selection ([36117a2](https://github.com/jrhubott/music-assistant-frontend/commit/36117a2ceec7657b3fb52b1daa64d1d9944a5fa6))
+- Let the detail page play button play next or add to queue ([d6aa60d](https://github.com/jrhubott/music-assistant-frontend/commit/d6aa60d87b75bb7e028bcc3519143b0e5ef3c464))
+- Show play next and add to queue on track rows ([ba7c737](https://github.com/jrhubott/music-assistant-frontend/commit/ba7c737a23f0c96deb9abc72a838b8c22561c2c1))
+- Queue search results with play next and add to queue ([a766607](https://github.com/jrhubott/music-assistant-frontend/commit/a76660737f3418dc97c1988bd671dbec58640c91))
+- Add play next and add to queue actions with undo ([6264aa2](https://github.com/jrhubott/music-assistant-frontend/commit/6264aa2fcf01e8cdd7cb273374f54b0df270110c))
+- Show settings that can't be changed as fixed values (#3624) ([9175de4](https://github.com/jrhubott/music-assistant-frontend/commit/9175de427789e32a27e67fa30b5bc5e0a70daf28))
+- Ask before a browser becomes a player (#3625) ([be20092](https://github.com/jrhubott/music-assistant-frontend/commit/be200927db39564da5472d19cb528d454aa8f755))
+- Show the release year column on narrower screens (#3623) ([5ee0a3c](https://github.com/jrhubott/music-assistant-frontend/commit/5ee0a3c0f7037e0bba6e54ff2aec6a37643e63b8))
+
 ## 2.11.0.dev202612130103
 
 Built 2026-12-13 01:29 UTC from:
