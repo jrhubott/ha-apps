@@ -1,5 +1,49 @@
 # Changelog
 
+## 2.11.0.dev202612150503
+
+Built 2026-12-15 05:20 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/e741863ad780fe3a3d1d06a5bb5420b6e9ecc720) (e741863ad)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/fbd1bb73ec041727da10f0abc7d55e3fec663c95) (fbd1bb73e)
+
+### Server: 32 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/3da9a85345d2...e741863ad780))
+
+- Start a radio station on Sonos without opening it twice (#9007) ([1b34d64](https://github.com/jrhubott/music-assistant-server/commit/1b34d64c0a9e67b7e91e02e6cfc1933c12cf823e))
+- Fix multi-file audiobooks in Local files showing up more than once (#9008) ([bb2de5e](https://github.com/jrhubott/music-assistant-server/commit/bb2de5ee3f626b46b88ac0b89f8da898c3b21791))
+- Count the last track of a queue as played in flow mode (#8999) ([d0d7224](https://github.com/jrhubott/music-assistant-server/commit/d0d722485503698be928f28f285dade67237fa31))
+- Test that a Sendspin device's buttons are not handled as the user who connected it (#9002) ([34269f1](https://github.com/jrhubott/music-assistant-server/commit/34269f133abd7e05c043c3a49d8acbe56f832848))
+- Play every track of an album that is not in your library (#8993) ([5f3f90d](https://github.com/jrhubott/music-assistant-server/commit/5f3f90da2380556d084df0f90c56b8a400fb84ed))
+- Reduce CPU use during Sendspin group playback (#9000) ([7ed1d79](https://github.com/jrhubott/music-assistant-server/commit/7ed1d79f61572ca51c2b00a07352dd329e69d368))
+- Fix rejected Airplay mDNS updates on Class B networks (#8996) ([829eb2d](https://github.com/jrhubott/music-assistant-server/commit/829eb2d798d3ed8b70175acd7a820a795fe777e4))
+- Fix playing on an Apple TV right after Music Assistant starts (#8998) ([f16b58c](https://github.com/jrhubott/music-assistant-server/commit/f16b58c280b2e79bb94d2dfdaccda6526faffcc6))
+- Show the track version in the title sent to speakers (#8997) ([9fec483](https://github.com/jrhubott/music-assistant-server/commit/9fec48386f9c3cca00b3e455e391e57707d34b1a))
+- Bump async-upnp-client from 0.49.0 to 0.49.1 (#8970) ([9aba511](https://github.com/jrhubott/music-assistant-server/commit/9aba5110865701a694c2bc50a62963dbc07703c5))
+- Update Yandex Music Connect (Ynison) provider to v4.6.7: fix repeated wave tracks and reuse Rotor batches (#8907) ([1a781ae](https://github.com/jrhubott/music-assistant-server/commit/1a781ae71a1d34ebf1d8b26348e8c13ea48c30d9))
+- Don't add this server's own AirPlay Receiver as a player while the host's addresses change (#8961) ([2f23e67](https://github.com/jrhubott/music-assistant-server/commit/2f23e678dc1443fbf12fa45cdf4a41f6f89b9d58))
+- Pin the remote access library to a fixed commit (#8995) ([a2849ee](https://github.com/jrhubott/music-assistant-server/commit/a2849ee8a657216f5659deb0f27f3d2e2d197523))
+- Bump alexapy from 1.40.0 to 1.40.1 (#8969) ([af57d8b](https://github.com/jrhubott/music-assistant-server/commit/af57d8b26981d3a8d2752a0e5018a8493ceb0b6b))
+- Bump mashumaro from 3.22 to 3.23 (#8968) ([a4fdc63](https://github.com/jrhubott/music-assistant-server/commit/a4fdc639525e6a0054a0ea963632d71277932d18))
+- Bump yoto-api from 4.6.0 to 4.6.1 (#8967) ([dde3841](https://github.com/jrhubott/music-assistant-server/commit/dde38419d569d760d6fff8119409089ce56418ea))
+- Update Yandex Music provider to v3.9.1: My Waves and Music Catalog browse hubs (#8911) ([052d826](https://github.com/jrhubott/music-assistant-server/commit/052d826ced50f37edf00821d273320c5aaf0a24f))
+- Bump aiohttp from 3.14.4 to 3.14.5 (#8912) ([f01b8c4](https://github.com/jrhubott/music-assistant-server/commit/f01b8c49f64a292ef9ce8e80e8892ed97f46672a))
+- Restore QQ Music provider to the server (#8921) ([226a6f8](https://github.com/jrhubott/music-assistant-server/commit/226a6f86ffcb110c2c8cc36eb4e1c12153369215))
+- ⬆️ Update music-assistant-frontend to 2.17.400 (#8992) ([24b59ae](https://github.com/jrhubott/music-assistant-server/commit/24b59aec8fc54b4adf1d74d272af782c103e76e4))
+- Show the release notes of a community provider update (#8990) ([8353274](https://github.com/jrhubott/music-assistant-server/commit/8353274c2c4726cc1b6389ff9def098cff4b791a))
+- Sleep timer stops at the end of the track without playing the next one (#8989) ([e6cbad2](https://github.com/jrhubott/music-assistant-server/commit/e6cbad2ce5415b074a184703937cd7eb6c6ce887))
+- Fix Sonos restarting a repeating track after a seek or resume with crossfade on (#8988) ([fe3dab3](https://github.com/jrhubott/music-assistant-server/commit/fe3dab3abf2da09c43159f35c101ddeadc156868))
+- Keep AirPlay groups in sync after resume when a speaker has a sync adjust (#8983) ([411d5a9](https://github.com/jrhubott/music-assistant-server/commit/411d5a9f516f82b53bef7b6d2131101b6e970dd7))
+- Say when the Home Assistant plugin is not connected at a Home Assistant sign-in (#8987) ([02766ef](https://github.com/jrhubott/music-assistant-server/commit/02766ef5f8c70ebdf40855a908fc0fbc2dafa9a1))
+- Show discography releases that are on your music services as available (#8975) ([bbceaeb](https://github.com/jrhubott/music-assistant-server/commit/bbceaeb06c0812c5389f70a74d897e02751d2041))
+- Ask the provider only once when refreshing an item (#8984) ([ac2040a](https://github.com/jrhubott/music-assistant-server/commit/ac2040a90dded3c5418d77b4c0aa841c52da8925))
+- Lokalise translations update (#8985) ([3f9d336](https://github.com/jrhubott/music-assistant-server/commit/3f9d336fc2d3cae91913f2582c6d7c96f7e65612))
+- Show new podcast episodes right after a refresh or library sync (#8979) ([c92caad](https://github.com/jrhubott/music-assistant-server/commit/c92caad54f0f02ca0803c55703c5429513f25d83))
+- Clearer and corrected setting help texts (#8980) ([658bb99](https://github.com/jrhubott/music-assistant-server/commit/658bb9993545e0e82b888abbcef2d0743db451b4))
+- Show discography releases you opened before as available (#8966) ([bd853e3](https://github.com/jrhubott/music-assistant-server/commit/bd853e37e1eb0133e8ad3718788ef2927860ae34))
+- Keep an issue that lists the unmaintained providers and when they move (#8978) ([5ff72c8](https://github.com/jrhubott/music-assistant-server/commit/5ff72c8aa27a6984a521a4472cc7aaa6af60bc71))
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612132159
 
 Built 2026-12-13 22:16 UTC from:
