@@ -1,5 +1,33 @@
 # Changelog
 
+## 2.11.0.dev202612162142
+
+Built 2026-12-16 21:59 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/83b25f897c9990fcc9df8e0e387aceb415257ee7) (83b25f897)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/fbd1bb73ec041727da10f0abc7d55e3fec663c95) (fbd1bb73e)
+
+### Server: 16 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/270f1224a4b6...83b25f897c99))
+
+- Fix "(Unknown Album)" in Open Subsonic track titles (#9051) ([ca7a75e](https://github.com/jrhubott/music-assistant-server/commit/ca7a75e02e55ec93326275a918dffd6ae552e85e))
+- Read the provider proxy's token refusals by their reason code (#9030) ([dc1ebc7](https://github.com/jrhubott/music-assistant-server/commit/dc1ebc7485251b7b72ceaa2a2f9fefecca70369e))
+- Keep the provider proxy's aggregates on when it refuses one item (#9045) ([9570b05](https://github.com/jrhubott/music-assistant-server/commit/9570b05935240c43d35eb9b152175b276fee8afa))
+- Keep a Sendspin speaker's own output delay when it connects (#9048) ([7421735](https://github.com/jrhubott/music-assistant-server/commit/74217357d8170bd83b45d8f71ed71bf3745e1a78))
+- ⬆️ Update music-assistant-frontend to 2.17.404 (#9049) ([88a6f20](https://github.com/jrhubott/music-assistant-server/commit/88a6f209a8fff71b1d4ce36b0d263603743f9e2b))
+- Stop a Sendspin track change from replacing another group's music (#9043) ([68f2c73](https://github.com/jrhubott/music-assistant-server/commit/68f2c73241a3c2b82127781acfafc6c81f74e675))
+- Fix the last lines of a process log getting lost after it exits (#9042) ([b55d3c0](https://github.com/jrhubott/music-assistant-server/commit/b55d3c00f7e2bb31c056b53a8c1e0220115f421b))
+- Fix the end of playback being cut off on some Sendspin speakers (#9044) ([168ba1f](https://github.com/jrhubott/music-assistant-server/commit/168ba1f1e8ce1e141d14820e9d9062f51d339a80))
+- Keep 44.1 kHz Qobuz songs playable in migrated playlists (#8905) ([702d339](https://github.com/jrhubott/music-assistant-server/commit/702d33945a2ef52bbe6a11ada43dfaaf3667e082))
+- Keep combined Sendspin speakers muted after a volume change (#9041) ([92431c0](https://github.com/jrhubott/music-assistant-server/commit/92431c0af3b0f67166d08260276b0d1921d5371c))
+- Move the AirPlay write buffer setting into the ffmpeg helper (#9027) ([8faa2fa](https://github.com/jrhubott/music-assistant-server/commit/8faa2fab4b3ecde5ac9ca1702599a6890fb26cfd))
+- Move KION Music to the community catalog (#9038) ([f92ba9c](https://github.com/jrhubott/music-assistant-server/commit/f92ba9c05674d3c602892888b8698252cbe330a5))
+- Stop a group from taking back a speaker that left it by itself (#9026) ([e330505](https://github.com/jrhubott/music-assistant-server/commit/e33050528a646e811f488ecf970b1d44c79d1b6a))
+- Show an error instead of playing an empty announcement when its file can't be loaded (#9031) ([2d5866b](https://github.com/jrhubott/music-assistant-server/commit/2d5866b36f5b1ac629504d094c3da169fa4a2bac))
+- Don't log binary AirPlay metadata as text (#9021) ([742a5f8](https://github.com/jrhubott/music-assistant-server/commit/742a5f89a26084d0ba56c2b446d380a34b6093dc))
+- ⬆️ Update music-assistant-frontend to 2.17.403 (#9034) ([bf8b0ad](https://github.com/jrhubott/music-assistant-server/commit/bf8b0ad8be1c2b6c2b06a465343073b610f4ac2e))
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612161222
 
 Built 2026-12-16 12:42 UTC from:
