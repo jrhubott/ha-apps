@@ -1,5 +1,41 @@
 # Changelog
 
+## 2.11.0.dev202612161222
+
+Built 2026-12-16 12:42 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/270f1224a4b6f27a7cc451f21122f8796f06dcd4) (270f1224a)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/fbd1bb73ec041727da10f0abc7d55e3fec663c95) (fbd1bb73e)
+
+### Server: 24 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/e741863ad780...270f1224a4b6))
+
+- Keep your settings when Music Assistant is open in more than one tab (#9033) ([d5fbafb](https://github.com/jrhubott/music-assistant-server/commit/d5fbafb487cef5cb6b3f30b4a71ea673094f328b))
+- ⬆️ Update music-assistant-models to 1.1.264 (#9032) ([4d070e3](https://github.com/jrhubott/music-assistant-server/commit/4d070e3c7966164e50e9c9a63b0e0aaf276d34d1))
+- Fix finding Qobuz albums by their barcode (#9028) ([3fc21fa](https://github.com/jrhubott/music-assistant-server/commit/3fc21fab2952bdd88d57af0446f8410d59044fa4))
+- Require Home Assistant 2026.12 for the MCP server link (#7486) ([3dd1f82](https://github.com/jrhubott/music-assistant-server/commit/3dd1f8249f6de678f63accd02f6535e3e8890167))
+- Fix Local files audiobook chapters playing Part 10 before Part 2 (#9024) ([147f9ee](https://github.com/jrhubott/music-assistant-server/commit/147f9eee3421ba825f61d6e0c0c628767937c1e9))
+- Use the shared server context helper in Music Quiz and the demo player template (#8958) ([bc118c2](https://github.com/jrhubott/music-assistant-server/commit/bc118c2fab65c277596661383a73dc4ce8854ec1))
+- Resume AirPlay speakers in a paused Sendspin group without reconnecting (#9018) ([b4a3749](https://github.com/jrhubott/music-assistant-server/commit/b4a3749fbc381235f738761a912e9f163f055d25))
+- Stop hiding lights, screens and controllers by default (#9023) ([bc16896](https://github.com/jrhubott/music-assistant-server/commit/bc16896aac504e97ddc652bce5f8205cbc0c2379))
+- Refuse to play media on a light, screen or controller (#9022) ([13d4bf2](https://github.com/jrhubott/music-assistant-server/commit/13d4bf27d55b5d6c15f0e1359788597cf9d49dc3))
+- Add dark and monochrome icon variants for providers, audit and correct others (resolves backlog #158) (#6434) ([a508b76](https://github.com/jrhubott/music-assistant-server/commit/a508b76bc332b87d836346010b356750f937c162))
+- Bandcamp: update bandcamp API library dependency to 0.4.0 (#9019) ([a33d625](https://github.com/jrhubott/music-assistant-server/commit/a33d6259cc18fc455376c38f293cb0a93e98b246))
+- Remove schedule item from Sounds menu (#9009) ([efc2d71](https://github.com/jrhubott/music-assistant-server/commit/efc2d713ac51c0a1ac6873cf24a877a8483b37a9))
+- Remove the empty Plex Connect divider label from the translation source (#9015) ([0b7aa81](https://github.com/jrhubott/music-assistant-server/commit/0b7aa812a630232d4d7c95f9bf390fc47e22b62d))
+- ⬆️ Update music-assistant-frontend to 2.17.402 (#9017) ([d48193f](https://github.com/jrhubott/music-assistant-server/commit/d48193f86f06a5cf143e74bc93b330c844272321))
+- Play Apple Music library songs whose catalog version was replaced (#8904) ([849f9b7](https://github.com/jrhubott/music-assistant-server/commit/849f9b7ef2f9517bce0ae3afd440eea2b0ebc518))
+- Show the formats a DLNA speaker supports in the logs and diagnostics (#9005) ([fd8c7b1](https://github.com/jrhubott/music-assistant-server/commit/fd8c7b1026c2d354576d63d06b758ea11524d557))
+- Fix AI DJ breaks airing too often after the queue changes (#9014) ([ea83e05](https://github.com/jrhubott/music-assistant-server/commit/ea83e050e37c3a2ec9df0d77818bec8ba68d6524))
+- Add a noteworthy-change label for the release blog post (#9013) ([5fd059f](https://github.com/jrhubott/music-assistant-server/commit/5fd059f75bb3327d34cc4e8032da781a8a1ac544))
+- Lokalise translations update (#9011) ([e17e89c](https://github.com/jrhubott/music-assistant-server/commit/e17e89c3604cbd5c0fe24fb6107b91ff13f5101a))
+- Fix live rewind for stations with different service IDs (#9003) ([13bc466](https://github.com/jrhubott/music-assistant-server/commit/13bc466a77eb30099a303cdd9d728819fed80141))
+- Bump ya-passport-auth to 2.2.1 and drop [ma] extra across Yandex providers (#9012) ([08fbe39](https://github.com/jrhubott/music-assistant-server/commit/08fbe395f4f2ed208b6021e9acb1d0e7be636894))
+- Bump actions/checkout from 7.0.0 to 7.0.1 (#9001) ([db1ca72](https://github.com/jrhubott/music-assistant-server/commit/db1ca721a27e9afd9c4e7408a5d9b84b07c6e036))
+- ⬆️ Update music-assistant-frontend to 2.17.401 (#9010) ([a029e61](https://github.com/jrhubott/music-assistant-server/commit/a029e617c4970786f01d70e18039436200fb442c))
+- Keep a playlist in the Endless Mix header while its songs are still coming (#9006) ([d3535a1](https://github.com/jrhubott/music-assistant-server/commit/d3535a19fe85583b0d9c0c8461242a18f83fe11e))
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612150503
 
 Built 2026-12-15 05:20 UTC from:
