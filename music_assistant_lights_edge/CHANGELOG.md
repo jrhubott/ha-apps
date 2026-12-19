@@ -1,5 +1,58 @@
 # Changelog
 
+## 2.12.0.dev202612192026
+
+Built 2026-12-19 20:51 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/f5f783a60a5e165a9fc0526b68b4058b59a106f3) (f5f783a60)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/fbd1bb73ec041727da10f0abc7d55e3fec663c95) (fbd1bb73e)
+
+### Server: 106 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/83b25f897c99...f5f783a60a5e))
+
+- Give every queue an id of its own (#9159) ([6ab0a39](https://github.com/jrhubott/music-assistant-server/commit/6ab0a39f04a01cbd0123a621e4ceebca1f6fbd2a))
+- Show Speaker A/B and other receiver settings for MusicCast receivers (#9166) ([cf0afb1](https://github.com/jrhubott/music-assistant-server/commit/cf0afb176e348393bd74d3c93985c3c224a304a5))
+- BookOrbit: support optional API key authentication (#9082) ([fd260af](https://github.com/jrhubott/music-assistant-server/commit/fd260af357fbe90833c477daf214b2baf54575a5))
+- Show the audio input format and Surround AI of MusicCast receivers (#9167) ([a33018f](https://github.com/jrhubott/music-assistant-server/commit/a33018fbe0c3c3395b4dfc8ed139777742c9f9df))
+- Deezer: create playlists as private (#9168) ([daecbce](https://github.com/jrhubott/music-assistant-server/commit/daecbce896c655f2bade9c4fca58e579d6006851))
+- Rebuild the base images every week when Python or Debian has updates (#8973) ([e57ec8e](https://github.com/jrhubott/music-assistant-server/commit/e57ec8e954828f03feb921a6ea6180759cebc85b))
+- ⬆️ Update music-assistant-models to 1.1.269 (#9164) ([a6e0b95](https://github.com/jrhubott/music-assistant-server/commit/a6e0b954de5705463471e300f9acb582866e6319))
+- ⬆️ Update music-assistant-frontend to 2.17.408 (#9161) ([1e07600](https://github.com/jrhubott/music-assistant-server/commit/1e07600faa78013916f5d0011080540c1972b8df))
+- Clear the Sendspin cover when the next image can't be decoded (#9035) ([fe6e525](https://github.com/jrhubott/music-assistant-server/commit/fe6e52536a1713d0c4e61ac97831ae69058843df))
+- Keep the MusicBrainz linking tests off the network (#9158) ([bf9611b](https://github.com/jrhubott/music-assistant-server/commit/bf9611b8f9422c04a2c5466f1db7e4c3c58e4204))
+- Make the tests ready for queues with an id of their own (#9155) ([57a2dbb](https://github.com/jrhubott/music-assistant-server/commit/57a2dbbb53953129e658a29fe94d8d2b875c4504))
+- Keep the same recording on two discs as two tracks during a library scan (#9156) ([0ff3557](https://github.com/jrhubott/music-assistant-server/commit/0ff3557754c0968975054bcb91931eacae9cb629))
+- Play ambient sounds endlessly instead of repeating a 30 second clip (#9144) ([07a3d8d](https://github.com/jrhubott/music-assistant-server/commit/07a3d8d01d80bb815fd1aa58d7c93975e23847ab))
+- Fix radio stopping after about 10 minutes on Fully Kiosk (#9150) ([af9f02b](https://github.com/jrhubott/music-assistant-server/commit/af9f02b2d0a83529659e914fd1935286d77af03f))
+- Stop listing screen-only Sendspin devices as audio outputs (#9148) ([a8bf009](https://github.com/jrhubott/music-assistant-server/commit/a8bf00981d139964c7658498a08ca72bde58cec0))
+- Keep a player's own queue as its active source under the queue's id (#9091) ([a7fce26](https://github.com/jrhubott/music-assistant-server/commit/a7fce26b05327f95005e23629fe69f3e5da2db41))
+- Add a troubleshooter card for players that play nothing or only noise (#9151) ([7e6a5bd](https://github.com/jrhubott/music-assistant-server/commit/7e6a5bda1dc06552586124f96712f1af8a2929f2))
+- Keep playback responsive while scanning large local music libraries (#9152) ([d3deb49](https://github.com/jrhubott/music-assistant-server/commit/d3deb49f159f54ab5c810e5a89f4e445f8945325))
+- Document how to check library query performance (#9153) ([793717a](https://github.com/jrhubott/music-assistant-server/commit/793717a3f8d86c347ca61eab81b59011fc5cb8f6))
+- TeddyCloud: sign in when the web login is turned on (#9069) ([0d07ca8](https://github.com/jrhubott/music-assistant-server/commit/0d07ca80707d760c559b6e7b9e2ee4505d5c9f17))
+- Migrate SiriusXM favorites saved before the aiosxm swap (#9096) ([5d6f038](https://github.com/jrhubott/music-assistant-server/commit/5d6f038bc4c2aa2891a816aa8bcd28928f3f6bcd))
+- Fix MusicMe sign-in (#9145) ([0b99c39](https://github.com/jrhubott/music-assistant-server/commit/0b99c396afc556097e418fca1349dd92e86e69fa))
+- Ignore album playlists in top-level album folders (#9147) ([2a1cd21](https://github.com/jrhubott/music-assistant-server/commit/2a1cd21adb375c980206e879523b2a8bcb23b9fd))
+- Let the Pocket Casts Up Next and other special folders be played from the UI (#9149) ([4f044ff](https://github.com/jrhubott/music-assistant-server/commit/4f044ffb00690f495ba4518b94666d6733bf34e5))
+- Fix Music Quiz games that can't start with music not shared with guests (#9143) ([ebeb24b](https://github.com/jrhubott/music-assistant-server/commit/ebeb24b65a058afd6fbbbc25e4d34100ea21b6bb))
+- Stop streaming when the last speaker leaves a playing group (#9133) ([513955d](https://github.com/jrhubott/music-assistant-server/commit/513955dea06516152324dd728b321f071a2391e0))
+- Fix dropouts on HLS radio stations that deliver their audio slowly (#9138) ([f8a9425](https://github.com/jrhubott/music-assistant-server/commit/f8a942594f1cc5f494ed27cf08712f27f1ab7853))
+- Fix slow album pages for users with many favorites (#9139) ([9c3544a](https://github.com/jrhubott/music-assistant-server/commit/9c3544a6a29d1b31bbabc698490b369f8e2c1d7b))
+- Fix DLNA players refusing to play uncompressed audio (#9135) ([68997fb](https://github.com/jrhubott/music-assistant-server/commit/68997fb7c62808a549988ba03a2768453049ef2e))
+- Treat station logos Pillow can't decode as missing artwork (#9137) ([4163e93](https://github.com/jrhubott/music-assistant-server/commit/4163e9372a6f99310be2d7ea63cdf6c908abedef))
+- Add the 24-bit setting to HomePod stereo pairs and home theater sets (#9129) ([3971478](https://github.com/jrhubott/music-assistant-server/commit/39714782c60f5418e0cca0f9596895e0d3277997))
+- Start the repeat of a resumed track from its beginning on Sonos (#9132) ([1c9c948](https://github.com/jrhubott/music-assistant-server/commit/1c9c948a61a9d3d8982e09039b9b1fbbec8bc9d0))
+- Let MilkDrop register its relay for remote access (#9131) ([7ef8519](https://github.com/jrhubott/music-assistant-server/commit/7ef85199be62e04fde14fe5fe2dbfafcb6690f40))
+- Speed up Smart Fades beat analysis by running Beat This in FP32 (#9130) ([b85241d](https://github.com/jrhubott/music-assistant-server/commit/b85241d2dd89f69313b719b2b1d7ff8c0f29826d))
+- Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 (#9095) ([189d723](https://github.com/jrhubott/music-assistant-server/commit/189d7237827b99e92a50a925751995a48f659677))
+- Raumfeld: absorb a room's renderer that returned under a new id (#9085) ([9dd83dd](https://github.com/jrhubott/music-assistant-server/commit/9dd83dd76acfefed6005746fa32d6e2293b2b4d7))
+- Update the Spotify Soloist engine right away when it is still on version 1 (#9134) ([59c86d6](https://github.com/jrhubott/music-assistant-server/commit/59c86d6be6a1736f118ceff7bb9ca18ce091851b))
+- Fix iHeartRadio station title showing the raw now playing cart (#9092) ([127d626](https://github.com/jrhubott/music-assistant-server/commit/127d626931647308b386b76e64d4ae9748aeb462))
+- Fix Plex login for an owned server that plex.tv lists as a sync device (#9128) ([41cdc0e](https://github.com/jrhubott/music-assistant-server/commit/41cdc0efa95ed9dc57dbf4cf16a9737f2fdfc760))
+- Fix tracks playing twice on some DLNA renderers (#9113) ([02c68ca](https://github.com/jrhubott/music-assistant-server/commit/02c68caa51ed6ae7af047a559b8fbdd4f456e2f5))
+- …and more, see the compare link
+
+### Frontend: no new commits
+
 ## 2.11.0.dev202612162142
 
 Built 2026-12-16 21:59 UTC from:
