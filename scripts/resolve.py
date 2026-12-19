@@ -74,12 +74,17 @@ def upstream_release(repo: str) -> str | None:
 
 
 def base_image_version(repo: str, sha: str, key: str) -> str:
+    # since upstream #8910 the Dockerfile pins it; older commits name it in release.yml
+    dockerfile = file_at(repo, sha, "Dockerfile")
+    match = re.search(r"^ARG BASE_IMAGE_VERSION=(\S+)", dockerfile, re.MULTILINE)
+    if match and match.group(1) != "latest":
+        return match.group(1)
     workflow = file_at(repo, sha, ".github/workflows/release.yml")
     for name in (key, "STABLE"):
         match = re.search(rf'BASE_IMAGE_VERSION_{name}:\s*"([^"]+)"', workflow)
         if match:
             return match.group(1)
-    raise SystemExit(f"No BASE_IMAGE_VERSION_{key} in {repo}@{sha} release.yml")
+    raise SystemExit(f"No BASE_IMAGE_VERSION in {repo}@{sha} Dockerfile or release.yml")
 
 
 

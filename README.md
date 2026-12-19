@@ -56,8 +56,9 @@ How it is built:
 - The forks' nightly `fork-sync` run merges upstream into `edge` and `stable` and tests them.
 - [`build.yml`](.github/workflows/build.yml) runs hourly at :17 and builds a channel only when one of its branches has a new commit. If a build fails, it is not retried for the same commits; a new commit on either branch of that channel, or a run with `force`, builds again.
   [`scripts/resolve.py`](scripts/resolve.py) builds a channel when its server or frontend commit
-  changed since the last build ([`state.json`](state.json)). Each channel's base image is the one
-  upstream's `release.yml` names for it (`NIGHTLY` for edge, `STABLE` for stable). It is built from source with the server's own
+  changed since the last build ([`state.json`](state.json)). Each channel's base image is the
+  `ARG BASE_IMAGE_VERSION` in the server commit's `Dockerfile` (older commits: the one upstream's
+  `release.yml` names, `NIGHTLY` for edge, `STABLE` for stable). It is built from source with the server's own
   `Dockerfile`, then [`image/`](image) swaps in the fork's frontend wheel and sets
   `MASS_APP_VARS_FILE`. The build fails if `app_secrets.json` shows up.
 - [`scripts/publish.py`](scripts/publish.py) renders [`template/`](template) into the channel's app
