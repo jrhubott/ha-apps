@@ -6,9 +6,9 @@
     "version": "2.12.0.dev202612201820"
   },
   "stable": {
-    "frontend_sha": "440b64bc0a1d8d0e512d270747d25187840499f2",
-    "server_sha": "067d5cbf36b7c9da3841f8afe80b2fb8e9d04715",
-    "tag": "2.10.16.post202612122330",
-    "version": "2.10.16.post202612122330"
+    "frontend_sha": "cd341299a5ac78fd5dd2985a3e6d26e332ef9652",
+    "server_sha": "a77a2233c5d54561fb9a26def759b5e8918da7db",
+    "tag": "2.11.1.post202612201901",
+    "version": "2.11.1.post202612201901"
   }
 }
