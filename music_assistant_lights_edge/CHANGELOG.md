@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.12.0.dev202612201231
+
+Built 2026-12-20 12:48 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/e68f811677f36ffc2169b11b64b0d9a99154da49) (e68f81167)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/fbd1bb73ec041727da10f0abc7d55e3fec663c95) (fbd1bb73e)
+
+### Server: 6 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/f5f783a60a5e...e68f811677f3))
+
+- Play the playlists of a MusicMe library account (#9183) ([3695229](https://github.com/jrhubott/music-assistant-server/commit/3695229805306747aa42afc0a4e76647716b2142))
+- Fix some Sounds episode numbering bugs (#9171) ([9765f14](https://github.com/jrhubott/music-assistant-server/commit/9765f14bf244ca2f9860d61e70fa6159e6f03411))
+- Play commands stay on the speaker they were sent to (#9176) ([f255e18](https://github.com/jrhubott/music-assistant-server/commit/f255e18a39fec32eb9cb5554e2a7488c343dfd87))
+- Start a track added to a cleared queue from its beginning (#9173) ([77cb818](https://github.com/jrhubott/music-assistant-server/commit/77cb818b8f6f78f1323feacde16025acce9df1cc))
+- Snapcast: play a queue with the settings of the speaker that plays it (#9175) ([74413dd](https://github.com/jrhubott/music-assistant-server/commit/74413dd49c48c194fa426a2be9680922d03686d8))
+- Music Quiz: restore the venue's own music on the venue's player (#9174) ([cca939c](https://github.com/jrhubott/music-assistant-server/commit/cca939c1be957b03440d98a22bcc5dcf8afc2627))
+
+### Frontend: no new commits
+
 ## 2.12.0.dev202612192026
 
 Built 2026-12-19 20:51 UTC from:
