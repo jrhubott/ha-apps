@@ -1,5 +1,58 @@
 # Changelog
 
+## 2.12.0.dev202612201926
+
+Built 2026-12-20 19:48 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/e68f811677f36ffc2169b11b64b0d9a99154da49) (e68f81167)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/da06f7bd864baeb8aa4e0cf135b5c12f9f0a2bef) (da06f7bd8)
+
+### Server: no new commits
+
+### Frontend: 48 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/9f596526ea99...da06f7bd864b))
+
+- Properly categorize wma lossless codec and source quality priority (#3692) ([99d4dda](https://github.com/jrhubott/music-assistant-frontend/commit/99d4dda6814391a22b42ae2802ad9775ef047f12))
+- Show every editable playlist in the Add to playlist dialog (#3684) ([ba99c21](https://github.com/jrhubott/music-assistant-frontend/commit/ba99c215c79b944158706325858c3352a9a6c256))
+- Keep your place in a list after using a row's menu (#3686) ([da6a068](https://github.com/jrhubott/music-assistant-frontend/commit/da6a06857f1bccf45a950d99ecd620ce39b9b614))
+- Retire the ListItem and Button wrappers (#3665) ([2570214](https://github.com/jrhubott/music-assistant-frontend/commit/25702147421ffc53db423173889d7df0ad74cd1a))
+- Show the MilkDrop visualizer over remote access (#3682) ([08df8b0](https://github.com/jrhubott/music-assistant-frontend/commit/08df8b08c7ef490081b7fbdac75492655522366b))
+- Update the setup wizard hints now that Spotify Connect and AirPlay Receiver ask for speakers (#3681) ([70a75ae](https://github.com/jrhubott/music-assistant-frontend/commit/70a75ae7e37ffa8982bf26458b51c1d1c06ceebb))
+- Make the player, track and artist in the move or join offer clickable (#3679) ([b1c8101](https://github.com/jrhubott/music-assistant-frontend/commit/b1c8101173f7c44e181a3399f2e7dba679ac9998))
+- Show MilkDrop on cast dashboards and configure dashboards in your profile (#2617) ([7a16424](https://github.com/jrhubott/music-assistant-frontend/commit/7a16424ab7298c684aaf35a5eef75d641b703424))
+- Use lucide icons in player and queue menus (#3667) ([2d98020](https://github.com/jrhubott/music-assistant-frontend/commit/2d98020b90ddee69fc270e5ab27e79e088501aa0))
+- Share the slide dots of the catalog top pick (#3676) ([b75c2bb](https://github.com/jrhubott/music-assistant-frontend/commit/b75c2bbbd171a0cae5a24ddb29468410d70b6424))
+- Stop logging a remote mode timeout after the service worker answered (#3674) ([1d9768b](https://github.com/jrhubott/music-assistant-frontend/commit/1d9768b98f2d1598b48cf1d35a288ae0a62589e2))
+- Stop showing Reconnecting on a normal load from the Home Assistant sidebar (#3673) ([37c8d6a](https://github.com/jrhubott/music-assistant-frontend/commit/37c8d6a1b3a5ce4a45496a3f2bf0e481838298c4))
+- Centre the playing icon in the audiobook chapter list (#3675) ([f90e880](https://github.com/jrhubott/music-assistant-frontend/commit/f90e880b4a0f9714466de8af5aa8bfc003d0ef51))
+- Mark hidden players in the Players settings and hide or show them from the menu (#3672) ([e3ed0d4](https://github.com/jrhubott/music-assistant-frontend/commit/e3ed0d4fbdcd1f77a64f14e903e10792fa94e022))
+- Keep the music playing without asking when a playing speaker leaves its group (#3666) ([28ffdca](https://github.com/jrhubott/music-assistant-frontend/commit/28ffdca4a655fb7151c12b3d341fb343552df57d))
+- Switch to the remaining speaker at once when you take the selected one out of its group (#3663) ([1d9a47d](https://github.com/jrhubott/music-assistant-frontend/commit/1d9a47dabb461fd62a64d6bfaf732dfece78f577))
+- Lokalise translations update (#3664) ([b3ca2b6](https://github.com/jrhubott/music-assistant-frontend/commit/b3ca2b67393cf419205a3870de8d83d30f4f372d))
+- Redesign the Music Quiz TV dashboard (#3654) ([a55b2b1](https://github.com/jrhubott/music-assistant-frontend/commit/a55b2b1b7755bb9f9606fa44790a198895431c54))
+- Hide the statistics row on Discover until there is a play (#3660) ([cf09dbb](https://github.com/jrhubott/music-assistant-frontend/commit/cf09dbbbbfb714c5edb0e9fc53c0e56528ec07cc))
+- Remember the chosen tab of the statistics top items (#3659) ([fc7b535](https://github.com/jrhubott/music-assistant-frontend/commit/fc7b535f36908b8c1781b41c911c7d48bd5e156e))
+- Keep your settings when Music Assistant is open in more than one tab (#3658) ([29de938](https://github.com/jrhubott/music-assistant-frontend/commit/29de9383ba7a105b7f5fe1de46dcdd49382bbbbb))
+- Show discography releases your music services have in colour (#3628) ([f7bdea0](https://github.com/jrhubott/music-assistant-frontend/commit/f7bdea09eafeb2c0e034ddc06a2ddbb580900146))
+- Keep lights, screens and controllers out of the player list (#3657) ([ba0f9c7](https://github.com/jrhubott/music-assistant-frontend/commit/ba0f9c78f9ed62d73aed7a52ab76ff9cf32e13c2))
+- Keep the now-playing equalizer still when reduced motion is on (#3655) ([070feaa](https://github.com/jrhubott/music-assistant-frontend/commit/070feaa9140d2e960f65e2014e2d1019240bf8c7))
+- Show the ghost-outline button's outline at full strength (#3656) ([7a60023](https://github.com/jrhubott/music-assistant-frontend/commit/7a60023974d1684072d63e38cb50de5b8efc560e))
+- Make the move or join offer stand out and close it for now only (#3650) ([17c0df3](https://github.com/jrhubott/music-assistant-frontend/commit/17c0df3b0a0427bc52871cb74b4d5b19d7a277a8))
+- Show the Title Reveal round on the Music Quiz TV dashboard (#3653) ([3509581](https://github.com/jrhubott/music-assistant-frontend/commit/35095811bb6d3dda0e33e5caec579ba0ba4fd588))
+- Add a podcast by its URL from the Podcasts page (#3652) ([2dfbab7](https://github.com/jrhubott/music-assistant-frontend/commit/2dfbab7f815e1733bbb41bb28d3e3cd8480c2825))
+- Give the Music Quiz leaderboard more room when playing along (#3651) ([e77d358](https://github.com/jrhubott/music-assistant-frontend/commit/e77d35886be957afcfe7674a195b7ef55fb1629e))
+- Stop the Music Quiz setup summary values competing with the Change buttons (#3649) ([4c1a23e](https://github.com/jrhubott/music-assistant-frontend/commit/4c1a23ed56763be31a9fb5bc04fb79cbd89934fe))
+- Remove the rank numbers from an artist's top tracks (#3648) ([ce7d79d](https://github.com/jrhubott/music-assistant-frontend/commit/ce7d79de35affbdc16910c9acb7e58a9a013c5ef))
+- Show the queue's sources as a compact header row instead of pills (#3640) ([37ab471](https://github.com/jrhubott/music-assistant-frontend/commit/37ab47175f4ecfd55e893be00aa336477db14373))
+- Add a noteworthy-change label for the release blog post (#3646) ([222f20d](https://github.com/jrhubott/music-assistant-frontend/commit/222f20ddaad1b17e96e4bd52a04b46bfb779f6a2))
+- Open the buffered queue item info on tap (#3645) ([b4e6842](https://github.com/jrhubott/music-assistant-frontend/commit/b4e6842edd7f14b8a7d65d5e00518ee2e82b60b6))
+- Reload an outdated tab when a page no longer loads after an update (#3610) ([988ea14](https://github.com/jrhubott/music-assistant-frontend/commit/988ea1467e282b0b670f53fc032ff95a3f526bc2))
+- Keep toasts above the player bar on desktop (#3641) ([527058a](https://github.com/jrhubott/music-assistant-frontend/commit/527058a8c598e13b024d41e89f1c6a8a5890a3b5))
+- Use one rule for who can join a player's group (#3639) ([d547d4a](https://github.com/jrhubott/music-assistant-frontend/commit/d547d4a21e65f46a983621de1b3212561f79b037))
+- Show what's new in the Marketplace details of a community provider (#3638) ([53f8163](https://github.com/jrhubott/music-assistant-frontend/commit/53f816385034561642abf4cc87c241431b51e962))
+- Show the track version in the queue (#3635) ([215a6cc](https://github.com/jrhubott/music-assistant-frontend/commit/215a6cc38949a4b8bce828c11d195572aa407bb9))
+- Move music to another player straight from the player list (#3637) ([f92493f](https://github.com/jrhubott/music-assistant-frontend/commit/f92493f48629f907d44f74e40d64e4085f8d4492))
+- …and more, see the compare link
+
 ## 2.12.0.dev202612201820
 
 Built 2026-12-20 18:46 UTC from:
