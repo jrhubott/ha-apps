@@ -4,7 +4,7 @@ Each channel in channels.json builds the tips of a branch of the server and fron
 
 - edge: the forks' `edge` branches (upstream dev/main plus the feature branches merged into them).
   Versions are the upstream nightly base plus the build time: 2.11.0.dev202611170630.
-- stable: the forks' `stable` branches (upstream stable plus stable-based fixes). Versions are the
+- stable: the forks' `stable` branches (upstream stable plus the same feature branches as edge). Versions are the
   latest upstream release plus the build time: 2.10.12.post202611170630. Not `.dev`: a stable
   server with a `.dev` version points its dashboards at the nightly web frontend.
 

@@ -19,7 +19,7 @@ it from the repository URL), for example `d4cd87db_music_assistant_lights_edge`.
 | App | Folder and slug | What it is |
 |---|---|---|
 | Music Assistant Edge (jrhubott) | `music_assistant_lights_edge` | Upstream Music Assistant `dev`/`main` plus the feature branches merged into the forks' `edge` branches (fixes and features in progress) |
-| Music Assistant Stable (jrhubott) | `music_assistant_jrhubott_stable` | Upstream Music Assistant `stable` (the latest release plus backports about to be released) plus the stable-based fixes merged into the forks' `stable` branches |
+| Music Assistant Stable (jrhubott) | `music_assistant_jrhubott_stable` | Upstream Music Assistant `stable` (the latest release plus backports about to be released) plus the same feature branches as Edge, merged into the forks' `stable` branches |
 
 The Edge slug still says `lights` from the app's first name; it was kept so existing installs keep
 their data. An app shows up in the store once its first image is built and its folder is committed.
@@ -37,8 +37,8 @@ app at a time: they all use the host network on ports 8095 and 8094. Versions lo
 
 ## Music Assistant Stable (jrhubott)
 
-The same, built from the forks' `stable` branches: upstream `stable` plus stable-based ports of
-features, merged in by hand. The same nightly `fork-sync` run merges upstream `stable` in. Versions
+The same, built from the forks' `stable` branches: upstream `stable` plus the same feature
+branches as Edge (since 2.11.1), merged in by hand. The same nightly `fork-sync` run merges upstream `stable` in. Versions
 look like `2.10.12.post202611181417` (the latest upstream release plus build time). They are not
 `.dev` versions, because a stable server with a `.dev` version points its dashboards at the
 nightly web frontend.

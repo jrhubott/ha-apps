@@ -1,6 +1,6 @@
 # Music Assistant Stable (jrhubott)
 
-An unofficial build of the [Music Assistant](https://music-assistant.io) server: the latest upstream stable release plus jrhubott's stable-based fixes.
+An unofficial build of the [Music Assistant](https://music-assistant.io) server: the latest upstream stable release plus jrhubott's feature branches (the same ones as Edge).
 It is built from source from the `stable` branches of the
 [server](https://github.com/jrhubott/music-assistant-server) and
 [frontend](https://github.com/jrhubott/music-assistant-frontend) forks, which follow

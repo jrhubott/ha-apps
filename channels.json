@@ -24,7 +24,7 @@
       "server_branch": "stable",
       "frontend_branch": "stable",
       "version_base": "release",
-      "summary": "the latest upstream stable release plus jrhubott's stable-based fixes",
+      "summary": "the latest upstream stable release plus jrhubott's feature branches (the same ones as Edge)",
       "source": "upstream's `stable` branch (the latest release plus backports about to be released)",
       "data_note": "This app runs upstream's stable branch. You can copy data into it from the official app or another app on the same stable version, but not from Edge: edge data can have a newer schema."
     }
