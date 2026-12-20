@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.12.0.dev202612201820
+
+Built 2026-12-20 18:46 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/e68f811677f36ffc2169b11b64b0d9a99154da49) (e68f81167)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/9f596526ea9972df5b2621542e8abb560358a34e) (9f596526e)
+
+### Server: no new commits
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/fbd1bb73ec04...9f596526ea99))
+
+- Add a queue-all button to the artist Top tracks row ([2478e3d](https://github.com/jrhubott/music-assistant-frontend/commit/2478e3dcc38b0d298d17e95d8a55e759d5b1f2ad))
+
 ## 2.12.0.dev202612201231
 
 Built 2026-12-20 12:48 UTC from:
