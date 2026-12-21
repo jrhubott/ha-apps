@@ -1,5 +1,52 @@
 # Changelog
 
+## 2.12.0.dev202612211754
+
+Built 2026-12-21 18:05 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/f48b93c7eec545cccfabd81c165999f38ee204e0) (f48b93c7e)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/30ba0d310be48a648dc8cc3f405a1c8e046c0233) (30ba0d310)
+
+### Server: 30 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/e68f811677f3...f48b93c7eec5))
+
+- Fix YouTube Music Fast stream profile not starting tracks (#9208) ([a707524](https://github.com/jrhubott/music-assistant-server/commit/a7075244f3ed45b08331784e75bb664093f902c2))
+- Show the newest Nugs.net shows first on an artist page (#9209) ([0b51893](https://github.com/jrhubott/music-assistant-server/commit/0b518932369b695dbe1ffdfbaec401c8290c5fa1))
+- Only follow stream URLs from radio playlists and keep URL inputs off local protocols (#9218) ([026630c](https://github.com/jrhubott/music-assistant-server/commit/026630cbd0d7af51b3680541b83ca6830320df21))
+- Show SiriusXM live song titles when the song actually plays (#9073) ([5fafc21](https://github.com/jrhubott/music-assistant-server/commit/5fafc215087b44497a32298c31e5ed3e99ae2d52))
+- Play from another source when the Plex server is offline (#9219) ([11a8dca](https://github.com/jrhubott/music-assistant-server/commit/11a8dca52afdb2c30e355c20622876b7bfb8ce3a))
+- ⬆️ Update music-assistant-models to 1.1.270 (#9220) ([1fb59b0](https://github.com/jrhubott/music-assistant-server/commit/1fb59b0fa0c8a0517f09763f14b7ab9a870acbc6))
+- Improve Smart Fades timing around vocals, beats and bass (#9126) ([2d52f16](https://github.com/jrhubott/music-assistant-server/commit/2d52f169a1cc106cd905750c91b6587009f61632))
+- Bump async-upnp-client from 0.49.1 to 0.49.2 (#9196) ([0eeab3b](https://github.com/jrhubott/music-assistant-server/commit/0eeab3b5e200cd7b1ff2fab7d15b11a9e9f66cb3))
+- Bump pyyaml from 6.0.3 to 6.0.5 (#9194) ([9fad446](https://github.com/jrhubott/music-assistant-server/commit/9fad446ca53e9b466a366c9f7f00349f21f788c9))
+- Fix Local files sync failing after a folder is moved or renamed (#9207) ([cf54427](https://github.com/jrhubott/music-assistant-server/commit/cf5442751abe587bd4226f5d3aec8110683ce1c4))
+- Remove the obsolete Bose SoundTouch preset migration (#9215) ([11603b5](https://github.com/jrhubott/music-assistant-server/commit/11603b5413f7e1461d3db1afd7313623e2bb1c85))
+- Apply dashboard settings to dashboards opened by URL (#9214) ([362198d](https://github.com/jrhubott/music-assistant-server/commit/362198db61c510e3f04eff11073ebea95b42c141))
+- Let live announcements register their own remote access channel (#9154) ([b597ff5](https://github.com/jrhubott/music-assistant-server/commit/b597ff5b6669946b91fb602de90d4e5ad02440ed))
+- Skip untitled YouTube Music home sections in recommendations (#9205) ([ce748a2](https://github.com/jrhubott/music-assistant-server/commit/ce748a28abd051dcd126dfad3e8f46157b929ca2))
+- Let AI Radio segments play less often than once an hour (#9211) ([d358455](https://github.com/jrhubott/music-assistant-server/commit/d358455f328378d6b596ddb9d704583e86ed29f2))
+- Keep Smart Fades from ending a blend one bar early (#9213) ([d29bdcd](https://github.com/jrhubott/music-assistant-server/commit/d29bdcd43b6f6c7ce64e758cacc6909112738042))
+- Install aiolibdatachannel from PyPI instead of building our fork (#9212) ([2e2cad1](https://github.com/jrhubott/music-assistant-server/commit/2e2cad1d814434af1a0aebfcee22fa2802ca5777))
+- Keep PR labels a maintainer set by hand (#9210) ([06f5cad](https://github.com/jrhubott/music-assistant-server/commit/06f5cad59f46ce7f913765b29d7a57ac9aeafa4b))
+- Fix flaky Spotify provider proxy test on busy CI runners (#9203) ([09cf1dc](https://github.com/jrhubott/music-assistant-server/commit/09cf1dcb7a3ba68a819b3112b73252f6422d4b13))
+- ⬆️ Update music-assistant-frontend to 2.17.409 (#9201) ([d37a863](https://github.com/jrhubott/music-assistant-server/commit/d37a863e0ed5043a522fc12d75ebe9b9a24695b8))
+- ⬆️ Update base image to 1.7.5 (#9200) ([34af6d6](https://github.com/jrhubott/music-assistant-server/commit/34af6d600d1dcd26a7acf3a8ac1188f93f224ddf))
+- Offer the tuner as the input a MusicCast zone switches to (#9189) ([46c27c5](https://github.com/jrhubott/music-assistant-server/commit/46c27c58dae850835a8b8f20b3e5bbc780afd979))
+- Mark DRM protected SoundCloud tracks unavailable (#9192) ([5c11f38](https://github.com/jrhubott/music-assistant-server/commit/5c11f38ad08f82fcb7cc17e231d580971d3a10e0))
+- Free AmpliPi sources held by idle rooms when another room needs one (#9198) ([e8eea9f](https://github.com/jrhubott/music-assistant-server/commit/e8eea9f18fdeff3bf26fdd1aa63ba03889405885))
+- Add tests for the MusicCast player provider (#9190) ([5f3378f](https://github.com/jrhubott/music-assistant-server/commit/5f3378fb56fa12f673eba6941b8c159e42fc583c))
+- Keep a group together when its leader is unchecked in the member list (#9186) ([994933f](https://github.com/jrhubott/music-assistant-server/commit/994933fb5afab9d0585e41cb83b5d9a45d9ab7e3))
+- Selecting another speaker's queue as a source moves the music over (#9185) ([1ad54f6](https://github.com/jrhubott/music-assistant-server/commit/1ad54f637c672b4a00fcea095df5a94b2ace0ee8))
+- Fix the fanart.tv personal API key being ignored (#9184) ([e747f77](https://github.com/jrhubott/music-assistant-server/commit/e747f7794d5eddcaa092a269d924559b5dc781d0))
+- Keep syncing Spotify playlists when the shared app is rate limited (#9182) ([466a05f](https://github.com/jrhubott/music-assistant-server/commit/466a05f6be2be52203cce0ed3eacc369beceea0d))
+- Moving music to another speaker moves the queue itself (#9180) ([5a49eed](https://github.com/jrhubott/music-assistant-server/commit/5a49eedc6633fa47107350dbc8e73bc2ba42114e))
+
+### Frontend: 4 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/da06f7bd864b...30ba0d310be4))
+
+- Fix squeezed DSP sliders on phones and in narrow windows (#3683) ([44fbba0](https://github.com/jrhubott/music-assistant-frontend/commit/44fbba09f914340ef9806824e77174a906116edf))
+- Fix AI Radio "every N minutes" falling back to 60 after a save (#3701) ([bb6b22d](https://github.com/jrhubott/music-assistant-frontend/commit/bb6b22d9e56577a8be3bc6d97054ecc5c0f46b2b))
+- Switch to the speaker that got the queue when you take the leader out of a stopped group (#3696) ([4842dab](https://github.com/jrhubott/music-assistant-frontend/commit/4842dab06715526c4961fffe42d29126f4c0dedb))
+- Migrate Remote Access settings to shadcn-vue (#3690) ([a1a2c1f](https://github.com/jrhubott/music-assistant-frontend/commit/a1a2c1f082d24a8fee1d7a987ce409c9942e7793))
+
 ## 2.12.0.dev202612201926
 
 Built 2026-12-20 19:48 UTC from:
