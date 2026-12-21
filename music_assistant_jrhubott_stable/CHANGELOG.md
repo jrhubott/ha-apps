@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.11.1.post202612212330
+
+Built 2026-12-21 23:53 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/e0577e04a045c53c9d43de67049494ffea0022fa) (e0577e04a)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/41e9b84e8ef3c832a83ce06db1ddd5e1c65fbf41) (41e9b84e8)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: 2 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/a77a2233c5d5...e0577e04a045))
+
+- Let party guests use reactions, host mode and guest tokens again ([825241c](https://github.com/jrhubott/music-assistant-server/commit/825241cdc694dc765aa78b041c477b00a3da425e))
+- Party: add guest Wi-Fi settings for a QR code on the party screen ([e7d34f2](https://github.com/jrhubott/music-assistant-server/commit/e7d34f24aa5c19091bac15c33e9800884ed892ae))
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/cd341299a5ac...41e9b84e8ef3))
+
+- Party: show a guest Wi-Fi QR code on the party screen ([d3b4a5a](https://github.com/jrhubott/music-assistant-frontend/commit/d3b4a5a9182e28ab1e62ea92a14d81ff5e89946c))
+
 ## 2.11.1.post202612201901
 
 Built 2026-12-20 19:26 UTC from:
