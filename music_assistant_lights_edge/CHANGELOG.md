@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.12.0.dev202612222321
+
+Built 2026-12-22 23:50 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/0a6b0cc79773df6700366be5c02a6737b24f5e58) (0a6b0cc79)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/b63fc38e51aed9174f6659a73428a92919974384) (b63fc38e5)
+- plugins [`v0.4.0`](https://github.com/jrhubott/music-assistant-plugins/tree/565a786937c84aeaae151622e883ab130ca6619b) (565a78693)
+
+### Server: no new commits
+
+### Frontend: no new commits
+
+### Plugins: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-plugins/compare/d0ec03618057...565a786937c8))
+
+- Add House Party (#2) ([565a786](https://github.com/jrhubott/music-assistant-plugins/commit/565a786937c84aeaae151622e883ab130ca6619b))
+
 ## 2.12.0.dev202612222205
 
 Built 2026-12-22 22:29 UTC from:

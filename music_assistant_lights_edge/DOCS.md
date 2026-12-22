@@ -11,12 +11,16 @@ Only run one Music Assistant app at a time: they all use the host network on por
 
 ## Extra plugins
 
-This app includes two [plugins](https://github.com/jrhubott/music-assistant-plugins). Add them in the
+This app includes three [plugins](https://github.com/jrhubott/music-assistant-plugins). Add them in the
 settings of Music Assistant.
 
 - Light Controller drives Hue lights and E1.31 lights from the music. Do not run it and the Hue plugin
   on the same Hue bridge or Zigbee network at the same time.
 - ElevenLabs Text-to-speech speaks with the voices of your ElevenLabs account.
+- House Party lets guests request songs from their phone, and a screen shows the queue, the lyrics and
+  the reactions. If Party is set up, House Party copies its settings and switches Party off when it
+  first starts. TVs then need a new link, and guests have to scan the new QR code. See its
+  [documentation](https://github.com/jrhubott/music-assistant-plugins/blob/main/providers/house_party/README.md).
 
 ## Service credentials
 
