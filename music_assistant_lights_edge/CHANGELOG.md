@@ -1,5 +1,30 @@
 # Changelog
 
+## 2.12.0.dev202612220751
+
+Built 2026-12-22 08:14 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/8796571f1c27e22622334ae704dc0de65ef55051) (8796571f1)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/b48f187e0e51fa998c92be3900892b8a7e648159) (b48f187e0)
+
+### Server: 7 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/716f379745e5...8796571f1c27))
+
+- Name the Apple Music user as the owner of their own playlists ([599196b](https://github.com/jrhubott/music-assistant-server/commit/599196b5c5edb38e99e48571a73e799e38038582))
+- ElevenLabs: default to Eleven v4 and leave out the settings it lacks ([4902045](https://github.com/jrhubott/music-assistant-server/commit/4902045baf679be3556fd43c12f71d6f17f73799))
+- Use the album colors in Hue Awesome mode ([ab6a5f8](https://github.com/jrhubott/music-assistant-server/commit/ab6a5f831b6aa1ccd91633582751ebdb8603cb42))
+- AI Radio: try out hosts, adjustable voice fades, party requests and delivery cues ([26632ee](https://github.com/jrhubott/music-assistant-server/commit/26632eeb8e138f950cd9c7d972d86547e60c1d9d))
+- ElevenLabs: add voice style settings and delivery cues ([9d22be9](https://github.com/jrhubott/music-assistant-server/commit/9d22be94c858f48bd0a3328502f1a495bfca8de5))
+- Lokalise translations update (#9248) ([0a358c2](https://github.com/jrhubott/music-assistant-server/commit/0a358c2ab992d4b934f4d97d64f3697fe690e9e3))
+- ⬆️ Update music-assistant-frontend to 2.17.410 (#9247) ([e9bc3e4](https://github.com/jrhubott/music-assistant-server/commit/e9bc3e40998c4f7da0502b133919a265de53c33a))
+
+### Frontend: 5 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/1d90dce20a13...b48f187e0e51))
+
+- Party: show reactions as images instead of text emojis ([3ea4af2](https://github.com/jrhubott/music-assistant-frontend/commit/3ea4af22d7fae1c02f5994f22aa371f8298d126f))
+- Name the account in provider icon tooltips ([fa62d1a](https://github.com/jrhubott/music-assistant-frontend/commit/fa62d1a263cdd4ade883e5416e6f30093e24bcac))
+- Party: keep the screen updating after a server restart ([d70d156](https://github.com/jrhubott/music-assistant-frontend/commit/d70d156f0e9ef9b58dfd8e666ceee46381844f0c))
+- Disable settings whose dependency is itself disabled ([bd97fa2](https://github.com/jrhubott/music-assistant-frontend/commit/bd97fa2f6bbd83a995c924938f620c793d7132f8))
+- AI Radio: try out a host or segment on the selected player ([e5190e2](https://github.com/jrhubott/music-assistant-frontend/commit/e5190e2c7ac0094949329bc9f9a3ede73b3b050f))
+
 ## 2.12.0.dev202612220730
 
 Built 2026-12-22 07:50 UTC from:
