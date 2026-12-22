@@ -1,5 +1,20 @@
 # Changelog
 
+## 2.11.1.post202612220325
+
+Built 2026-12-22 03:41 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/4d805fa1724e6b515a4bd844c4392235e17ba914) (4d805fa17)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/3690ffd164a00eb3dc2ec08d33a453227a079d5f) (3690ffd16)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-server/compare/96c521246484...4d805fa1724e))
+
+- Add ElevenLabs text-to-speech provider ([6db55d5](https://github.com/jrhubott/music-assistant-server/commit/6db55d5e1bd7b6761d07182b5d7671f45ec40309))
+
+### Frontend: no new commits
+
 ## 2.11.1.post202612220239
 
 Built 2026-12-22 03:05 UTC from:

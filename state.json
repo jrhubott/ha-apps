@@ -7,8 +7,8 @@
   },
   "stable": {
     "frontend_sha": "3690ffd164a00eb3dc2ec08d33a453227a079d5f",
-    "server_sha": "96c521246484e42fd0b2d7eb10cc2562aa6f4428",
-    "tag": "2.11.1.post202612220239",
-    "version": "2.11.1.post202612220239"
+    "server_sha": "4d805fa1724e6b515a4bd844c4392235e17ba914",
+    "tag": "2.11.1.post202612220325",
+    "version": "2.11.1.post202612220325"
   }
 }

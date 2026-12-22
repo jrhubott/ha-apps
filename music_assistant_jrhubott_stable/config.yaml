@@ -1,5 +1,5 @@
 name: "Music Assistant Stable (jrhubott)"
-version: "2.11.1.post202612220239"
+version: "2.11.1.post202612220325"
 slug: music_assistant_jrhubott_stable
 description: >-
   Unofficial Music Assistant build: the latest upstream stable release plus jrhubott's feature branches (the same ones as Edge). Built from
