@@ -1,5 +1,60 @@
 # Changelog
 
+## 2.12.0.dev202612222030
+
+Built 2026-12-22 20:47 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/9762dfaa623ba5ef196752a94d8f18fda45f3c71) (9762dfaa6)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/b63fc38e51aed9174f6659a73428a92919974384) (b63fc38e5)
+- Light Controller plugin [`v0.1.0`](https://github.com/jrhubott/light-controller/tree/044f6f937ec83d0a29c0cb1572a63a4816b109b0) (044f6f937)
+
+### Server: 27 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/8796571f1c27...9762dfaa623b))
+
+- Ask in the pull request form for the issue or request a change is for (#9272) ([88483f9](https://github.com/jrhubott/music-assistant-server/commit/88483f9f76eec340c4f81e164abcc6945f3006c9))
+- Test the Sendspin leader hand-over with every kind of follower (#9274) ([6fad480](https://github.com/jrhubott/music-assistant-server/commit/6fad48003f83c91aaee3247ba13578917e3de496))
+- Avoid track fade-outs when sampling CLAP windows (#9120) ([99a6e86](https://github.com/jrhubott/music-assistant-server/commit/99a6e86c44ff56d4a0d5052c89d597a82357b3ee))
+- Normalize CLAP input windows to −26 LUFS for consistent sonic similarity (#9142) ([11bad8b](https://github.com/jrhubott/music-assistant-server/commit/11bad8bc13ad88d633e3b4e5e577bfb105530b7a))
+- Keep the music playing without a gap when the leading speaker leaves a group (#9234) ([1727092](https://github.com/jrhubott/music-assistant-server/commit/1727092fba13e246ecd8b772517d89d238fbb2dd))
+- Choose per player whether radio and live sources send track info too (#9271) ([f919114](https://github.com/jrhubott/music-assistant-server/commit/f919114b72a0dd38bb4330ea13f10a61786669b5))
+- Play a stereo Sendspin speaker in stereo when it is combined with a subwoofer (#9262) ([986c414](https://github.com/jrhubott/music-assistant-server/commit/986c4142cbf42324a4754e12dc8269fd32f480bf))
+- Follow Bot-MArley's repo to its new name (#9269) ([2736dc6](https://github.com/jrhubott/music-assistant-server/commit/2736dc642f8439a0696bcc5d26a81f93eb988e61))
+- Point to the Apple Home speaker access setting when an AirPlay speaker refuses to connect (#9264) ([03411a6](https://github.com/jrhubott/music-assistant-server/commit/03411a608f379fdc8c8c5f90b0736ca965ea7bce))
+- Spotify: Expose browse folders as Discover rows (#9124) ([f93056e](https://github.com/jrhubott/music-assistant-server/commit/f93056e07f7cc64425ede4b46748bb6fde5e93d1))
+- Keep the last three log files instead of one (#9163) ([afe783f](https://github.com/jrhubott/music-assistant-server/commit/afe783fd0de4c3f51b422612e4e5da87cf8f9916))
+- Update Yandex Station to v1.9.2 and bump ya-passport-auth to 2.3.0 for inline Yandex providers (#9141) ([094ae73](https://github.com/jrhubott/music-assistant-server/commit/094ae73623be2ad7f2e83ef3838eed762c320718))
+- Alexa provider is deprecated. Switch to Alexa Devices from the Community Catalog (#9181) ([f273e7c](https://github.com/jrhubott/music-assistant-server/commit/f273e7cef756ed7981536c9921fa8a76c0dbd64f))
+- TeddyCloud: option to skip the check of the SSL certificate (#9187) ([45951c2](https://github.com/jrhubott/music-assistant-server/commit/45951c2b5f1b69882b7ecb7c26409e78322803d3))
+- Bump actions/create-github-app-token from 3.4.0 to 3.5.0 (#9236) ([0787bb4](https://github.com/jrhubott/music-assistant-server/commit/0787bb42b7dcca56693b99e3bc26f51388f8e851))
+- Fix gaps between tracks on DLNA players (#9177) ([69c1615](https://github.com/jrhubott/music-assistant-server/commit/69c161528c3e36a246204b53fb8674424a0be97d))
+- Don't replay a radio stream that ended on Sonos speakers (#9179) ([79fea67](https://github.com/jrhubott/music-assistant-server/commit/79fea67e65209f8b2d0b13cd7431a920255f8f12))
+- Fix white noise on MPD players playing 24-bit uncompressed audio (#9222) ([04b5a41](https://github.com/jrhubott/music-assistant-server/commit/04b5a4151b5e6d1e65681d498e7e616db42a7d87))
+- Keep radio song info updating on an AirPlay group after its leading speaker leaves (#9227) ([b84cb4d](https://github.com/jrhubott/music-assistant-server/commit/b84cb4d93896724ff3d582c056939bff23016342))
+- Keep a Snapcast group's stream for the speakers that stay when their leader leaves (#9228) ([1ab552f](https://github.com/jrhubott/music-assistant-server/commit/1ab552fb19d09c21ef775f19ee76e2cf1ca53646))
+- Show the right position at once when the leading speaker of a Sendspin group changes (#9229) ([169574c](https://github.com/jrhubott/music-assistant-server/commit/169574c0e57d45b3197802eb5174057259db5b25))
+- Resume Spotify Connect after announcements (#9232) ([462b9fc](https://github.com/jrhubott/music-assistant-server/commit/462b9fc2b1928623f1f0f78de017f9d21256d1f0))
+- Restore CodSpeed benchmarks on GitHub runners (#9233) ([1946417](https://github.com/jrhubott/music-assistant-server/commit/1946417122fd63105d8b3e0bc4002e893c8bca0b))
+- Add an option to keep genres exactly as tagged (#9235) ([da0e9c0](https://github.com/jrhubott/music-assistant-server/commit/da0e9c0119c4d7c556c14d9cc233e8b20ab94e7f))
+- Hand a group over in one place when its AirPlay leader loses its stream (#9243) ([43be180](https://github.com/jrhubott/music-assistant-server/commit/43be18097b36e3d24d8a89428c26696c6c727fd7))
+- Play a Home Assistant TTS message once instead of as a radio station (#9178) ([5aa7d4e](https://github.com/jrhubott/music-assistant-server/commit/5aa7d4eba7eaa71db5d929290f8347dbbba46fa2))
+- Pass enums as-is to config entries (#9246) ([e4ac0f3](https://github.com/jrhubott/music-assistant-server/commit/e4ac0f3a395e88a5e4f3d87b62cb597e0df4f600))
+
+### Frontend: 14 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/b48f187e0e51...b63fc38e51ae))
+
+- Add test ids to the move or join offer and the player bar's player button (#3740) ([1523fd9](https://github.com/jrhubott/music-assistant-frontend/commit/1523fd9a57235dc83201520cf70d079005b4050b))
+- Replace provider settings warning and loading controls (#3698) ([086d235](https://github.com/jrhubott/music-assistant-frontend/commit/086d2353a95ca0b5e23e553f82ab7626b560b862))
+- Ask in the pull request form for the issue or request a change is for (#3738) ([0c22b21](https://github.com/jrhubott/music-assistant-frontend/commit/0c22b21acd876eaae704c758d23bada9f2d1b5f8))
+- Replace Vuetify components in genre management (#3699) ([fce8c86](https://github.com/jrhubott/music-assistant-frontend/commit/fce8c86dc53cbc11c2c24077e8b05789880e7ff3))
+- Hide alias, merge and restore defaults while genres are kept exactly as tagged (#3708) ([5b763e5](https://github.com/jrhubott/music-assistant-frontend/commit/5b763e5ce4b2d68cc36c8ddda0e6b7e5155e4eb7))
+- Add the album artists only filter to genre pages (#3724) ([3c121a7](https://github.com/jrhubott/music-assistant-frontend/commit/3c121a7cbb75eaae03932728de626d71b557700d))
+- Keep the now playing artwork steady during AI Radio host breaks (#3727) ([1ba1f04](https://github.com/jrhubott/music-assistant-frontend/commit/1ba1f04d05b9385f455a880d0c893f14aed7b0bb))
+- Show "Speaker" instead of "Center" when combining a speaker with a subwoofer (#3737) ([37d40e4](https://github.com/jrhubott/music-assistant-frontend/commit/37d40e4d21228faa4790edb7467e383886736361))
+- Update Release Drafter to 8.0.0 (#3707) ([7721849](https://github.com/jrhubott/music-assistant-frontend/commit/7721849baddeab9067fe34bc91288adfb7ef4b4b))
+- Fit the settings of a multi-channel player to a stereo speaker with a subwoofer (#3734) ([f8cdf3b](https://github.com/jrhubott/music-assistant-frontend/commit/f8cdf3b94b76b572e9bfbe9049b8a01080676fc5))
+- Follow Bot-MArley's repo to its new name (#3735) ([beb651a](https://github.com/jrhubott/music-assistant-frontend/commit/beb651a62eff9f8ffb5facafeba8ee50bb330c94))
+- Bump peter-evans/create-pull-request from 8.1.3 to 8.1.4 (#3729) ([b76d61f](https://github.com/jrhubott/music-assistant-frontend/commit/b76d61f8a7d0ce1a84a8907953adc837e1c3047f))
+- Bump actions/create-github-app-token from 3.4.0 to 3.5.0 (#3728) ([e955c51](https://github.com/jrhubott/music-assistant-frontend/commit/e955c51e191fb2c15d99e9b263d37d749ede7460))
+- Lokalise translations update (#3725) ([053c569](https://github.com/jrhubott/music-assistant-frontend/commit/053c569f727b27bd2bdab45059ac10db96b650a6))
+
 ## 2.12.0.dev202612220751
 
 Built 2026-12-22 08:14 UTC from:

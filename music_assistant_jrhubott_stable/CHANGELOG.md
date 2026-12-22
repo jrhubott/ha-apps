@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.11.1.post202612222030
+
+Built 2026-12-22 20:47 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/9e24ba1d30395c02ecd31c9ea6ecdc16776a18ca) (9e24ba1d3)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/acf15e2f0a2f5fbee9d38daa2eda5ade9533667e) (acf15e2f0)
+- Light Controller plugin [`v0.1.0`](https://github.com/jrhubott/light-controller/tree/044f6f937ec83d0a29c0cb1572a63a4816b109b0) (044f6f937)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: no new commits
+
+### Frontend: no new commits
+
 ## 2.11.1.post202612220751
 
 Built 2026-12-22 08:14 UTC from:

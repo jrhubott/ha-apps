@@ -9,6 +9,12 @@ there, not to the Music Assistant project.
 
 Only run one Music Assistant app at a time: they all use the host network on ports 8095 and 8094.
 
+## Light Controller
+
+This app includes the [Light Controller](https://github.com/jrhubott/light-controller) plugin, which
+drives Hue lights and E1.31 lights from the music. Add it in the settings of Music Assistant. Do not run
+it and the Hue plugin on the same Hue bridge or Zigbee network at the same time.
+
 ## Service credentials
 
 Official Music Assistant builds ship API keys for services such as Spotify, Qobuz, Tidal and
