@@ -1,5 +1,56 @@
 # Changelog
 
+## 2.12.0.dev202612220341
+
+Built 2026-12-22 03:50 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/716f379745e5a1f621f60e0bcf9480fde91c2e7d) (716f37974)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/1d90dce20a132bd3395745e9a191935a0f539720) (1d90dce20)
+
+### Server: 28 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/f48b93c7eec5...716f379745e5))
+
+- Add ElevenLabs text-to-speech provider ([6db55d5](https://github.com/jrhubott/music-assistant-server/commit/6db55d5e1bd7b6761d07182b5d7671f45ec40309))
+- Let Awesome mode follow the style of each song ([983fac9](https://github.com/jrhubott/music-assistant-server/commit/983fac9d5c4cfd68d2794aa9105be508d60c3b52))
+- Add color discipline and song handoff to Hue Party Auto ([b7fb4dc](https://github.com/jrhubott/music-assistant-server/commit/b7fb4dc0dd430de72e0d55b5035ddaca5948ea8b))
+- Add a song-aware light show to Hue Party Auto ([2da7279](https://github.com/jrhubott/music-assistant-server/commit/2da7279c1bf84f33c69c30b9edd1c0decd86616d))
+- AI Radio: blend the host with the songs like a radio DJ ([734eb68](https://github.com/jrhubott/music-assistant-server/commit/734eb68c2c34e5e1e88596eb69e76c87647774e4))
+- Keep enum config defaults as enums in the streams settings (#9245) ([8e954c8](https://github.com/jrhubott/music-assistant-server/commit/8e954c86001683c2516ba3541408236796672372))
+- Let party guests use reactions, host mode and guest tokens again ([825241c](https://github.com/jrhubott/music-assistant-server/commit/825241cdc694dc765aa78b041c477b00a3da425e))
+- ⬆️ Update music-assistant-models to 1.1.271 (#9242) ([23f9f8f](https://github.com/jrhubott/music-assistant-server/commit/23f9f8fd4f6f944e210ed61a199dc673b84d19e5))
+- Party: add guest Wi-Fi settings for a QR code on the party screen ([e7d34f2](https://github.com/jrhubott/music-assistant-server/commit/e7d34f24aa5c19091bac15c33e9800884ed892ae))
+- Sync Hue lamps on Zigbee2MQTT without a Hue bridge (#8555) ([5074526](https://github.com/jrhubott/music-assistant-server/commit/5074526f9eb99988aef125337021492cefd58243))
+- Add a DSP Loudness filter that follows the player's volume (#8355) ([b05a35e](https://github.com/jrhubott/music-assistant-server/commit/b05a35eb1d7dd80e62fd3a3f557cbf4d1d424530))
+- Tell clients when a DSP change is heard (#8354) ([38a0e49](https://github.com/jrhubott/music-assistant-server/commit/38a0e491193368146614a3a754de54899c4bb77b))
+- Play DSP changes on Sendspin without restarting the group (#8353) ([99e5f97](https://github.com/jrhubott/music-assistant-server/commit/99e5f977b6d87f97680c67f53e9f9231255e5c15))
+- Play DSP changes without restarting the stream (#8352) ([90e3155](https://github.com/jrhubott/music-assistant-server/commit/90e3155825e7dcd4cda9bb174da13a369f22ef73))
+- Restart playback once for DSP changes made during a restart (#8351) ([8165d20](https://github.com/jrhubott/music-assistant-server/commit/8165d202b26be069759ad9d60529d9ce89d199ba))
+- Fix DSP Convolution filter level changing with the stream's sample rate (#8348) ([4aa370c](https://github.com/jrhubott/music-assistant-server/commit/4aa370cb0ab87e8ed20479d5e29de1d3bee9c8cd))
+- Add a Safety Limiter to every DSP config by default (#8350) ([f800377](https://github.com/jrhubott/music-assistant-server/commit/f800377c9ed46dc37d008e17e6cd61d8fa415c4f))
+- Turn the DSP input and output gains into Gain filters (#8349) ([0c3e2a4](https://github.com/jrhubott/music-assistant-server/commit/0c3e2a47fbc6b1431ff5e5966f670b9493730e7f))
+- Add an API command that returns the DSP configs of all players (#9202) ([23256b6](https://github.com/jrhubott/music-assistant-server/commit/23256b6e2b1da28ae1a44714913416df1d9797c2))
+- Credit Lokalise in the README (#9231) ([a816da6](https://github.com/jrhubott/music-assistant-server/commit/a816da602c10623d0b568d35e34d775566ab3632))
+- Give each Pandora instance its own HTTP session (#9206) ([61b087e](https://github.com/jrhubott/music-assistant-server/commit/61b087ee8a69aa6cd1aec300aa3b03314264964b))
+- Open Home Assistant on a public URL for a sign-in from the External URL (#9221) ([7a71475](https://github.com/jrhubott/music-assistant-server/commit/7a71475e7a7f548855df7841a33ad2f41309e2f5))
+- Reduce setup time for remote connections (#9225) ([5f2bc67](https://github.com/jrhubott/music-assistant-server/commit/5f2bc6729cbe61380e31a498485338e71ee2ae20))
+- Fix flaky Soloist diagnostics test (#9224) ([3838078](https://github.com/jrhubott/music-assistant-server/commit/38380782da03478c8d0a7a3ddda38d04a3ec7eb5))
+- Keep a speaker group playing when the AirPlay speaker leading it fails (#9216) ([bfd81ed](https://github.com/jrhubott/music-assistant-server/commit/bfd81ede44e0a48f2b9ef6e4bbf8da2b88505b0f))
+- Pace only the live sources that can run ahead of playback (#9217) ([e1cd99e](https://github.com/jrhubott/music-assistant-server/commit/e1cd99e8b3bc7c46997a4b1e827b7fe311a1be59))
+- Bump aioslimproto from 3.6.14 to 3.7.0 in the music-assistant-libs group across 1 directory (#9193) ([e73a594](https://github.com/jrhubott/music-assistant-server/commit/e73a5941e395aca5e1256225ef07faced0dd1cc5))
+- Update airplay-cli to v0.5.31 (#9223) ([b9d1f6b](https://github.com/jrhubott/music-assistant-server/commit/b9d1f6b142cd15cc0363930421fc60a60d908a70))
+
+### Frontend: 10 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/30ba0d310be4...1d90dce20a13))
+
+- Party: reload the screen after a server update and swap the party name ([ecc73ff](https://github.com/jrhubott/music-assistant-frontend/commit/ecc73ff02267ff8e0fd40faf13fb952a96a2a167))
+- Party: show a guest Wi-Fi QR code on the party screen ([d3b4a5a](https://github.com/jrhubott/music-assistant-frontend/commit/d3b4a5a9182e28ab1e62ea92a14d81ff5e89946c))
+- Add a loudness filter to the DSP settings (#3670) ([6503352](https://github.com/jrhubott/music-assistant-frontend/commit/65033527ef9de7214662a1bbc52a6a1f41dd428e))
+- Send DSP changes while a slider moves and show when they apply (#3669) ([61685a9](https://github.com/jrhubott/music-assistant-frontend/commit/61685a950a422abaee00475865607ca5bdd858a5))
+- Remove the DSP input and output gain stages (#3668) ([543ac20](https://github.com/jrhubott/music-assistant-frontend/commit/543ac20113ccf76bb101941b4bd411b3f92234cb))
+- Open Music Assistant faster from Home Assistant (#3703) ([61bf68a](https://github.com/jrhubott/music-assistant-frontend/commit/61bf68a569dc0b791f4c0640d89305ea23a742dc))
+- Show the player a live source belongs to in Browse (#3700) ([3f2982f](https://github.com/jrhubott/music-assistant-frontend/commit/3f2982f012b552b1481cfb7807c2cedbd5842d3c))
+- Skip a redundant account lookup at sign-in (#3706) ([5077814](https://github.com/jrhubott/music-assistant-frontend/commit/5077814568c0afef210016e0abdec0299cc5d801))
+- Start remote connections while the web app loads (#3704) ([b574f99](https://github.com/jrhubott/music-assistant-frontend/commit/b574f998decbe28c2feb59a368228778e9586560))
+- Show Discover rows without waiting for listening history (#3705) ([d308ab3](https://github.com/jrhubott/music-assistant-frontend/commit/d308ab3aad126b3eeee276fbfd9b5bbc0f326fcc))
+
 ## 2.12.0.dev202612211754
 
 Built 2026-12-21 18:05 UTC from:
