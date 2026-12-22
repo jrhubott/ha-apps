@@ -45,7 +45,7 @@ nightly web frontend.
 
 ## Both apps
 
-Both include the Light Controller and ElevenLabs Text-to-speech plugins from
+Both include the Light Controller, ElevenLabs Text-to-speech and House Party plugins from
 [music-assistant-plugins](https://github.com/jrhubott/music-assistant-plugins).
 
 The full setup, including how to add a feature to `edge` or `stable`, is documented on the BookStack page
