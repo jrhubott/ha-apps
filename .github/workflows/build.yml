@@ -2,7 +2,7 @@ name: Build
 
 # Builds the Music Assistant images from the forks' `edge` and `stable` branches and publishes
 # the Home Assistant apps. Runs hourly and builds a channel only when one of its branches has a new
-# commit or channels.json names another version of the Light Controller plugin, so it picks up the forks' nightly sync and hand-made pushes without depending on their
+# commit or channels.json names another version of the plugins, so it picks up the forks' nightly sync and hand-made pushes without depending on their
 # timing.
 on:
   schedule:
@@ -77,7 +77,7 @@ jobs:
           ref: ${{ matrix.frontend_sha }}
           path: frontend
 
-      - name: Check out the Light Controller plugin
+      - name: Check out the plugins
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ matrix.plugin_repo }}

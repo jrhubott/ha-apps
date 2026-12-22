@@ -1,5 +1,5 @@
 # Builds one channel's image. The workflow checks out the server fork into ./server (with its
-# wheel in server/dist) and the Light Controller plugin into ./plugin, and puts the frontend wheel
+# wheel in server/dist) and the plugins into ./plugin, and puts the frontend wheel
 # into ./ha/image before running bake.
 
 variable "IMAGE" {}

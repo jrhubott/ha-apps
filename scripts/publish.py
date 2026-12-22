@@ -99,7 +99,7 @@ def render_app(cfg: dict, build: dict, repo: str) -> Path:
         f"{build['server_sha']}) ({build['server_sha'][:9]})\n"
         f"- frontend [`{build['frontend_branch']}`](https://github.com/{build['frontend_repo']}/tree/"
         f"{build['frontend_sha']}) ({build['frontend_sha'][:9]})\n"
-        f"- Light Controller plugin [`{build['plugin_version']}`](https://github.com/"
+        f"- plugins [`{build['plugin_version']}`](https://github.com/"
         f"{build['plugin_repo']}/tree/{build['plugin_sha']}) ({build['plugin_sha'][:9]})\n"
     )
     if build.get("upstream_release"):
@@ -120,7 +120,7 @@ def render_app(cfg: dict, build: dict, repo: str) -> Path:
         build["frontend_sha"],
     )
     entry += commit_section(
-        "Light Controller plugin",
+        "Plugins",
         build["plugin_repo"],
         build.get("previous_plugin_sha", ""),
         build["plugin_sha"],

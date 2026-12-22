@@ -9,11 +9,14 @@ there, not to the Music Assistant project.
 
 Only run one Music Assistant app at a time: they all use the host network on ports 8095 and 8094.
 
-## Light Controller
+## Extra plugins
 
-This app includes the [Light Controller](https://github.com/jrhubott/light-controller) plugin, which
-drives Hue lights and E1.31 lights from the music. Add it in the settings of Music Assistant. Do not run
-it and the Hue plugin on the same Hue bridge or Zigbee network at the same time.
+This app includes two [plugins](https://github.com/jrhubott/music-assistant-plugins). Add them in the
+settings of Music Assistant.
+
+- Light Controller drives Hue lights and E1.31 lights from the music. Do not run it and the Hue plugin
+  on the same Hue bridge or Zigbee network at the same time.
+- ElevenLabs Text-to-speech speaks with the voices of your ElevenLabs account.
 
 ## Service credentials
 

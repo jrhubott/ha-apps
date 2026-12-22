@@ -3,8 +3,7 @@
   "upstream_server": "music-assistant/server",
   "server_fork": "jrhubott/music-assistant-server",
   "frontend_fork": "jrhubott/music-assistant-frontend",
-  "plugin_repo": "jrhubott/light-controller",
-  "plugin_version": "v0.1.0",
+  "plugin_repo": "jrhubott/music-assistant-plugins",
   "channels": {
     "edge": {
       "slug": "music_assistant_lights_edge",
@@ -13,6 +12,7 @@
       "base_image_key": "NIGHTLY",
       "server_branch": "edge",
       "frontend_branch": "edge",
+      "plugin_version": "v0.2.0",
       "version_base": "nightly",
       "summary": "upstream development code plus jrhubott's feature branches (fixes and features in progress)",
       "source": "upstream's development branch (server `dev`, frontend `main`)",
@@ -25,6 +25,7 @@
       "base_image_key": "STABLE",
       "server_branch": "stable",
       "frontend_branch": "stable",
+      "plugin_version": "v0.1.0",
       "version_base": "release",
       "summary": "the latest upstream stable release plus jrhubott's feature branches (the same ones as Edge)",
       "source": "upstream's `stable` branch (the latest release plus backports about to be released)",

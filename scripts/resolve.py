@@ -10,7 +10,8 @@ Each channel in channels.json builds the tips of a branch of the server and fron
 
 The forks' nightly fork-sync run merges upstream into both branches.
 
-Both channels also get the Light Controller plugin, at the version (a tag) in channels.json.
+Both channels also get the plugins of the plugin repository, at the channel's version (a tag) in
+channels.json.
 
 A channel is built when its server, frontend or plugin commit differs from the last published build
 (state.json), or when --force is given. A set of commits whose build failed (state.json "failed")
@@ -113,11 +114,6 @@ def main() -> int:
     built_at = f"{datetime.now(UTC):%Y%m%d%H%M}"
     bases: dict[str, str | None] = {}
 
-    plugin = {
-        "plugin_repo": cfg["plugin_repo"],
-        "plugin_version": cfg["plugin_version"],
-        "plugin_sha": tag_sha(cfg["plugin_repo"], cfg["plugin_version"]),
-    }
     candidates: list[dict] = []
     for channel, meta in cfg["channels"].items():
         if args.channel not in ("all", channel):
@@ -146,7 +142,9 @@ def main() -> int:
                 "frontend_branch": meta["frontend_branch"],
                 "frontend_sha": frontend_sha,
                 "frontend_version": version,
-                **plugin,
+                "plugin_repo": cfg["plugin_repo"],
+                "plugin_version": meta["plugin_version"],
+                "plugin_sha": tag_sha(cfg["plugin_repo"], meta["plugin_version"]),
             }
         )
 
@@ -188,7 +186,7 @@ def main() -> int:
         )
         print(f"{channel}: build {version} from {item['server_branch']}@{item['server_sha'][:9]}"
               f" + {item['frontend_branch']}@{item['frontend_sha'][:9]}"
-              f" + plugin {item['plugin_version']}@{item['plugin_sha'][:9]}")
+              f" + plugins {item['plugin_version']}@{item['plugin_sha'][:9]}")
 
     out = os.environ.get("GITHUB_OUTPUT")
     text = f"matrix={json.dumps(matrix)}\ncount={len(matrix)}\n"

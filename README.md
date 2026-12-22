@@ -45,7 +45,8 @@ nightly web frontend.
 
 ## Both apps
 
-Both include the [Light Controller](https://github.com/jrhubott/light-controller) plugin.
+Both include the Light Controller and ElevenLabs Text-to-speech plugins from
+[music-assistant-plugins](https://github.com/jrhubott/music-assistant-plugins).
 
 The full setup, including how to add a feature to `edge` or `stable`, is documented on the BookStack page
 "Music Assistant forks: edge branch and ha-apps", which is the record of truth.
@@ -61,11 +62,11 @@ How it is built:
   changed since the last build ([`state.json`](state.json)). Each channel's base image is the
   `ARG BASE_IMAGE_VERSION` in the server commit's `Dockerfile` (older commits: the one upstream's
   `release.yml` names, `NIGHTLY` for edge, `STABLE` for stable). It is built from source with the server's own
-  `Dockerfile`, then [`image/`](image) swaps in the fork's frontend wheel, installs the plugin and sets
+  `Dockerfile`, then [`image/`](image) swaps in the fork's frontend wheel, installs the plugins and sets
   `MASS_APP_VARS_FILE`. The build fails if `app_secrets.json` shows up, or if the server does not suit
-  the plugin.
-- To ship a new version of the plugin, tag it in its repository and set `plugin_version` in
-  [`channels.json`](channels.json). The next hourly run builds both apps with it.
+  a plugin or already has it.
+- To ship a new version of the plugins, tag their repository (`v0.2.0`) and set `plugin_version` of
+  each channel in [`channels.json`](channels.json). The next hourly run builds those apps with it.
 - [`scripts/publish.py`](scripts/publish.py) renders [`template/`](template) into the channel's app
   folder with the new version and a changelog entry, and commits it. Edit the template, not the
   generated folders.
