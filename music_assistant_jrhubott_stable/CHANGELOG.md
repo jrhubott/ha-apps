@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.11.1.post202612220426
+
+Built 2026-12-22 04:49 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/03885cf9dd1f19b1eff70b4b3da5e8b7386b5521) (03885cf9d)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/3abf230ed70798747b249dcd65c183885c70042f) (3abf230ed)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: 2 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/4d805fa1724e...03885cf9dd1f))
+
+- AI Radio: try out hosts, adjustable voice fades, party requests and delivery cues ([26632ee](https://github.com/jrhubott/music-assistant-server/commit/26632eeb8e138f950cd9c7d972d86547e60c1d9d))
+- ElevenLabs: add voice style settings and delivery cues ([9d22be9](https://github.com/jrhubott/music-assistant-server/commit/9d22be94c858f48bd0a3328502f1a495bfca8de5))
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/3690ffd164a0...3abf230ed707))
+
+- AI Radio: try out a host or segment on the selected player ([e5190e2](https://github.com/jrhubott/music-assistant-frontend/commit/e5190e2c7ac0094949329bc9f9a3ede73b3b050f))
+
 ## 2.11.1.post202612220325
 
 Built 2026-12-22 03:41 UTC from:
