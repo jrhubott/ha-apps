@@ -1,5 +1,25 @@
 # Changelog
 
+## 2.11.1.post202612220730
+
+Built 2026-12-22 07:50 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/9e24ba1d30395c02ecd31c9ea6ecdc16776a18ca) (9e24ba1d3)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/acf15e2f0a2f5fbee9d38daa2eda5ade9533667e) (acf15e2f0)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: 2 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/1a58b7e8f970...9e24ba1d3039))
+
+- Name the Apple Music user as the owner of their own playlists ([599196b](https://github.com/jrhubott/music-assistant-server/commit/599196b5c5edb38e99e48571a73e799e38038582))
+- ElevenLabs: default to Eleven v4 and leave out the settings it lacks ([4902045](https://github.com/jrhubott/music-assistant-server/commit/4902045baf679be3556fd43c12f71d6f17f73799))
+
+### Frontend: 3 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/e6ea85da3aaa...acf15e2f0a2f))
+
+- Party: show reactions as images instead of text emojis ([3ea4af2](https://github.com/jrhubott/music-assistant-frontend/commit/3ea4af22d7fae1c02f5994f22aa371f8298d126f))
+- Name the account in provider icon tooltips ([fa62d1a](https://github.com/jrhubott/music-assistant-frontend/commit/fa62d1a263cdd4ade883e5416e6f30093e24bcac))
+- Party: keep the screen updating after a server restart ([d70d156](https://github.com/jrhubott/music-assistant-frontend/commit/d70d156f0e9ef9b58dfd8e666ceee46381844f0c))
+
 ## 2.11.1.post202612220457
 
 Built 2026-12-22 05:14 UTC from:

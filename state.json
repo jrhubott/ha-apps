@@ -1,14 +1,14 @@
 {
   "edge": {
-    "frontend_sha": "1d90dce20a132bd3395745e9a191935a0f539720",
-    "server_sha": "716f379745e5a1f621f60e0bcf9480fde91c2e7d",
-    "tag": "2.12.0.dev202612220341",
-    "version": "2.12.0.dev202612220341"
+    "frontend_sha": "b48f187e0e51fa998c92be3900892b8a7e648159",
+    "server_sha": "8796571f1c27e22622334ae704dc0de65ef55051",
+    "tag": "2.12.0.dev202612220730",
+    "version": "2.12.0.dev202612220730"
   },
   "stable": {
-    "frontend_sha": "e6ea85da3aaaafdcdb85383e732e47ef6d30ec96",
-    "server_sha": "1a58b7e8f970fd866d9c499f0b02486ae3257d1b",
-    "tag": "2.11.1.post202612220457",
-    "version": "2.11.1.post202612220457"
+    "frontend_sha": "acf15e2f0a2f5fbee9d38daa2eda5ade9533667e",
+    "server_sha": "9e24ba1d30395c02ecd31c9ea6ecdc16776a18ca",
+    "tag": "2.11.1.post202612220730",
+    "version": "2.11.1.post202612220730"
   }
 }
