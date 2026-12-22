@@ -1,5 +1,26 @@
 # Changelog
 
+## 2.12.0.dev202612222124
+
+Built 2026-12-22 21:44 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/0a6b0cc79773df6700366be5c02a6737b24f5e58) (0a6b0cc79)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/b63fc38e51aed9174f6659a73428a92919974384) (b63fc38e5)
+- plugins [`v0.2.0`](https://github.com/jrhubott/music-assistant-plugins/tree/40f01f2ed593be7174240967945668d7b2ca5e35) (40f01f2ed)
+
+### Server: 2 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/9762dfaa623b...0a6b0cc79773))
+
+- Move the ElevenLabs provider to its own repository ([804138d](https://github.com/jrhubott/music-assistant-server/commit/804138dbdd38eb96e01777fe9b9acda66035d81a))
+- Improve strict matching (#9256) ([e41006b](https://github.com/jrhubott/music-assistant-server/commit/e41006ba58ad1a4bd49971b97699863cda18b23f))
+
+### Frontend: no new commits
+
+### Plugins: 3 new commits ([compare](https://github.com/jrhubott/music-assistant-plugins/compare/044f6f937ec8...40f01f2ed593))
+
+- Install every plugin into the server images ([40f01f2](https://github.com/jrhubott/music-assistant-plugins/commit/40f01f2ed593be7174240967945668d7b2ca5e35))
+- Read E1.31 packets while sending them in the sequence test ([29ac70c](https://github.com/jrhubott/music-assistant-plugins/commit/29ac70c5d770ff188e11d424df8ffd1979861c80))
+- Hold several plugins and add ElevenLabs text-to-speech ([3f53e46](https://github.com/jrhubott/music-assistant-plugins/commit/3f53e4698eb16feb187f1106f5b8c98169a12c35))
+
 ## 2.12.0.dev202612222030
 
 Built 2026-12-22 20:47 UTC from:
