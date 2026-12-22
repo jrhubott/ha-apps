@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.11.1.post202612220059
+
+Built 2026-12-22 01:20 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/000d5f6e76f4531eebee758b1248088011fe46dc) (000d5f6e7)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/3690ffd164a00eb3dc2ec08d33a453227a079d5f) (3690ffd16)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-server/compare/e0577e04a045...000d5f6e76f4))
+
+- AI Radio: blend the host with the songs like a radio DJ ([734eb68](https://github.com/jrhubott/music-assistant-server/commit/734eb68c2c34e5e1e88596eb69e76c87647774e4))
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/41e9b84e8ef3...3690ffd164a0))
+
+- Party: reload the screen after a server update and swap the party name ([ecc73ff](https://github.com/jrhubott/music-assistant-frontend/commit/ecc73ff02267ff8e0fd40faf13fb952a96a2a167))
+
 ## 2.11.1.post202612212330
 
 Built 2026-12-21 23:53 UTC from:
