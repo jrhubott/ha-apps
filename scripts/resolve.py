@@ -10,10 +10,12 @@ Each channel in channels.json builds the tips of a branch of the server and fron
 
 The forks' nightly fork-sync run merges upstream into both branches.
 
-A channel is built when its server or frontend commit differs from the last published build
-(state.json), or when --force is given. A pair of commits whose build failed (state.json "failed")
+Both channels also get the Light Controller plugin, at the version (a tag) in channels.json.
+
+A channel is built when its server, frontend or plugin commit differs from the last published build
+(state.json), or when --force is given. A set of commits whose build failed (state.json "failed")
 is not retried: the build runs hourly, so retrying would fail and email every hour. A new commit on
-either branch, or --force, builds again.
+either branch, another plugin version, or --force, builds again.
 """
 
 from __future__ import annotations
@@ -30,6 +32,8 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+# the commits a channel is built from
+SOURCES = ("server_sha", "frontend_sha", "plugin_sha")
 
 
 def api(path: str, raw: bool = False):
@@ -50,6 +54,10 @@ def branch_sha(repo: str, branch: str) -> str | None:
         if err.code == 404:
             return None
         raise
+
+
+def tag_sha(repo: str, tag: str) -> str:
+    return api(f"/repos/{repo}/commits/{urllib.parse.quote(f'refs/tags/{tag}')}")["sha"]
 
 
 def file_at(repo: str, ref: str, path: str) -> str:
@@ -88,6 +96,9 @@ def base_image_version(repo: str, sha: str, key: str) -> str:
 
 
 
+def same_sources(build: dict, item: dict) -> bool:
+    return all(build.get(source) == item[source] for source in SOURCES)
+
 
 def main() -> int:
     parser = argparse.ArgumentParser()
@@ -102,6 +113,11 @@ def main() -> int:
     built_at = f"{datetime.now(UTC):%Y%m%d%H%M}"
     bases: dict[str, str | None] = {}
 
+    plugin = {
+        "plugin_repo": cfg["plugin_repo"],
+        "plugin_version": cfg["plugin_version"],
+        "plugin_sha": tag_sha(cfg["plugin_repo"], cfg["plugin_version"]),
+    }
     candidates: list[dict] = []
     for channel, meta in cfg["channels"].items():
         if args.channel not in ("all", channel):
@@ -130,6 +146,7 @@ def main() -> int:
                 "frontend_branch": meta["frontend_branch"],
                 "frontend_sha": frontend_sha,
                 "frontend_version": version,
+                **plugin,
             }
         )
 
@@ -139,21 +156,11 @@ def main() -> int:
         if args.channel not in ("all", channel):
             continue
         previous = state.get(channel)
-        unchanged = (
-            previous
-            and previous.get("server_sha") == item["server_sha"]
-            and previous.get("frontend_sha") == item["frontend_sha"]
-        )
-        if unchanged and not args.force:
+        if previous and same_sources(previous, item) and not args.force:
             print(f"{channel}: {previous['version']} is current")
             continue
         failed = state.get("failed", {}).get(channel)
-        if (
-            failed
-            and failed.get("server_sha") == item["server_sha"]
-            and failed.get("frontend_sha") == item["frontend_sha"]
-            and not args.force
-        ):
+        if failed and same_sources(failed, item) and not args.force:
             print(f"{channel}: the build of these commits failed at {failed['at']}; "
                   "waiting for a new commit (or run with force)")
             continue
@@ -176,10 +183,12 @@ def main() -> int:
                 # the CHANGELOG lists the commits since these; empty for a channel's first build
                 "previous_server_sha": (previous or {}).get("server_sha", ""),
                 "previous_frontend_sha": (previous or {}).get("frontend_sha", ""),
+                "previous_plugin_sha": (previous or {}).get("plugin_sha", ""),
             }
         )
         print(f"{channel}: build {version} from {item['server_branch']}@{item['server_sha'][:9]}"
-              f" + {item['frontend_branch']}@{item['frontend_sha'][:9]}")
+              f" + {item['frontend_branch']}@{item['frontend_sha'][:9]}"
+              f" + plugin {item['plugin_version']}@{item['plugin_sha'][:9]}")
 
     out = os.environ.get("GITHUB_OUTPUT")
     text = f"matrix={json.dumps(matrix)}\ncount={len(matrix)}\n"

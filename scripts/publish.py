@@ -16,7 +16,7 @@ import urllib.error
 from datetime import UTC, datetime
 from pathlib import Path
 
-from resolve import api
+from resolve import SOURCES, api
 
 ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "template"
@@ -99,6 +99,8 @@ def render_app(cfg: dict, build: dict, repo: str) -> Path:
         f"{build['server_sha']}) ({build['server_sha'][:9]})\n"
         f"- frontend [`{build['frontend_branch']}`](https://github.com/{build['frontend_repo']}/tree/"
         f"{build['frontend_sha']}) ({build['frontend_sha'][:9]})\n"
+        f"- Light Controller plugin [`{build['plugin_version']}`](https://github.com/"
+        f"{build['plugin_repo']}/tree/{build['plugin_sha']}) ({build['plugin_sha'][:9]})\n"
     )
     if build.get("upstream_release"):
         entry += (
@@ -117,6 +119,12 @@ def render_app(cfg: dict, build: dict, repo: str) -> Path:
         build.get("previous_frontend_sha", ""),
         build["frontend_sha"],
     )
+    entry += commit_section(
+        "Light Controller plugin",
+        build["plugin_repo"],
+        build.get("previous_plugin_sha", ""),
+        build["plugin_sha"],
+    )
     changelog.write_text(header + "\n" + entry + rest)
     return app
 
@@ -131,8 +139,7 @@ def main(results_dir: str, repo: str, attempted_json: str = "[]") -> int:
     for item in json.loads(attempted_json or "[]"):
         if item["channel"] not in built:
             failed[item["channel"]] = {
-                "server_sha": item["server_sha"],
-                "frontend_sha": item["frontend_sha"],
+                **{source: item[source] for source in SOURCES},
                 "at": f"{datetime.now(UTC):%Y-%m-%d %H:%M} UTC",
             }
             print(f"{item['channel']}: build failed; not retrying these commits")
@@ -142,8 +149,7 @@ def main(results_dir: str, repo: str, attempted_json: str = "[]") -> int:
         state[build["channel"]] = {
             "version": build["version"],
             "tag": build["tag"],
-            "server_sha": build["server_sha"],
-            "frontend_sha": build["frontend_sha"],
+            **{source: build[source] for source in SOURCES},
         }
         print(f"{build['channel']}: {app.name} is now {build['version']}")
     if not failed:

@@ -1,5 +1,6 @@
 # Builds one channel's image. The workflow checks out the server fork into ./server (with its
-# wheel in server/dist) and puts the frontend wheel into ./ha/image before running bake.
+# wheel in server/dist) and the Light Controller plugin into ./plugin, and puts the frontend wheel
+# into ./ha/image before running bake.
 
 variable "IMAGE" {}
 variable "CHANNEL" {}
@@ -11,6 +12,7 @@ variable "MASS_REVISION" {}
 variable "BASE_IMAGE_VERSION" {}
 variable "SERVER_REF" {}
 variable "FRONTEND_REF" {}
+variable "PLUGIN_REF" {}
 variable "SOURCE_URL" {}
 
 target "server" {
@@ -30,6 +32,7 @@ target "app" {
   dockerfile = "Dockerfile"
   contexts = {
     server = "target:server"
+    plugin = "plugin"
   }
   platforms = ["linux/amd64", "linux/arm64"]
   args = {
@@ -40,6 +43,7 @@ target "app" {
     CHANNEL      = CHANNEL
     SERVER_REF   = SERVER_REF
     FRONTEND_REF = FRONTEND_REF
+    PLUGIN_REF   = PLUGIN_REF
     SOURCE_URL   = SOURCE_URL
   }
   tags = ["${IMAGE}:${APP_VERSION}", "${IMAGE}:${CHANNEL}"]

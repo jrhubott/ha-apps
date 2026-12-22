@@ -3,6 +3,8 @@
   "upstream_server": "music-assistant/server",
   "server_fork": "jrhubott/music-assistant-server",
   "frontend_fork": "jrhubott/music-assistant-frontend",
+  "plugin_repo": "jrhubott/light-controller",
+  "plugin_version": "v0.1.0",
   "channels": {
     "edge": {
       "slug": "music_assistant_lights_edge",

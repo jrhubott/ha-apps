@@ -45,6 +45,8 @@ nightly web frontend.
 
 ## Both apps
 
+Both include the [Light Controller](https://github.com/jrhubott/light-controller) plugin.
+
 The full setup, including how to add a feature to `edge` or `stable`, is documented on the BookStack page
 "Music Assistant forks: edge branch and ha-apps", which is the record of truth.
 
@@ -54,13 +56,16 @@ documentation tab, or [template/DOCS.md](template/DOCS.md).
 How it is built:
 
 - The forks' nightly `fork-sync` run merges upstream into `edge` and `stable` and tests them.
-- [`build.yml`](.github/workflows/build.yml) runs hourly at :17 and builds a channel only when one of its branches has a new commit. If a build fails, it is not retried for the same commits; a new commit on either branch of that channel, or a run with `force`, builds again.
-  [`scripts/resolve.py`](scripts/resolve.py) builds a channel when its server or frontend commit
+- [`build.yml`](.github/workflows/build.yml) runs hourly at :17 and builds a channel only when one of its branches has a new commit or `channels.json` names another plugin version. If a build fails, it is not retried for the same commits; a new commit on either branch of that channel, another plugin version, or a run with `force`, builds again.
+  [`scripts/resolve.py`](scripts/resolve.py) builds a channel when its server, frontend or plugin commit
   changed since the last build ([`state.json`](state.json)). Each channel's base image is the
   `ARG BASE_IMAGE_VERSION` in the server commit's `Dockerfile` (older commits: the one upstream's
   `release.yml` names, `NIGHTLY` for edge, `STABLE` for stable). It is built from source with the server's own
-  `Dockerfile`, then [`image/`](image) swaps in the fork's frontend wheel and sets
-  `MASS_APP_VARS_FILE`. The build fails if `app_secrets.json` shows up.
+  `Dockerfile`, then [`image/`](image) swaps in the fork's frontend wheel, installs the plugin and sets
+  `MASS_APP_VARS_FILE`. The build fails if `app_secrets.json` shows up, or if the server does not suit
+  the plugin.
+- To ship a new version of the plugin, tag it in its repository and set `plugin_version` in
+  [`channels.json`](channels.json). The next hourly run builds both apps with it.
 - [`scripts/publish.py`](scripts/publish.py) renders [`template/`](template) into the channel's app
   folder with the new version and a changelog entry, and commits it. Edit the template, not the
   generated folders.
