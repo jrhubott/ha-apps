@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.11.1.post202612220457
+
+Built 2026-12-22 05:14 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/1a58b7e8f970fd866d9c499f0b02486ae3257d1b) (1a58b7e8f)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/e6ea85da3aaaafdcdb85383e732e47ef6d30ec96) (e6ea85da3)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-server/compare/03885cf9dd1f...1a58b7e8f970))
+
+- Use the album colors in Hue Awesome mode ([ab6a5f8](https://github.com/jrhubott/music-assistant-server/commit/ab6a5f831b6aa1ccd91633582751ebdb8603cb42))
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/3abf230ed707...e6ea85da3aaa))
+
+- Disable settings whose dependency is itself disabled ([bd97fa2](https://github.com/jrhubott/music-assistant-frontend/commit/bd97fa2f6bbd83a995c924938f620c793d7132f8))
+
 ## 2.11.1.post202612220426
 
 Built 2026-12-22 04:49 UTC from:
