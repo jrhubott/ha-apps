@@ -1,5 +1,24 @@
 # Changelog
 
+## 2.11.1.post202612222205
+
+Built 2026-12-22 22:29 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/69f86bbc6b3e2326e898c4a9422fb6e339d93b00) (69f86bbc6)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/acf15e2f0a2f5fbee9d38daa2eda5ade9533667e) (acf15e2f0)
+- plugins [`v0.3.0`](https://github.com/jrhubott/music-assistant-plugins/tree/d0ec03618057a7d0669e599318a7204c4c2acf3a) (d0ec03618)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: no new commits
+
+### Frontend: no new commits
+
+### Plugins: 2 new commits ([compare](https://github.com/jrhubott/music-assistant-plugins/compare/40f01f2ed593...d0ec03618057))
+
+- Publish the song and the light show to MQTT ([d0ec036](https://github.com/jrhubott/music-assistant-plugins/commit/d0ec03618057a7d0669e599318a7204c4c2acf3a))
+- Share the music with consoles and Home Assistant ([1e41a5a](https://github.com/jrhubott/music-assistant-plugins/commit/1e41a5a7f7871515500586aa57cee8d4d391dbd2))
+
 ## 2.11.1.post202612222145
 
 Built 2026-12-22 22:05 UTC from:
