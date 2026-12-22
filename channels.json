@@ -25,7 +25,7 @@
       "base_image_key": "STABLE",
       "server_branch": "stable",
       "frontend_branch": "stable",
-      "plugin_version": "v0.1.0",
+      "plugin_version": "v0.2.0",
       "version_base": "release",
       "summary": "the latest upstream stable release plus jrhubott's feature branches (the same ones as Edge)",
       "source": "upstream's `stable` branch (the latest release plus backports about to be released)",
