@@ -4,6 +4,8 @@
   "server_fork": "jrhubott/music-assistant-server",
   "frontend_fork": "jrhubott/music-assistant-frontend",
   "plugin_repo": "jrhubott/music-assistant-plugins",
+  "catalog_url": "https://jrhubott.github.io/music-assistant-plugins/v1/{channel}.json",
+  "catalog_plugins": ["elevenlabs_tts", "house_party", "light_controller"],
   "channels": {
     "edge": {
       "slug": "music_assistant_lights_edge",
@@ -25,7 +27,7 @@
       "base_image_key": "STABLE",
       "server_branch": "stable",
       "frontend_branch": "stable",
-      "plugin_version": "v0.4.0",
+      "plugins": "catalog",
       "version_base": "release",
       "summary": "the latest upstream stable release plus jrhubott's feature branches (the same ones as Edge)",
       "source": "upstream's `stable` branch (the latest release plus backports about to be released)",

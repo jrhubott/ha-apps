@@ -2,8 +2,8 @@ name: Build
 
 # Builds the Music Assistant images from the forks' `edge` and `stable` branches and publishes
 # the Home Assistant apps. Runs hourly and builds a channel only when one of its branches has a new
-# commit or channels.json names another version of the plugins, so it picks up the forks' nightly sync and hand-made pushes without depending on their
-# timing.
+# commit or channels.json says something else about the plugins, so it picks up the forks' nightly
+# sync and hand-made pushes without depending on their timing.
 on:
   schedule:
     - cron: "17 * * * *"
@@ -32,6 +32,7 @@ jobs:
     outputs:
       matrix: ${{ steps.resolve.outputs.matrix }}
       count: ${{ steps.resolve.outputs.count }}
+      problems: ${{ steps.resolve.outputs.problems }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Resolve the channels to build
@@ -41,6 +42,19 @@ jobs:
           CHANNEL: ${{ inputs.channel || 'all' }}
           FORCE: ${{ inputs.force && '--force' || '' }}
         run: python3 scripts/resolve.py --channel "$CHANNEL" $FORCE
+
+  # tried again every hour, because the catalog can come back without a new commit here
+  catalog:
+    needs: resolve
+    if: needs.resolve.outputs.problems != ''
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - env:
+          CHANNELS: ${{ needs.resolve.outputs.problems }}
+        run: |
+          echo "::error::Not built because the plugin catalog does not suit it: $CHANNELS"
+          exit 1
 
   build:
     needs: resolve
@@ -77,11 +91,12 @@ jobs:
           ref: ${{ matrix.frontend_sha }}
           path: frontend
 
+      # not used for a channel that takes them from the catalog, but the build needs the folder
       - name: Check out the plugins
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ${{ matrix.plugin_repo }}
-          ref: ${{ matrix.plugin_sha }}
+          ref: ${{ matrix.plugin_sha || 'main' }}
           path: plugin
           persist-credentials: false
 
@@ -144,8 +159,10 @@ jobs:
           BASE_IMAGE_VERSION: ${{ matrix.base_image_version }}
           SERVER_REF: ${{ matrix.server_branch }}@${{ matrix.server_sha }}
           FRONTEND_REF: ${{ matrix.frontend_branch }}@${{ matrix.frontend_sha }}
-          PLUGIN_REF: ${{ matrix.plugin_version }}@${{ matrix.plugin_sha }}
+          PLUGIN_REF: ${{ matrix.plugin_sha && format('{0}@{1}', matrix.plugin_version, matrix.plugin_sha) || 'catalog' }}
           SOURCE_URL: https://github.com/${{ github.repository }}
+          CATALOG_URL: ${{ matrix.catalog_url }}
+          CATALOG_PLUGINS: ${{ matrix.catalog_plugins }}
         with:
           source: .
           files: ha/docker-bake.hcl

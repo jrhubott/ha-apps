@@ -79,12 +79,14 @@ def render_app(cfg: dict, build: dict, repo: str) -> Path:
     (app / "config.yaml").write_text(config)
     # DOCS.md has JSON braces in it, so it uses @KEY@ placeholders instead of str.format
     docs = (TEMPLATE / "DOCS.md.tmpl").read_text()
+    plugins = "catalog" if meta.get("plugins") == "catalog" else "built-in"
     for key, value in {
         "NAME": meta["name"],
         "SUMMARY": meta["summary"],
         "BRANCH": meta["server_branch"],
         "SOURCE": meta["source"],
         "DATA_NOTE": meta["data_note"],
+        "PLUGINS": (TEMPLATE / f"plugins-{plugins}.md.tmpl").read_text().strip(),
     }.items():
         docs = docs.replace(f"@{key}@", value)
     (app / "DOCS.md").write_text(docs)
@@ -99,9 +101,18 @@ def render_app(cfg: dict, build: dict, repo: str) -> Path:
         f"{build['server_sha']}) ({build['server_sha'][:9]})\n"
         f"- frontend [`{build['frontend_branch']}`](https://github.com/{build['frontend_repo']}/tree/"
         f"{build['frontend_sha']}) ({build['frontend_sha'][:9]})\n"
-        f"- plugins [`{build['plugin_version']}`](https://github.com/"
-        f"{build['plugin_repo']}/tree/{build['plugin_sha']}) ({build['plugin_sha'][:9]})\n"
     )
+    if build["plugin_sha"]:
+        entry += (
+            f"- plugins [`{build['plugin_version']}`](https://github.com/"
+            f"{build['plugin_repo']}/tree/{build['plugin_sha']}) ({build['plugin_sha'][:9]})\n"
+        )
+    elif build.get("previous_plugin_sha"):
+        entry += (
+            "\nThe plugins are no longer built in. The app installs each one that is set up from the "
+            "Marketplace\nby itself when it starts, and keeps its settings. That needs a connection "
+            "to the internet.\n"
+        )
     if build.get("upstream_release"):
         entry += (
             f"\nUpstream release notes: https://github.com/music-assistant/server/releases/tag/"
@@ -119,12 +130,13 @@ def render_app(cfg: dict, build: dict, repo: str) -> Path:
         build.get("previous_frontend_sha", ""),
         build["frontend_sha"],
     )
-    entry += commit_section(
-        "Plugins",
-        build["plugin_repo"],
-        build.get("previous_plugin_sha", ""),
-        build["plugin_sha"],
-    )
+    if build["plugin_sha"]:
+        entry += commit_section(
+            "Plugins",
+            build["plugin_repo"],
+            build.get("previous_plugin_sha", ""),
+            build["plugin_sha"],
+        )
     changelog.write_text(header + "\n" + entry + rest)
     return app
 

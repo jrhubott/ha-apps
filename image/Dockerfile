@@ -1,6 +1,7 @@
 # The Music Assistant server image built from the fork's source (the "server" context is the
-# server's own Dockerfile), with the fork's frontend wheel in place of the pinned one and the
-# plugins (the "plugin" context is their repository) added to the server's providers.
+# server's own Dockerfile), with the fork's frontend wheel in place of the pinned one. The plugins
+# come from the private community catalog, or are built in (the "plugin" context is their
+# repository) for a channel that has not moved to the catalog yet.
 # A source build has no bundled service credentials: the user's own come from
 # MASS_APP_VARS_FILE, on the Home Assistant share mapped read-only into the app.
 FROM server
@@ -10,8 +11,17 @@ RUN python /tmp/frontend/install_frontend.py /tmp/frontend \
     && rm -rf /tmp/frontend \
     && rm -f /app/build_info.json
 
-# fails the build when this server does not suit a plugin, or already has it
-RUN --mount=type=bind,from=plugin,target=/tmp/plugin python /tmp/plugin/scripts/install.py
+# Either way the build fails when this server is not as expected: a plugin that does not suit it or
+# is already in it, or a catalog address that is not where it was.
+ARG CATALOG_URL
+ARG CATALOG_PLUGINS
+RUN --mount=type=bind,from=plugin,target=/tmp/plugin \
+    --mount=type=bind,source=use_catalog.py,target=/tmp/use_catalog.py \
+    if [ -n "$CATALOG_URL" ]; then \
+        python /tmp/use_catalog.py "$CATALOG_URL" $CATALOG_PLUGINS; \
+    else \
+        python /tmp/plugin/scripts/install.py; \
+    fi
 
 ENV MASS_APP_VARS_FILE=/share/music_assistant_dev/app_vars.json
 

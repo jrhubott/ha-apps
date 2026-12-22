@@ -40,4 +40,4 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Check the scripts compile
-        run: python3 -m py_compile scripts/*.py image/install_frontend.py
+        run: python3 -m py_compile scripts/*.py image/*.py

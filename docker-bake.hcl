@@ -14,6 +14,9 @@ variable "SERVER_REF" {}
 variable "FRONTEND_REF" {}
 variable "PLUGIN_REF" {}
 variable "SOURCE_URL" {}
+# empty for a channel that still has the plugins built in
+variable "CATALOG_URL" { default = "" }
+variable "CATALOG_PLUGINS" { default = "" }
 
 target "server" {
   context    = "server"
@@ -45,6 +48,8 @@ target "app" {
     FRONTEND_REF = FRONTEND_REF
     PLUGIN_REF   = PLUGIN_REF
     SOURCE_URL   = SOURCE_URL
+    CATALOG_URL     = CATALOG_URL
+    CATALOG_PLUGINS = CATALOG_PLUGINS
   }
   tags = ["${IMAGE}:${APP_VERSION}", "${IMAGE}:${CHANNEL}"]
   output = ["type=registry"]

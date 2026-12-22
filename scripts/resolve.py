@@ -10,8 +10,9 @@ Each channel in channels.json builds the tips of a branch of the server and fron
 
 The forks' nightly fork-sync run merges upstream into both branches.
 
-Both channels also get the plugins of the plugin repository, at the channel's version (a tag) in
-channels.json.
+A channel with "plugins": "catalog" in channels.json gets the plugins from the private community
+catalog: its server reads catalog_url. It is not built, and the run fails, when that catalog does not
+offer the plugins to this server. Any other channel has them built in, at its plugin_version (a tag).
 
 A channel is built when its server, frontend or plugin commit differs from the last published build
 (state.json), or when --force is given. A set of commits whose build failed (state.json "failed")
@@ -97,6 +98,29 @@ def base_image_version(repo: str, sha: str, key: str) -> str:
 
 
 
+def catalog_channel(version: str) -> str:
+    """Return the catalog that a server of this version reads, as the server decides it."""
+    return "nightly" if ".dev" in version else ".".join(version.split(".")[:2])
+
+
+def catalog_problem(url: str, plugins: list[str], version: str) -> str:
+    """Return why a server of this version would not get every plugin from the catalog, or ""."""
+    channel = catalog_channel(version)
+    address = url.format(channel=channel)
+    try:
+        with urllib.request.urlopen(address, timeout=30) as resp:
+            index = json.load(resp)
+    except (OSError, ValueError) as err:
+        return f"could not read the catalog {address}: {err}"
+    if index.get("schema") != 1 or index.get("channel") != channel:
+        return f"{address} is not a catalog for {channel} that the server can read"
+    for domain in plugins:
+        entry = index["providers"].get(domain, {})
+        if entry.get("status") != "listed" or not entry.get("latest"):
+            return f"{address} does not offer {domain}"
+    return ""
+
+
 def same_sources(build: dict, item: dict) -> bool:
     return all(build.get(source) == item[source] for source in SOURCES)
 
@@ -132,6 +156,7 @@ def main() -> int:
             print(f"{channel}: a fork branch or the upstream {kind} version is missing")
             continue
         version = f"{base}.dev{built_at}" if kind == "nightly" else f"{base}.post{built_at}"
+        in_catalog = meta.get("plugins") == "catalog"
         candidates.append(
             {
                 "channel": channel,
@@ -143,12 +168,18 @@ def main() -> int:
                 "frontend_sha": frontend_sha,
                 "frontend_version": version,
                 "plugin_repo": cfg["plugin_repo"],
-                "plugin_version": meta["plugin_version"],
-                "plugin_sha": tag_sha(cfg["plugin_repo"], meta["plugin_version"]),
+                "catalog_url": cfg["catalog_url"] if in_catalog else "",
+                "catalog_plugins": " ".join(cfg["catalog_plugins"]) if in_catalog else "",
+                "plugin_version": "catalog" if in_catalog else meta["plugin_version"],
+                # nothing of the plugins is in the image, so their releases need no build
+                "plugin_sha": (
+                    "" if in_catalog else tag_sha(cfg["plugin_repo"], meta["plugin_version"])
+                ),
             }
         )
 
     matrix: list[dict] = []
+    problems: list[str] = []
     for item in candidates:
         channel = item["channel"]
         if args.channel not in ("all", channel):
@@ -164,6 +195,13 @@ def main() -> int:
             continue
         meta = cfg["channels"][channel]
         version = item["tag"]
+        if item["catalog_url"] and (
+            problem := catalog_problem(cfg["catalog_url"], cfg["catalog_plugins"], version)
+        ):
+            # fails the run at its end, so that the other channel still gets built
+            print(f"::error::{channel}: not built, {problem}")
+            problems.append(channel)
+            continue
         matrix.append(
             {
                 **item,
@@ -186,10 +224,10 @@ def main() -> int:
         )
         print(f"{channel}: build {version} from {item['server_branch']}@{item['server_sha'][:9]}"
               f" + {item['frontend_branch']}@{item['frontend_sha'][:9]}"
-              f" + plugins {item['plugin_version']}@{item['plugin_sha'][:9]}")
+              f" + plugins {item['plugin_version']} {item['plugin_sha'][:9]}")
 
     out = os.environ.get("GITHUB_OUTPUT")
-    text = f"matrix={json.dumps(matrix)}\ncount={len(matrix)}\n"
+    text = f"matrix={json.dumps(matrix)}\ncount={len(matrix)}\nproblems={','.join(problems)}\n"
     if out:
         with open(out, "a") as fh:
             fh.write(text)

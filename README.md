@@ -45,8 +45,14 @@ nightly web frontend.
 
 ## Both apps
 
-Both include the Light Controller, ElevenLabs Text-to-speech and House Party plugins from
-[music-assistant-plugins](https://github.com/jrhubott/music-assistant-plugins).
+The Light Controller, ElevenLabs Text-to-speech and House Party plugins come from
+[music-assistant-plugins](https://github.com/jrhubott/music-assistant-plugins). `plugins` in
+[`channels.json`](channels.json) says how an app gets them:
+
+- `"catalog"` (Stable): the server reads a private community catalog, published by that repository,
+  instead of the official one. It holds every official entry plus these plugins. They are installed
+  and updated in the Marketplace, without a new version of the app.
+- Without it (Edge, until it moves too): they are built in, at the tag in `plugin_version`.
 
 The full setup, including how to add a feature to `edge` or `stable`, is documented on the BookStack page
 "Music Assistant forks: edge branch and ha-apps", which is the record of truth.
@@ -57,16 +63,21 @@ documentation tab, or [template/DOCS.md](template/DOCS.md).
 How it is built:
 
 - The forks' nightly `fork-sync` run merges upstream into `edge` and `stable` and tests them.
-- [`build.yml`](.github/workflows/build.yml) runs hourly at :17 and builds a channel only when one of its branches has a new commit or `channels.json` names another plugin version. If a build fails, it is not retried for the same commits; a new commit on either branch of that channel, another plugin version, or a run with `force`, builds again.
+- [`build.yml`](.github/workflows/build.yml) runs hourly at :17 and builds a channel only when one of its branches has a new commit or its built-in plugins changed. If a build fails, it is not retried for the same commits; a new commit on either branch of that channel, another plugin version, or a run with `force`, builds again.
   [`scripts/resolve.py`](scripts/resolve.py) builds a channel when its server, frontend or plugin commit
   changed since the last build ([`state.json`](state.json)). Each channel's base image is the
   `ARG BASE_IMAGE_VERSION` in the server commit's `Dockerfile` (older commits: the one upstream's
   `release.yml` names, `NIGHTLY` for edge, `STABLE` for stable). It is built from source with the server's own
-  `Dockerfile`, then [`image/`](image) swaps in the fork's frontend wheel, installs the plugins and sets
-  `MASS_APP_VARS_FILE`. The build fails if `app_secrets.json` shows up, or if the server does not suit
-  a plugin or already has it.
-- To ship a new version of the plugins, tag their repository (`v0.2.0`) and set `plugin_version` of
-  each channel in [`channels.json`](channels.json). The next hourly run builds those apps with it.
+  `Dockerfile`, then [`image/`](image) swaps in the fork's frontend wheel, points the server at the catalog or installs the
+  plugins, and sets `MASS_APP_VARS_FILE`. The build fails if `app_secrets.json` shows up, or if the
+  server does not suit a built-in plugin or already has it.
+- [`image/use_catalog.py`](image/use_catalog.py) replaces the catalog's address in the server's code and
+  adds `catalog_plugins` to the providers that moved to the catalog, so that a plugin that was built in
+  comes back by itself with its settings. The build fails if the server's code no longer has the lines
+  it changes. `resolve.py` also does not build a channel while the published catalog lacks one of the
+  plugins for it. After changing `catalog_url` or `catalog_plugins`, build with `force`.
+- To ship a new version of the plugins to an app that has them built in, tag their repository (`v0.2.0`) and set `plugin_version` of
+  that channel in [`channels.json`](channels.json). The next hourly run builds those apps with it.
 - [`scripts/publish.py`](scripts/publish.py) renders [`template/`](template) into the channel's app
   folder with the new version and a changelog entry, and commits it. Edit the template, not the
   generated folders.
