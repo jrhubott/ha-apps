@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.11.1.post202612220239
+
+Built 2026-12-22 03:05 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/96c521246484e42fd0b2d7eb10cc2562aa6f4428) (96c521246)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/3690ffd164a00eb3dc2ec08d33a453227a079d5f) (3690ffd16)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: 3 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/000d5f6e76f4...96c521246484))
+
+- Let Awesome mode follow the style of each song ([983fac9](https://github.com/jrhubott/music-assistant-server/commit/983fac9d5c4cfd68d2794aa9105be508d60c3b52))
+- Add color discipline and song handoff to Hue Party Auto ([b7fb4dc](https://github.com/jrhubott/music-assistant-server/commit/b7fb4dc0dd430de72e0d55b5035ddaca5948ea8b))
+- Add a song-aware light show to Hue Party Auto ([2da7279](https://github.com/jrhubott/music-assistant-server/commit/2da7279c1bf84f33c69c30b9edd1c0decd86616d))
+
+### Frontend: no new commits
+
 ## 2.11.1.post202612220059
 
 Built 2026-12-22 01:20 UTC from:
