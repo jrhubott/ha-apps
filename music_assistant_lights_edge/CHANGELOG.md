@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.12.0.dev202612222350
+
+Built 2026-12-23 00:15 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/e511120278df03db0c531dd039716fd99208a1f8) (e51112027)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/627d639d8dba369199187218097d3ab771b1d3a7) (627d639d8)
+- plugins [`v0.4.0`](https://github.com/jrhubott/music-assistant-plugins/tree/565a786937c84aeaae151622e883ab130ca6619b) (565a78693)
+
+### Server: 2 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/0a6b0cc79773...e511120278df))
+
+- Update airplay-cli to v0.5.32 (#9282) ([ea1b05c](https://github.com/jrhubott/music-assistant-server/commit/ea1b05cf838475c46e88e3342902d1bd29ac2bd9))
+- Press play on a Sonos speaker to resume a stopped queue (#9237) ([56ebb6c](https://github.com/jrhubott/music-assistant-server/commit/56ebb6c8d970810d0e2c15260f2a58929fce3d01))
+
+### Frontend: 0 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/b63fc38e51ae...627d639d8dba))
+
+
+### Plugins: no new commits
+
 ## 2.12.0.dev202612222321
 
 Built 2026-12-22 23:50 UTC from:

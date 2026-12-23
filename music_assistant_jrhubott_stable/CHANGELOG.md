@@ -1,5 +1,23 @@
 # Changelog
 
+## 2.11.1.post202612222350
+
+Built 2026-12-23 00:15 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/a79ab8b25b7772c4a5f7c8c703074bd7985c7698) (a79ab8b25)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/4acff8aea409b48c26ddc8a9b4d785d4a74524f1) (4acff8aea)
+- plugins [`v0.4.0`](https://github.com/jrhubott/music-assistant-plugins/tree/565a786937c84aeaae151622e883ab130ca6619b) (565a78693)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.1
+
+### Server: 0 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/69f86bbc6b3e...a79ab8b25b77))
+
+
+### Frontend: 0 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/acf15e2f0a2f...4acff8aea409))
+
+
+### Plugins: no new commits
+
 ## 2.11.1.post202612222321
 
 Built 2026-12-22 23:50 UTC from:
