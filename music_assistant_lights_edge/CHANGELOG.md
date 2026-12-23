@@ -1,5 +1,21 @@
 # Changelog
 
+## 2.12.0.dev202612230253
+
+Built 2026-12-23 03:20 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/81edddc53e49628d86a6b6583b7eeff505e27716) (81edddc53)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/8f42ec849ed7fed8d38c88a20c63b7ffa72d35a4) (8f42ec849)
+
+### Server: 3 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/e511120278df...81edddc53e49))
+
+- Leave AI Radio as it is upstream ([250f18a](https://github.com/jrhubott/music-assistant-server/commit/250f18ae69df09bc4f2d1d9b97ee961f3741e511))
+- Play a spoken break once when the player asks for it early ([ed6a398](https://github.com/jrhubott/music-assistant-server/commit/ed6a3989b0a2944d2a9367f15df97a833b46e70f))
+- Keep one volume level for a whole album the first time you play it (#9280) ([95fe104](https://github.com/jrhubott/music-assistant-server/commit/95fe1049afc1bde31916df5e3d5ea7e18df807b4))
+
+### Frontend: 0 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/627d639d8dba...8f42ec849ed7))
+
+
 ## 2.12.0.dev202612230048
 
 Built 2026-12-23 00:58 UTC from:
