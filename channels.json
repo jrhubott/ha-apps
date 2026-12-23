@@ -14,7 +14,7 @@
       "base_image_key": "NIGHTLY",
       "server_branch": "edge",
       "frontend_branch": "edge",
-      "plugin_version": "v0.4.0",
+      "plugins": "catalog",
       "version_base": "nightly",
       "summary": "upstream development code plus jrhubott's feature branches (fixes and features in progress)",
       "source": "upstream's development branch (server `dev`, frontend `main`)",

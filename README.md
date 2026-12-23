@@ -49,10 +49,10 @@ The Light Controller, ElevenLabs Text-to-speech and House Party plugins come fro
 [music-assistant-plugins](https://github.com/jrhubott/music-assistant-plugins). `plugins` in
 [`channels.json`](channels.json) says how an app gets them:
 
-- `"catalog"` (Stable): the server reads a private community catalog, published by that repository,
+- `"catalog"` (both apps now): the server reads a private community catalog, published by that repository,
   instead of the official one. It holds every official entry plus these plugins. They are installed
   and updated in the Marketplace, without a new version of the app.
-- Without it (Edge, until it moves too): they are built in, at the tag in `plugin_version`.
+- Without it: they are built in, at the tag in `plugin_version`. No app uses this now.
 
 The full setup, including how to add a feature to `edge` or `stable`, is documented on the BookStack page
 "Music Assistant forks: edge branch and ha-apps", which is the record of truth.
