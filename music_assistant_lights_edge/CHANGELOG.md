@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.12.0.dev202612230048
+
+Built 2026-12-23 00:58 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/e511120278df03db0c531dd039716fd99208a1f8) (e51112027)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/627d639d8dba369199187218097d3ab771b1d3a7) (627d639d8)
+
+The plugins are no longer built in. The app installs each one that is set up from the Marketplace
+by itself when it starts, and keeps its settings. That needs a connection to the internet.
+
+### Server: no new commits
+
+### Frontend: no new commits
+
 ## 2.12.0.dev202612222350
 
 Built 2026-12-23 00:15 UTC from:
