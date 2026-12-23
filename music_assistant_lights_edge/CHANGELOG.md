@@ -1,5 +1,34 @@
 # Changelog
 
+## 2.12.0.dev202612231715
+
+Built 2026-12-23 17:25 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/e032cc81da04e5403a95525ec9c49fbb36bad73f) (e032cc81d)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/c0e43a71093577eca4700d9be9a1f9694387f7c8) (c0e43a710)
+
+### Server: 15 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/81edddc53e49...e032cc81da04))
+
+- Suggest another AirPlay streaming mode for a speaker that does not follow the clock (#9266) ([a441dfd](https://github.com/jrhubott/music-assistant-server/commit/a441dfd0f3cff182a4da08e731c02fa4f29e9188))
+- Write release announcements with Claude Opus 5.6 (#9279) ([b4984e1](https://github.com/jrhubott/music-assistant-server/commit/b4984e17ad107fad46d2e8d6233bf1b39cc0c028))
+- Allow impersonation on the favorite commands (#9276) ([8cf9c32](https://github.com/jrhubott/music-assistant-server/commit/8cf9c32b76ea3d704df0557a2ba28b0022c6d920))
+- Allow impersonation on the refresh item command (#9277) ([22da478](https://github.com/jrhubott/music-assistant-server/commit/22da47859077e743ab2aaecc91e60820346f019f))
+- Let the troubleshooter help with Wi-Fi and firewall problems (#9270) ([d434990](https://github.com/jrhubott/music-assistant-server/commit/d4349906325f487250b299484d7030ae1bb8b662))
+- Pick up new and changed .lrc lyrics files in Local files (#8903) ([a7c9e9c](https://github.com/jrhubott/music-assistant-server/commit/a7c9e9c835a14998d408699aa45a47238b4af003))
+- Read AcoustID and every ISRC from local file tags (#8900) ([8f5a6a1](https://github.com/jrhubott/music-assistant-server/commit/8f5a6a1211d2f43a35e28cb1ac06144e5dde911e))
+- Support Matroska audio files and read WMA tags in full (#8902) ([0fdc6f3](https://github.com/jrhubott/music-assistant-server/commit/0fdc6f3f98f13ce81cf9a64cb776cca7cddf9d31))
+- Show the embedded cover of LibriVox and other Chapter and Verse audiobooks (#8901) ([9f22a8d](https://github.com/jrhubott/music-assistant-server/commit/9f22a8d32cccd1d6849f5ea60069c0165565759d))
+- Let the troubleshooter switch a player to another output protocol (#9267) ([584fa21](https://github.com/jrhubott/music-assistant-server/commit/584fa218c2d87a5d8e9e472c84f92f7e67c4192a))
+- Prepare Sonos speakers for queues that move between players (#9283) ([8998834](https://github.com/jrhubott/music-assistant-server/commit/899883458211a88ffdaa59a54a69f18873a5ebc6))
+- Start Snapcast playback sooner after a stop or a move (#9278) ([ad4c68b](https://github.com/jrhubott/music-assistant-server/commit/ad4c68b8460506c722bc06a25022888f4556b4a3))
+- Let the troubleshooter fix the address players use to reach Music Assistant (#9268) ([40adc15](https://github.com/jrhubott/music-assistant-server/commit/40adc15a590c351b9ce9ae2bf81124a1d7f3a12a))
+- ⬆️ Update music-assistant-models to 1.1.272 (#9285) ([ec4d3c6](https://github.com/jrhubott/music-assistant-server/commit/ec4d3c62ea5202e68f44e3334565782f38c22cd1))
+- ⬆️ Update music-assistant-frontend to 2.17.411 (#9284) ([11b7889](https://github.com/jrhubott/music-assistant-server/commit/11b7889faa13e3c77cd19de72293be6da3a4460c))
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/8f42ec849ed7...c0e43a710935))
+
+- Show a saved network fix in the troubleshooter as fixed (#3736) ([e3ae56f](https://github.com/jrhubott/music-assistant-frontend/commit/e3ae56f5c3184b53f92b90ed6cb59e06a33cc254))
+
 ## 2.12.0.dev202612230253
 
 Built 2026-12-23 03:20 UTC from:
