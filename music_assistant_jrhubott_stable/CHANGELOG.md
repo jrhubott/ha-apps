@@ -1,5 +1,66 @@
 # Changelog
 
+## 2.11.2.post202612241635
+
+Built 2026-12-24 16:52 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/24d94bce7a56624fe3a876b1982f48679880b850) (24d94bce7)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/d3cfef5d4d228ecb0abf49984f20f64d4a87b26b) (d3cfef5d4)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.2
+
+### Server: 58 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/cd192ce23e44...24d94bce7a56))
+
+- Keep HEOS speakers playing over HEOS after a short connection loss (#9319) ([6691ebb](https://github.com/jrhubott/music-assistant-server/commit/6691ebbcabdc413fbf8d34ccc45007a7f5794fc2))
+- Keep HEOS on Spotify after a stream disconnect (#9226) ([3398e36](https://github.com/jrhubott/music-assistant-server/commit/3398e36cae81a8db9f4430310dc1e23e329f8595))
+- Use fewer Spotify requests for podcast episodes (#9289) ([e58221b](https://github.com/jrhubott/music-assistant-server/commit/e58221b95a5bbc4d3bddb36cd61ac36592460861))
+- ⬆️ Update music-assistant-frontend to 2.17.405.post2 (#9312) ([6848d17](https://github.com/jrhubott/music-assistant-server/commit/6848d17c5b2c9a439e550284e2ac237d779829bd))
+- Use fewer requests when finding a song on another service (#9258) ([a7fce3b](https://github.com/jrhubott/music-assistant-server/commit/a7fce3bba254d652f92049e713a8400bd9155ff2))
+- Fix the favorite button for a radio song found by song recognition (#9306) ([9c5fc3e](https://github.com/jrhubott/music-assistant-server/commit/9c5fc3e593704f923082233a76aa8458ba6e22f0))
+- Fix recommended music that would not play when each user has their own streaming account (#9307) ([70bfdf2](https://github.com/jrhubott/music-assistant-server/commit/70bfdf290dd041d283c2e38f643c6e5310357bf7))
+- Keep playing past a run of unplayable tracks (#9259) ([ed378c0](https://github.com/jrhubott/music-assistant-server/commit/ed378c0f2aa6027b2681689cccb32d14bd858ab8))
+- Fix a short audio gap after a Spotify Mix transition on Spotify Connect (#9251) ([164c45b](https://github.com/jrhubott/music-assistant-server/commit/164c45beb2d0dadd37c449b945e94bfb0b9f6175))
+- Fix server hanging on shutdown when Plex Connect started a player twice (#9250) ([348b7a8](https://github.com/jrhubott/music-assistant-server/commit/348b7a846e2d50a8e4aab3bd2af5e3252a39378a))
+- Start a track added to a cleared queue from its beginning (#9173) ([8fc0654](https://github.com/jrhubott/music-assistant-server/commit/8fc06546d7f3b416e861b373171bfe90843e3d91))
+- Keep syncing Spotify playlists when the shared app is rate limited (#9182) ([0785267](https://github.com/jrhubott/music-assistant-server/commit/07852673399c9603cbac8eec0f994fd642105f7a))
+- Find iHeartRadio songs that have a version in their title (#9265) ([694ad55](https://github.com/jrhubott/music-assistant-server/commit/694ad55a73aca83cd76dab3200daab800a637b73))
+- Play the playlists of a MusicMe library account (#9183) ([9aae6fa](https://github.com/jrhubott/music-assistant-server/commit/9aae6fa7cb667971b7c1ee54aa42f58e841eaef1))
+- Bump ya-passport-auth to 2.3.0 (fix Yandex login outside Russia) (#9191) ([fca5c78](https://github.com/jrhubott/music-assistant-server/commit/fca5c7829e54bab824d627822e192e94bb599df7))
+- Fix Local files sync failing after a folder is moved or renamed (#9207) ([8af1ade](https://github.com/jrhubott/music-assistant-server/commit/8af1ade645d248c0f12b7c717a8db2443f801adc))
+- Offer the tuner as the input a MusicCast zone switches to (#9189) ([5d2bb19](https://github.com/jrhubott/music-assistant-server/commit/5d2bb190c292b751f5fe9b83fe9c2ba6754b0759))
+- Fix songs that could not be removed from a Spotify playlist (#9305) ([09d3f94](https://github.com/jrhubott/music-assistant-server/commit/09d3f9485d14ff1203b3515e8f976355b994c704))
+- Fix Linn players showing as idle and stopping after one track over DLNA (#9286) ([9c65c19](https://github.com/jrhubott/music-assistant-server/commit/9c65c19d0165ee60f04a50c13ce75537b6a1fea1))
+- Keep the next track playing when the speaker leading a group leaves (#9303) ([82cdaa7](https://github.com/jrhubott/music-assistant-server/commit/82cdaa7cb299b0082fc01c2e5a3b3f4f091e525f))
+- Select an input like Line In on a sync group that isn't playing (#9294) ([edd7256](https://github.com/jrhubott/music-assistant-server/commit/edd72561646f407c162317883633038e4f423b28))
+- Fix a WiiM going silent or pausing its group after a short network loss (#9293) ([b567759](https://github.com/jrhubott/music-assistant-server/commit/b56775966a447fa1ed5faa17347affc211c3be1a))
+- Bring back greyed-out Local files tracks once their file is found again (#9298) ([5dca6b9](https://github.com/jrhubott/music-assistant-server/commit/5dca6b9276b8f428f1fba34113bf6d5758d616a4))
+- Fix stuttering on lossless radio stations with a high bitrate (#9291) ([541f392](https://github.com/jrhubott/music-assistant-server/commit/541f392ba1be23a4fe559242d6e8b355e541e171))
+- Fix WLED Audio Sync setup asking for the port with a slider (#9299) ([9943d21](https://github.com/jrhubott/music-assistant-server/commit/9943d21751d5179f1bdaad86216dd9d7c37d8de8))
+- Fix players and queues getting stuck after a speaker loses its connection (#9275) ([6443162](https://github.com/jrhubott/music-assistant-server/commit/6443162de105135b39a8b49ce9633b7bd7e75776))
+- Stop counting local files with ReplayGain tags as pending loudness analysis (#9253) ([1d6f6a4](https://github.com/jrhubott/music-assistant-server/commit/1d6f6a4e69e98f79461e1e58ccac762936c1e8e4))
+- Keep both copies of an album in Local files when a file changes (#9252) ([5e7bdfd](https://github.com/jrhubott/music-assistant-server/commit/5e7bdfd73a288f77841149e10d5d79915cba237a))
+- Mount a network share again when a Local files track can't be found (#9254) ([4f7ad60](https://github.com/jrhubott/music-assistant-server/commit/4f7ad609a8bd6f332444d6f2f21a7997fdb661ea))
+- Fix playlists on SMB shares disappearing when adding a track (#9255) ([35afef8](https://github.com/jrhubott/music-assistant-server/commit/35afef86fd538dea3af4099f7cde6f9b1048c2e2))
+- Return a sync group to its speaker's input after an announcement (#9287) ([71e82d3](https://github.com/jrhubott/music-assistant-server/commit/71e82d3cd53784ccd5acf18fcf117c5e7943ab0c))
+- ⬆️ Update base image to 1.7.5 (#9200) ([bd58b19](https://github.com/jrhubott/music-assistant-server/commit/bd58b1964e6c6d2a9531eb85b0b04972a75424e6))
+- Fix squeezelite players with a large audio buffer dropping out of their group (#9172) ([b9ca229](https://github.com/jrhubott/music-assistant-server/commit/b9ca229959e81e6762391a48c64bbcb08c35b083))
+- Improve strict matching (#9256) ([584dada](https://github.com/jrhubott/music-assistant-server/commit/584dada70a45aafc68b221ec722bfa051ae6fac0))
+- Fix gaps between tracks on DLNA players (#9177) ([10256a7](https://github.com/jrhubott/music-assistant-server/commit/10256a72f6141925d6bd25f284a05ca5d9a1a7a5))
+- Alexa provider is deprecated. Switch to Alexa Devices from the Community Catalog (#9181) ([0456532](https://github.com/jrhubott/music-assistant-server/commit/04565323947be31acc890d8fd847767624e398a4))
+- TeddyCloud: option to skip the check of the SSL certificate (#9187) ([c2f7f75](https://github.com/jrhubott/music-assistant-server/commit/c2f7f75600ae5b387cd3d66e5491f35842c6df98))
+- Fix white noise on MPD players playing 24-bit uncompressed audio (#9222) ([1376e40](https://github.com/jrhubott/music-assistant-server/commit/1376e40e883f36583a5743bbb3cf592332b96743))
+- Resume Spotify Connect after announcements (#9232) ([384f313](https://github.com/jrhubott/music-assistant-server/commit/384f3130ed06760b097230e56e83fd8febb0c8a0))
+- Play a Home Assistant TTS message once instead of as a radio station (#9178) ([e2abe32](https://github.com/jrhubott/music-assistant-server/commit/e2abe3204845663080ab4346408bc342c81b921c))
+- …and more, see the compare link
+
+### Frontend: 5 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/d9dec11b1e53...d3cfef5d4d22))
+
+- Stop the Autoplay and Crossfade icon animations while playback is paused (#3732) ([cbe4b4c](https://github.com/jrhubott/music-assistant-frontend/commit/cbe4b4c6c28ac18ad44b804fcd03b07f3a54b75b))
+- Update the setup wizard hints now that Spotify Connect and AirPlay Receiver ask for speakers (#3681) ([360d731](https://github.com/jrhubott/music-assistant-frontend/commit/360d73106f252433173527bc3a04f1e3a673f7fc))
+- Stop logging a remote mode timeout after the service worker answered (#3674) ([7f5a2c9](https://github.com/jrhubott/music-assistant-frontend/commit/7f5a2c916644af12d4d4668627d9c5ea0ef6e976))
+- Stop showing Reconnecting on a normal load from the Home Assistant sidebar (#3673) ([a786a9a](https://github.com/jrhubott/music-assistant-frontend/commit/a786a9a07ff5586b0f0685d5400674a619dd1842))
+- Show the player a live source belongs to in Browse (#3700) ([9137d31](https://github.com/jrhubott/music-assistant-frontend/commit/9137d314b15f5c53c14e201b3616acaf0e8765a9))
+
 ## 2.11.1.post202612230253
 
 Built 2026-12-23 03:20 UTC from:
