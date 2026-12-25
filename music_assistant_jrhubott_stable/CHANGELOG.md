@@ -1,5 +1,22 @@
 # Changelog
 
+## 2.11.2.post202612242335
+
+Built 2026-12-25 00:01 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/2853aeb019ac355a997c8d2c8511059de3754a1d) (2853aeb01)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/f1a6badd30a1bbbfc9dc68f9015b0f6baa7c7795) (f1a6badd3)
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.2
+
+### Server: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-server/compare/24d94bce7a56...2853aeb019ac))
+
+- Keep the reported crossfade when a player fetches a track in parts ([6a3749e](https://github.com/jrhubott/music-assistant-server/commit/6a3749ebcc4073ab5ad305d9717621c4e4711200))
+
+### Frontend: 1 new commit ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/d3cfef5d4d22...f1a6badd30a1))
+
+- Hide the unsupported installation banner ([3a16627](https://github.com/jrhubott/music-assistant-frontend/commit/3a16627a7995bf625ba895227601ae101f9ec6d0))
+
 ## 2.11.2.post202612241635
 
 Built 2026-12-24 16:52 UTC from:

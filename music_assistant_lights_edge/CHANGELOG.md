@@ -1,5 +1,34 @@
 # Changelog
 
+## 2.12.0.dev202612242335
+
+Built 2026-12-25 00:01 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/622959ad38b811f5b29b57e2a5704adf7f81d71a) (622959ad3)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/24f1e1a5ef4a96ea12437bf6b2deca78688015f7) (24f1e1a5e)
+
+### Server: 11 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/14f9b26f065e...622959ad38b8))
+
+- Keep the reported crossfade when a player fetches a track in parts ([6a3749e](https://github.com/jrhubott/music-assistant-server/commit/6a3749ebcc4073ab5ad305d9717621c4e4711200))
+- Play speaker distances on 5.1 and 7.1 players only (#9376) ([9c92a32](https://github.com/jrhubott/music-assistant-server/commit/9c92a328e360d240824eed17bb7ff0fca89a53a1))
+- Add ListenBrainz as a provider for the top tracks of an artist (#9379) ([e3a3c70](https://github.com/jrhubott/music-assistant-server/commit/e3a3c70cd35852b5154a2efba4a38c3ea0fc2173))
+- Log a short warning when an artist's top tracks or albums can't be fetched (#9375) ([4a794c6](https://github.com/jrhubott/music-assistant-server/commit/4a794c64162e737124f6920000e44e285a2bbfe2))
+- Leave personal details out of the server log you download (#9368) ([bf34867](https://github.com/jrhubott/music-assistant-server/commit/bf34867072d74609da3701bfc147c561a3de39bb))
+- Play 5.1 and 7.1 on Sendspin players (#9365) ([e88f116](https://github.com/jrhubott/music-assistant-server/commit/e88f116bb472a93d015ede099a2ddf26d41e6f96))
+- Keep a device with AirPlay and its own Sendspin client as one player (#9340) ([d4d0314](https://github.com/jrhubott/music-assistant-server/commit/d4d0314e06c187527f237ba16a68fda6220074d8))
+- Fix Jellyfin songs not being matched with the same song from other sources (#9364) ([9949130](https://github.com/jrhubott/music-assistant-server/commit/994913057d7b6b2b63b96ed710661d499cfd1965))
+- Let a player protocol that pulls its audio choose the channel count (#9358) ([7f6d987](https://github.com/jrhubott/music-assistant-server/commit/7f6d98733f01f490914d45e0cb58b84eda20acab))
+- Set DSP per speaker on 5.1 and 7.1 players (#9363) ([015fabd](https://github.com/jrhubott/music-assistant-server/commit/015fabdf8de56a44ce36872d922b56e84e8c6498))
+- ⬆️ Update music-assistant-models to 1.1.274 (#9360) ([61704c3](https://github.com/jrhubott/music-assistant-server/commit/61704c3a2413f8983e41377d84667de0cc313ac2))
+
+### Frontend: 5 new commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/7a24b4747693...24f1e1a5ef4a))
+
+- Hide the unsupported installation banner ([3a16627](https://github.com/jrhubott/music-assistant-frontend/commit/3a16627a7995bf625ba895227601ae101f9ec6d0))
+- Offer the speaker distance filter on 5.1 and 7.1 players only (#3769) ([ad18920](https://github.com/jrhubott/music-assistant-frontend/commit/ad18920dbd3b2fcc1bba4126501b9dbfab41a810))
+- Leave personal details out of the server log you download (#3768) ([abb77c2](https://github.com/jrhubott/music-assistant-frontend/commit/abb77c2dcd710a2538daf726db35cfc0a56cffbd))
+- Let a provider page ask the user to pick music (#3767) ([3c0c943](https://github.com/jrhubott/music-assistant-frontend/commit/3c0c943eee25b020b2642e5b4338535d05971a6b))
+- Add DSP settings per speaker for 5.1 and 7.1 players (#3744) ([fd7014a](https://github.com/jrhubott/music-assistant-frontend/commit/fd7014a094cd7e92243f1f2d5bbced838af98169))
+
 ## 2.12.0.dev202612241635
 
 Built 2026-12-24 16:52 UTC from:
