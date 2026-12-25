@@ -1,5 +1,55 @@
 # Changelog
 
+## 2.12.0.dev202612251743
+
+Built 2026-12-25 17:54 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/12d7053cd2c4780d0a02ff5f5872d2b45a1ca9bd) (12d7053cd)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/24f1e1a5ef4a96ea12437bf6b2deca78688015f7) (24f1e1a5e)
+
+### Server: 38 new commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/622959ad38b8...12d7053cd2c4))
+
+- Use one callback address for all sign-in methods (#7873) ([6678688](https://github.com/jrhubott/music-assistant-server/commit/6678688f4f4450875b81d449949b391bd392e32e))
+- Prepare the sound of home theater sets with more than two speakers (#9403) ([90840ca](https://github.com/jrhubott/music-assistant-server/commit/90840ca5e1a33b67db8b38d2d20d5a1652275823))
+- Update airplay-cli to v0.5.34 (#9408) ([8097f26](https://github.com/jrhubott/music-assistant-server/commit/8097f26a0f90c6a1ec08a9f2f35d30dd6e116c70))
+- Fix HEOS failing on 2GB of continuous WAV data  (#9367) ([d20ec47](https://github.com/jrhubott/music-assistant-server/commit/d20ec472677065a3426808d7ce6c150635b760ce))
+- Fix two AirPlay tests that sometimes failed for no reason (#9406) ([b5f6416](https://github.com/jrhubott/music-assistant-server/commit/b5f6416c32a2b2cbcddc806dbea09a252ea0a50a))
+- Keep the loudness and bass of stereo music the same with every Stereo upmix choice (#9395) ([9cfeff9](https://github.com/jrhubott/music-assistant-server/commit/9cfeff956713ac2710911807c096ee4d218fd807))
+- Move the Home Assistant sign-in into the hass_auth provider (#7872) ([1c8cc35](https://github.com/jrhubott/music-assistant-server/commit/1c8cc35d70d0577d0e539d0377c45c6f005fbbd8))
+- Keep a skip when music is added to the queue right after it (#9394) ([c7eb130](https://github.com/jrhubott/music-assistant-server/commit/c7eb130bc6a37c425837aa5f350e5faf815e66d2))
+- Keep AirPlay speakers in their group when they briefly drop off the network (#9393) ([2dcf4d7](https://github.com/jrhubott/music-assistant-server/commit/2dcf4d7f6990c6976556229d02ec89bc7ea62d08))
+- Bump `aiosendspin` to 14.0.1 (#9372) ([c1feea6](https://github.com/jrhubott/music-assistant-server/commit/c1feea6766cf8903fbd160b6d818beca31f763d2))
+- Move Zvuk Music to the community catalog (#9396) ([4d724f0](https://github.com/jrhubott/music-assistant-server/commit/4d724f01ad37e46c97c1c875c473c0261ef1ad6d))
+- Play AirPlay Receiver audio exactly in time on Sendspin players (#9374) ([a4073cf](https://github.com/jrhubott/music-assistant-server/commit/a4073cfbfc31e75cc71ad774961c475ee39616a9))
+- Keep the quality and play times of AirPlay audio in the AirPlay Receiver (#9373) ([c60af6a](https://github.com/jrhubott/music-assistant-server/commit/c60af6a3f14a79bb378ad9578ac18254b9ff2e68))
+- Update the base image to 1.8.0 (#9402) ([70a53f1](https://github.com/jrhubott/music-assistant-server/commit/70a53f135d985f886e08d1fafe17ce65d6ac5644))
+- Pick up a multi-channel player from its speakers without writing it back to them (#9398) ([a4f0b80](https://github.com/jrhubott/music-assistant-server/commit/a4f0b809957140cdd040f286e78a25b5b506a295))
+- Add the auth provider base class and its wiring (#7826) ([af2fca7](https://github.com/jrhubott/music-assistant-server/commit/af2fca7b2103ed264554f4a8d2bf4fce758601ab))
+- Let the AirPlay Receiver receive AirPlay 2 (#9371) ([11ce785](https://github.com/jrhubott/music-assistant-server/commit/11ce7857a8cb70f2c300160be9042d9ac046f45e))
+- Share the AirPlay clock daemon between providers (#9370) ([e06ec2a](https://github.com/jrhubott/music-assistant-server/commit/e06ec2a9f8d89518cf495bfad87bb7db30f640ad))
+- Prepare adding and removing two speakers of a multi-channel player at once (#9388) ([17f22fa](https://github.com/jrhubott/music-assistant-server/commit/17f22fa1b306831e6f80c8e4d5c18d0213a3f9c2))
+- Fix a random failure of the blind comparison test (#9400) ([14a69fb](https://github.com/jrhubott/music-assistant-server/commit/14a69fbeec77400a0b17e64e17ba5882385b6a64))
+- Add an OpenID Connect client for the authorization code flow (#8863) ([9b9539f](https://github.com/jrhubott/music-assistant-server/commit/9b9539f7c78a989b8e8a8239c0496b857e4fb941))
+- Don't show an AirPlay Receiver as paused right after it starts (#9399) ([977e750](https://github.com/jrhubott/music-assistant-server/commit/977e75069f62d6bc0924f55df641622ef952b73a))
+- Build the AirPlay Receiver's shairport-sync with AirPlay 2 support (#9369) ([f77ea3a](https://github.com/jrhubott/music-assistant-server/commit/f77ea3a7548acaf1ffa0568052248ff950960733))
+- Keep a new server's background lookups within its proxy budget (#9391) ([8cef7db](https://github.com/jrhubott/music-assistant-server/commit/8cef7db85ba7da9257c01766dafafdd6558dd957))
+- Let an empty group take a speaker that is playing its own input (#9382) ([09c6747](https://github.com/jrhubott/music-assistant-server/commit/09c67477971f31a9f62f81753d29fd2bdad800c4))
+- YouTube Music: pace every request of a library sync (#9392) ([26976cd](https://github.com/jrhubott/music-assistant-server/commit/26976cd53fbac223e2182b2e9098b615097679f5))
+- ⬆️ Update music-assistant-frontend to 2.17.415 (#9397) ([ed38f7d](https://github.com/jrhubott/music-assistant-server/commit/ed38f7d5dd3b789bc8df7d878a21d23e8ddafb4d))
+- Skip an unchanged library sync again when the same item keeps failing (#9389) ([00cc63e](https://github.com/jrhubott/music-assistant-server/commit/00cc63ecf7023db1daa8337f79bad3669387d56c))
+- Rename the Stereo sources setting to Stereo upmix (#9390) ([9066f14](https://github.com/jrhubott/music-assistant-server/commit/9066f1496ab1392b094fda608aeec674068471a8))
+- Show an external source when another app plays to a Sonos speaker (#9385) ([19c5039](https://github.com/jrhubott/music-assistant-server/commit/19c5039f7ca4805da1265b9a5ebbec930cde1062))
+- Show the in-app page features in the demo plugin (#9352) ([305ab2d](https://github.com/jrhubott/music-assistant-server/commit/305ab2dd6c8e067a08cb0dd859af470bb7a8c163))
+- Add bass management for 5.1 and 7.1 players (#9387) ([7a33484](https://github.com/jrhubott/music-assistant-server/commit/7a334844eaf74dab30c98063a928a7dd76cb4410))
+- Add MCP tools to list and remove playlist items (#9377) ([1c2980a](https://github.com/jrhubott/music-assistant-server/commit/1c2980aba6335f9d596874198a7addbdbcbc7b10))
+- Let a menu action open the provider's own page (#9348) ([1345b29](https://github.com/jrhubott/music-assistant-server/commit/1345b299c4a278cca136ae2250674a2cddc84588))
+- Play the surround channels of 5.1 music on the side speakers of a 7.1 player (#9383) ([6c82e2f](https://github.com/jrhubott/music-assistant-server/commit/6c82e2ffb5ca76ba9ad3879859d43c2be6b442eb))
+- Prepare Sendspin sessions for speakers that share a 5.1 or 7.1 layout (#9384) ([519de66](https://github.com/jrhubott/music-assistant-server/commit/519de6637901bebea846228806a7a04d464e1679))
+- Background lookups can no longer use up the proxy budget of user actions (#9381) ([942ef93](https://github.com/jrhubott/music-assistant-server/commit/942ef93f93866be70864efc085426742e8ca541f))
+- Update airplay-cli to v0.5.33 (#9386) ([dd8d278](https://github.com/jrhubott/music-assistant-server/commit/dd8d278c4b615486fcc2aa76231d42226c177d2e))
+
+### Frontend: no new commits
+
 ## 2.12.0.dev202612242335
 
 Built 2026-12-25 00:01 UTC from:
