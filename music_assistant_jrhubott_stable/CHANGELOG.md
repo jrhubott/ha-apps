@@ -1,5 +1,28 @@
 # Changelog
 
+## 2.11.2.post202612261649
+
+Built 2026-12-26 17:10 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/eb406243af76f94fb69c5bc358b8622c83223c3c) (eb406243a)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/e17247ceba99e76cff423a60416e8d16dc905ae0) (e17247ceb)
+
+### My changes
+
+#### Server: 1 commit
+
+- Stop telling clients that the install is unsupported ([bf2d6e8](https://github.com/jrhubott/music-assistant-server/commit/bf2d6e8518bf1c083022e6da81ea0323cbb93d63))
+
+#### Frontend: 1 commit
+
+- Name the account on Discover rows ([20089e7](https://github.com/jrhubott/music-assistant-frontend/commit/20089e70a8b96638d0c50ee4519d502f401dbb35))
+
+### Upstream changes
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.2
+
+None in this build.
+
 ## 2.11.2.post202612261622
 
 Built 2026-12-26 16:49 UTC from:

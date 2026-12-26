@@ -1,5 +1,78 @@
 # Changelog
 
+## 2.12.0.dev202612261649
+
+Built 2026-12-26 17:10 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/08b3eaf318ce7f2911192338df7cf585d8965508) (08b3eaf31)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/5d6e861177dfe7c2decb7fdf1d6a3d439850126e) (5d6e86117)
+
+### My changes
+
+#### Server: 1 commit
+
+- Stop telling clients that the install is unsupported ([bf2d6e8](https://github.com/jrhubott/music-assistant-server/commit/bf2d6e8518bf1c083022e6da81ea0323cbb93d63))
+
+#### Frontend: 1 commit
+
+- Name the account on Discover rows ([20089e7](https://github.com/jrhubott/music-assistant-frontend/commit/20089e70a8b96638d0c50ee4519d502f401dbb35))
+
+### Upstream changes
+
+#### Server: 32 commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/12d7053cd2c4...08b3eaf318ce))
+
+- Show accented and non-Latin characters correctly on UPnP/DLNA players (#9427) ([1ccb436](https://github.com/music-assistant/server/commit/1ccb4369552141861eaab5dd9ebadc6fb5826e9c))
+- Continue music after an announcement to a group that isn't playing (#9429) ([59c1f51](https://github.com/music-assistant/server/commit/59c1f515f08a61130c42f10f6b0f22fa626483cb))
+- Keep a DLNA speaker shown as playing when you start another track (#9440) ([902296b](https://github.com/music-assistant/server/commit/902296bd7e5fd883eff755dc3a9d5b70f6f4d32b))
+- Fix the speaker playing on when you quickly pause a new song in the Spotify app (#9435) ([f61587d](https://github.com/music-assistant/server/commit/f61587d916564555dbfe92ea4b325f3af5078f78))
+- Bump aioslimproto to 3.7.2 (#9439) ([a984f02](https://github.com/music-assistant/server/commit/a984f02641f737675764bdada6debad02093a3e0))
+- Play the next track right away when you press Next (#9431) ([5704ace](https://github.com/music-assistant/server/commit/5704ace98a57072724e7aa325c670ec11d1029a5))
+- ⬆️ Update music-assistant-models to 1.1.276 (#9437) ([b12ff75](https://github.com/music-assistant/server/commit/b12ff7567265736f32e72ea22063b460de50e9ed))
+- ⬆️ Update music-assistant-frontend to 2.17.417 (#9436) ([fc98f5e](https://github.com/music-assistant/server/commit/fc98f5e8f031916132cacba67005ce5c945ed341))
+- Say what to check when your server can't be reached during setup (#9426) ([e3a10f6](https://github.com/music-assistant/server/commit/e3a10f63dba6c5631da3bb6d8a7b48c85e85e093))
+- Keep the speaker group lock tests from failing when the test run pauses (#9434) ([c3a465d](https://github.com/music-assistant/server/commit/c3a465d6755babeaabd6fe3448a51ac7c9b7f99b))
+- Show title, artist and album on one line on DLNA players (#9351) ([ab2db7a](https://github.com/music-assistant/server/commit/ab2db7a2023eba4936b7b98b3aac1a86c7214163))
+- Search with AI: turn a description into the right search (#9421) ([cfb54d9](https://github.com/music-assistant/server/commit/cfb54d9b1012d1767c54a332baf487f88ab53bef))
+- Hear Spotify Connect, line-in and other live sources sooner on AirPlay speakers (#9420) ([35fdbab](https://github.com/music-assistant/server/commit/35fdbab72cf1dbe9194cf3df341e8bc3649ef650))
+- Show how each player gets its audio in the diagnostics report (#9424) ([fb8089d](https://github.com/music-assistant/server/commit/fb8089dc9709f0d934fe4e338fb9efd9b4ef9d89))
+- Fix clearing a like on a track or radio station played from a URL (#9423) ([c021a12](https://github.com/music-assistant/server/commit/c021a12aaa7907b1cd53706998971c04ecb95617))
+- Tell the app how many channels each speaker of a multi-channel player can play (#9422) ([d79871d](https://github.com/music-assistant/server/commit/d79871dcb1d2779d27cc0cb177ac4c9b62aa974c))
+- Ask how you sign in first when you set up OpenSubsonic or Audiobookshelf (#9418) ([dee2dd6](https://github.com/music-assistant/server/commit/dee2dd6cff3b219965ab94d59d01d4c2f7bb550b))
+- Try other ways to send music to a player in the troubleshooter (#9414) ([8c32395](https://github.com/music-assistant/server/commit/8c3239553044e5bb534a2eba0c368a2eb0b95f6a))
+- Explain every step when you set up a provider (#9417) ([854ad7f](https://github.com/music-assistant/server/commit/854ad7ff59491b122c716b2b7e825f2afa250730))
+- Add API commands to see and remove the sign-ins linked to a user (#9416) ([ea37dcb](https://github.com/music-assistant/server/commit/ea37dcb832c31b504529718ede90d1412bf6ff89))
+- Play the AirPlay Receiver in sync on AirPlay speakers (#9415) ([562fddb](https://github.com/music-assistant/server/commit/562fddbddb6b6f4881c1f5f5189fd86aa7526af1))
+- Make home theater sets of up to 7.1 from Sendspin speakers (#9410) ([d0f6817](https://github.com/music-assistant/server/commit/d0f6817bdd7bc5f893cb6e68f62d18490b243388))
+- Refuse room correction on a 5.1 or 7.1 output with a clear message (#9380) ([da5750a](https://github.com/music-assistant/server/commit/da5750aa7ada325bec7022ba77b96d198bd3d4b5))
+- Library search forgives typos and numbers written differently (#8874) ([8cec537](https://github.com/music-assistant/server/commit/8cec5378eae107de1661585983aa147fe246a7f6))
+- Let an app finish a redirect sign-in with a one-time code (#9411) ([4fe6f45](https://github.com/music-assistant/server/commit/4fe6f454691a51a48f018c3f4a5d0e57345fe3f8))
+- ⬆️ Update music-assistant-models to 1.1.275 (#9413) ([8fee6d8](https://github.com/music-assistant/server/commit/8fee6d8def4f0323fe8b3ea81f0bda2d723f4aa1))
+- ⬆️ Update music-assistant-frontend to 2.17.416 (#9412) ([048fefa](https://github.com/music-assistant/server/commit/048fefacf86632134e6ad005ca280c6199368e3c))
+- Let an OpenID Connect sign-in find, link or create its user (#9366) ([f9e041f](https://github.com/music-assistant/server/commit/f9e041fff49b75b646b852b76c7d3892ff7a597c))
+- Gather the delivery quirks of a player in one list (#9409) ([edbe48f](https://github.com/music-assistant/server/commit/edbe48f19e90481ed69c13e3548ea05aa53f23ad))
+- Add sign-in with an OpenID Connect provider (#9157) ([756f635](https://github.com/music-assistant/server/commit/756f635b98f892df58c2c42b33c69c72d6c9e6bb))
+- Prepare continuous playback for sets with a centre or surround speakers (#9407) ([b5da0ac](https://github.com/music-assistant/server/commit/b5da0aceb94b46026f1c15a64ebc04941eaad379))
+- Add a compressed playback quality for AirPlay speakers on weak Wi-Fi (#9401) ([e371dae](https://github.com/music-assistant/server/commit/e371dae66b390ea388baa0f3814504d72ab724cd))
+
+#### Frontend: 16 commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/24f1e1a5ef4a...5d6e861177df))
+
+- Search with AI in the search window (#3786) ([bb73d00](https://github.com/music-assistant/frontend/commit/bb73d008542435ce4201f0d792ac48d7215bb13c))
+- Explain why room correction does not play on a home theater set (#3789) ([94006a7](https://github.com/music-assistant/frontend/commit/94006a78b9bcb89c3d206f984f998a2c69c1fd6b))
+- Let a speaker of a multi-channel player play as many channels as it can (#3787) ([a0be9b8](https://github.com/music-assistant/frontend/commit/a0be9b8b03ea3a7e8d58f26b4aff85a2c3b6a29e))
+- Pick the layout of a multi-channel player from a dropdown (#3785) ([5a86561](https://github.com/music-assistant/frontend/commit/5a86561687f2ff1c124bc68ae5557d67b1cf7f1e))
+- Link and unlink the accounts you sign in with on your profile (#3782) ([91e36d2](https://github.com/music-assistant/frontend/commit/91e36d2d52048509b7b72743511f0e7649c531ed))
+- Guide you through the setup of a provider step by step (#3784) ([121f8fc](https://github.com/music-assistant/frontend/commit/121f8fcef8a609e85eeb7c5b2866423977a1ed24))
+- Hide the stereo impulse response on multi-channel players made of speakers (#3783) ([686a13c](https://github.com/music-assistant/frontend/commit/686a13c928b851f5be28625284f1f704f61de8de))
+- Return to the page you were on after signing in with your identity provider (#3780) ([31cb27a](https://github.com/music-assistant/frontend/commit/31cb27a8c25ff8c8cae8766f0ec8df8183626498))
+- Show when room correction does not play on a 5.1 or 7.1 output (#3770) ([c36ec4e](https://github.com/music-assistant/frontend/commit/c36ec4ec4f776e447a93ef9351937759b18eb7d2))
+- Make multi-channel players of up to 7.1 from your speakers (#3777) ([d2bd29f](https://github.com/music-assistant/frontend/commit/d2bd29f07a4a30ca59ab5c60eb36f8cec3cce969))
+- Show the group icon for bands and orchestras on the Discover timeline (#3778) ([1a5a6be](https://github.com/music-assistant/frontend/commit/1a5a6be8e5af391c57d200f18b1c7185cf7ac5a1))
+- Manage sign-in methods in the settings (#3773) ([363ff9f](https://github.com/music-assistant/frontend/commit/363ff9fa79452522f3907b85c20056e6381a5508))
+- Fix locked group volume when the leading player has no volume control (#3776) ([a1d565e](https://github.com/music-assistant/frontend/commit/a1d565ec689fc4d078013d2b8758d2c3ea19882d))
+- Show album art on a cast dashboard with a direct connection (#3775) ([db2b601](https://github.com/music-assistant/frontend/commit/db2b601116a44a851cc6b7b32e2797f2c2e03204))
+- Show every sign-in method of your server on the login page (#3774) ([374280f](https://github.com/music-assistant/frontend/commit/374280f152807278a8db7984f9abe5d4ffe161e1))
+- Prepare the login page for more sign-in methods (#3772) ([406e9c9](https://github.com/music-assistant/frontend/commit/406e9c9a1ef9a5fc5b79ca9eb4d8330eb8c83f47))
+
 ## 2.12.0.dev202612261622
 
 Built 2026-12-26 16:49 UTC from:
