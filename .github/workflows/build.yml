@@ -33,8 +33,14 @@ jobs:
       matrix: ${{ steps.resolve.outputs.matrix }}
       count: ${{ steps.resolve.outputs.count }}
       problems: ${{ steps.resolve.outputs.problems }}
+      commit: ${{ steps.checkout.outputs.commit }}
     steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      # the branch tip, not the commit the run started from: a run that waited for another build
+      # has to compare with the versions that build published
+      - id: checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.ref_name }}
       - name: Resolve the channels to build
         id: resolve
         env:
@@ -75,6 +81,7 @@ jobs:
       - name: Check out ha-apps
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ needs.resolve.outputs.commit }}
           path: ha
 
       - name: Check out the server
