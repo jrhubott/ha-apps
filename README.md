@@ -80,7 +80,9 @@ How it is built:
   that channel in [`channels.json`](channels.json). The next hourly run builds those apps with it.
 - [`scripts/publish.py`](scripts/publish.py) renders [`template/`](template) into the channel's app
   folder with the new version and a changelog entry, and commits it. Edit the template, not the
-  generated folders.
+  generated folders. The entry lists the commits since the last build under "My changes" and "Upstream
+  changes". A commit is upstream's when the channel's upstream branch (`upstream_server_branch` and
+  `upstream_frontend_branch` in `channels.json`) contains it.
 - [`channels.json`](channels.json) holds the forks, the image name, and per channel the branches,
   the app's slug, name and texts. `template/DOCS.md.tmpl` uses `@KEY@` placeholders filled from it.
 - To build by hand, run **Build** from the Actions tab (tick **force** to rebuild unchanged

@@ -22,34 +22,109 @@ ROOT = Path(__file__).resolve().parent.parent
 TEMPLATE = ROOT / "template"
 # a nightly upstream merge can bring in dozens of commits; the rest are behind the compare link
 MAX_LISTED_COMMITS = 40
+API_ERRORS = (urllib.error.URLError, TimeoutError, ValueError)
 
 
-def commit_section(label: str, repo: str, base: str, head: str) -> str:
-    """Return a CHANGELOG section listing the commits from base to head, or "" when unknown."""
-    if not base:
-        return ""  # the channel's first build has nothing to compare with
-    if base == head:
-        return f"\n### {label}: no new commits\n"
-    try:
-        data = api(f"/repos/{repo}/compare/{base}...{head}")
-    except (urllib.error.URLError, TimeoutError, ValueError) as err:
-        print(f"{repo}: could not list the commits {base[:9]}...{head[:9]}: {err}")
-        return ""
+def compare(repo: str, base: str, head: str) -> list[dict]:
+    """Return the commits that head has and base does not, oldest first, without merges."""
+    commits: list[dict] = []
+    page = 1
+    while True:
+        data = api(f"/repos/{repo}/compare/{base}...{head}?per_page=100&page={page}")
+        commits += data["commits"]
+        if not data["commits"] or len(commits) >= data["total_commits"]:
+            break
+        page += 1
     # merges (upstream syncs, "Merge branch ... into edge") only repeat the commits they bring in
-    commits = [c for c in data.get("commits", []) if len(c.get("parents", [])) < 2]
-    url = f"https://github.com/{repo}/compare/{base[:12]}...{head[:12]}"
+    return [c for c in commits if len(c["parents"]) < 2]
+
+
+def compare_url(repo: str, base: str, head: str) -> str:
+    return f"https://github.com/{repo}/compare/{base[:12]}...{head[:12]}"
+
+
+def commit_list(
+    label: str, commits: list[dict], repo: str, url: str = "", limit: int | None = None
+) -> str:
+    """Return a CHANGELOG list of commits, newest first, linked to repo; "" without commits."""
+    if not commits:
+        return ""
     noun = "commit" if len(commits) == 1 else "commits"
-    # the API returns at most 250 commits; total_commits counts the whole range, merges included
-    partial = data.get("total_commits", 0) > len(data.get("commits", []))
-    count = f"at least {len(commits)}" if partial else str(len(commits))
-    lines = [f"\n### {label}: {count} new {noun} ([compare]({url}))\n"]
-    # the compare API lists oldest first; newest first reads like the rest of the changelog
-    for commit in list(reversed(commits))[:MAX_LISTED_COMMITS]:
+    link = f" ([compare]({url}))" if url else ""
+    lines = [f"\n#### {label}: {len(commits)} {noun}{link}\n"]
+    for commit in list(reversed(commits))[:limit]:
         subject = commit["commit"]["message"].splitlines()[0].strip()
-        lines.append(f"- {subject} ([{commit['sha'][:7]}]({commit['html_url']}))")
-    if len(commits) > MAX_LISTED_COMMITS or partial:
+        sha = commit["sha"]
+        lines.append(f"- {subject} ([{sha[:7]}](https://github.com/{repo}/commit/{sha}))")
+    if limit and len(commits) > limit:
         lines.append("- …and more, see the compare link")
     return "\n".join(lines) + "\n"
+
+
+def change_sections(cfg: dict, build: dict) -> str:
+    """Return the CHANGELOG sections with the forks' own changes and upstream's since the last build.
+
+    A commit is upstream's when upstream's branch contains it, whoever wrote it.
+    """
+    meta = cfg["channels"][build["channel"]]
+    mine = upstream = unsplit = ""
+    problems: list[str] = []
+    compared = False
+    for label, kind in (("Server", "server"), ("Frontend", "frontend")):
+        repo = build[f"{kind}_repo"]
+        base, head = build.get(f"previous_{kind}_sha", ""), build[f"{kind}_sha"]
+        if not base:
+            continue  # the channel's first build has nothing to compare with
+        if base == head:
+            compared = True
+            continue
+        url = compare_url(repo, base, head)
+        try:
+            new = compare(repo, base, head)
+        except API_ERRORS as err:
+            print(f"{repo}: could not list the commits {base[:9]}...{head[:9]}: {err}")
+            problems.append(f"The {kind} commits could not be listed, see the [compare]({url}) link.")
+            continue
+        upstream_repo = cfg[f"upstream_{kind}"]
+        owner, branch = upstream_repo.split("/")[0], meta[f"upstream_{kind}_branch"]
+        try:
+            own = {c["sha"] for c in compare(repo, f"{owner}:{branch}", head)}
+        except API_ERRORS as err:
+            print(f"{repo}: could not compare {head[:9]} with {owner}:{branch}: {err}")
+            problems.append(f"The {kind} commits could not be split into mine and upstream's.")
+            unsplit += commit_list(label, new, repo, url, MAX_LISTED_COMMITS)
+            continue
+        compared = True
+        mine += commit_list(label, [c for c in new if c["sha"] in own], repo)
+        upstream += commit_list(
+            label, [c for c in new if c["sha"] not in own], upstream_repo, url, MAX_LISTED_COMMITS
+        )
+    # only a channel with built-in plugins has these; upstream has no part in their repository
+    base, head = build.get("previous_plugin_sha", ""), build["plugin_sha"]
+    if base and head and base != head:
+        repo = build["plugin_repo"]
+        url = compare_url(repo, base, head)
+        try:
+            mine += commit_list("Plugins", compare(repo, base, head), repo, url)
+        except API_ERRORS as err:
+            print(f"{repo}: could not list the commits {base[:9]}...{head[:9]}: {err}")
+            problems.append(f"The plugin commits could not be listed, see the [compare]({url}) link.")
+    # with a problem, an empty section may be wrong, so it does not say that there is nothing
+    empty = "\nSee the note below.\n" if problems else "\nNone in this build.\n"
+    release = build.get("upstream_release")
+    notes = (
+        f"\nUpstream release notes: https://github.com/{cfg['upstream_server']}/releases/tag/"
+        f"{release}\n"
+        if release
+        else ""
+    )
+    if compared or mine:
+        text = f"\n### My changes\n{mine or empty}\n### Upstream changes\n{notes}{upstream or empty}"
+    else:
+        text = notes
+    if problems:
+        text += "\n### Other changes\n\n" + "\n\n".join(problems) + "\n" + unsplit
+    return text
 
 
 def render_app(cfg: dict, build: dict, repo: str) -> Path:
@@ -113,30 +188,7 @@ def render_app(cfg: dict, build: dict, repo: str) -> Path:
             "Marketplace\nby itself when it starts, and keeps its settings. That needs a connection "
             "to the internet.\n"
         )
-    if build.get("upstream_release"):
-        entry += (
-            f"\nUpstream release notes: https://github.com/music-assistant/server/releases/tag/"
-            f"{build['upstream_release']}\n"
-        )
-    entry += commit_section(
-        "Server",
-        build["server_repo"],
-        build.get("previous_server_sha", ""),
-        build["server_sha"],
-    )
-    entry += commit_section(
-        "Frontend",
-        build["frontend_repo"],
-        build.get("previous_frontend_sha", ""),
-        build["frontend_sha"],
-    )
-    if build["plugin_sha"]:
-        entry += commit_section(
-            "Plugins",
-            build["plugin_repo"],
-            build.get("previous_plugin_sha", ""),
-            build["plugin_sha"],
-        )
+    entry += change_sections(cfg, build)
     changelog.write_text(header + "\n" + entry + rest)
     return app
 
