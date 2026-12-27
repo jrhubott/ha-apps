@@ -1,5 +1,29 @@
 # Changelog
 
+## 2.11.2.post202612271804
+
+Built 2026-12-27 18:31 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/eb406243af76f94fb69c5bc358b8622c83223c3c) (eb406243a)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/09baf4af01b22e3621f1a899a78a5295ad225a7a) (09baf4af0)
+
+### My changes
+
+#### Frontend: 1 commit
+
+- Give the mobile volume control a thick bar with step buttons ([7dbdef8](https://github.com/jrhubott/music-assistant-frontend/commit/7dbdef86ab1d6aa88caf94846e2dce6a0ee4c47f))
+
+### Upstream changes
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.2
+
+#### Frontend: 4 commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/e17247ceba99...09baf4af01b2))
+
+- Hide the "Known issues" button for community providers (#3818) ([9146b16](https://github.com/music-assistant/frontend/commit/9146b1655e7d9f081d808afbc1123100027e9cdb))
+- Don't offer an admin players outside their player filter in the group controls (#3799) ([ba2d034](https://github.com/music-assistant/frontend/commit/ba2d0342b46043ee2a9bb149efe9431dbe1a9560))
+- Make the title on detail pages selectable again (#3807) ([4c7f4d1](https://github.com/music-assistant/frontend/commit/4c7f4d1da6b2204d2e2403c9590ae1f29fe4f6d8))
+- Fix locked group volume when the leading player has no volume control (#3776) ([e949992](https://github.com/music-assistant/frontend/commit/e949992cccbd58a4a9606f7c7585857bed4e086e))
+
 ## 2.11.2.post202612261649
 
 Built 2026-12-26 17:10 UTC from:

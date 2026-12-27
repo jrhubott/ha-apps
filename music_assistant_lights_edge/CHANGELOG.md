@@ -1,5 +1,26 @@
 # Changelog
 
+## 2.12.0.dev202612271804
+
+Built 2026-12-27 18:31 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/08b3eaf318ce7f2911192338df7cf585d8965508) (08b3eaf31)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/2c4101f236ec2914b81b2843b7b4cd6ffdd7b3c4) (2c4101f23)
+
+### My changes
+
+#### Frontend: 1 commit
+
+- Give the mobile volume control a thick bar with step buttons ([7dbdef8](https://github.com/jrhubott/music-assistant-frontend/commit/7dbdef86ab1d6aa88caf94846e2dce6a0ee4c47f))
+
+### Upstream changes
+
+#### Frontend: 3 commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/7664906902ab...2c4101f236ec))
+
+- Ask before signing in to a server that is new on this device (#3819) ([e5acfe6](https://github.com/music-assistant/frontend/commit/e5acfe6508bf77333c50635b833b5e554aa38d8e))
+- Use a saved sign-in only for the server it belongs to (#3817) ([5ec6edb](https://github.com/music-assistant/frontend/commit/5ec6edbc6e01f77bae9056dd5b62862a96d4bbfd))
+- Hide the "Known issues" button for community providers (#3818) ([2408163](https://github.com/music-assistant/frontend/commit/2408163753eee3b41c499cfef95c1662e14baaf8))
+
 ## 2.12.0.dev202612271432
 
 Built 2026-12-27 14:44 UTC from:
