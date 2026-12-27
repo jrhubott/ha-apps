@@ -1,5 +1,62 @@
 # Changelog
 
+## 2.12.0.dev202612271944
+
+Built 2026-12-27 19:52 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/7fae708d4a841648687c0c23d8c770089024dd73) (7fae708d4)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/2c4101f236ec2914b81b2843b7b4cd6ffdd7b3c4) (2c4101f23)
+
+### My changes
+
+None in this build.
+
+### Upstream changes
+
+#### Server: 56 commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/08b3eaf318ce...7fae708d4a84))
+
+- Give the AI engine more time to answer Search with AI (#9508) ([851fb9e](https://github.com/music-assistant/server/commit/851fb9eecfa784b11127db9c780d0cc62ff2cee3))
+- Fix radio stations that are slow to answer not starting (#9510) ([3596d0f](https://github.com/music-assistant/server/commit/3596d0f1fcf6ea3e1486e0d7eb85b9ad793d741b))
+- Fix Spotify podcast episodes sometimes starting partway through (#9503) ([d292092](https://github.com/music-assistant/server/commit/d2920928706f624a19e810a01c56a28a4258ed7c))
+- Fix lossless playback staying silent on some Google Cast speakers (#9488) ([d5cbbee](https://github.com/music-assistant/server/commit/d5cbbeeaef10487749a4ea5a75eccef83a1fbd79))
+- Round volume reported by Home Assistant and DLNA players (#9485) ([498c49e](https://github.com/music-assistant/server/commit/498c49eb727f0261368763bee9f9b59f92a9f4a5))
+- Reconnect a browser or app player when its user's access changes (#9501) ([43490f8](https://github.com/music-assistant/server/commit/43490f893cb018646f1754229c818ae1f5ec0de9))
+- Keep live stream now-playing info up to date on players without a position (#8908) ([e1bfcc1](https://github.com/music-assistant/server/commit/e1bfcc197490a4ac59a6fcb3d66170a3fb9ab895))
+- Keep the in-place announcement tests from timing out on a busy runner (#9505) ([4311738](https://github.com/music-assistant/server/commit/4311738a99dcf1ca8393bdf519b773e826664574))
+- Ask before a sign-in returns to homeassistant.local (#9500) ([e541644](https://github.com/music-assistant/server/commit/e5416441388febbd90c4042b2d57cd74bc5f7985))
+- Count a password sign-in attempt from the moment it starts (#9499) ([c0bd3dc](https://github.com/music-assistant/server/commit/c0bd3dcd6d64866f83c23af5e8e60d6624a40ede))
+- Let an account that plays on one player at a time take over from another player (#9458) ([2a633c6](https://github.com/music-assistant/server/commit/2a633c643476e69409230d9941acdab84f6ee8a6))
+- Play radio and live sources on the Cambridge Audio NP30 (#9361) ([40af250](https://github.com/music-assistant/server/commit/40af250f48d1e309cdd7b3b46547c3d1a3569e4e))
+- Keep a line-in on Sendspin groups without gaps while the server is briefly busy (#9486) ([fe9fc46](https://github.com/music-assistant/server/commit/fe9fc466e256314985f76c4188f46c6eeb33a9a4))
+- Make the Spotify Soloist tests independent of runner speed (#9487) ([ceb5bb5](https://github.com/music-assistant/server/commit/ceb5bb5fa57bd18ee532dcfb89efe9e2631e5894))
+- Fade the music out when you pause a Sendspin player (#9459) ([a793279](https://github.com/music-assistant/server/commit/a793279550ab4a7c6c543e6efb4351e8a68ba6a7))
+- Fix flaky Soloist stop and process close tests (#9477) ([3b41671](https://github.com/music-assistant/server/commit/3b416710e12ab5260591fef2e4dab01181626d2d))
+- Fix a short dropout at the start of Spotify tracks on a Raspberry Pi 5 (#9480) ([fcd3098](https://github.com/music-assistant/server/commit/fcd3098d37ed744dc961e50db5a2f9545d46add8))
+- Fix a Sonos on AirPlay staying silent when you unmute it right after a mute (#9482) ([df52361](https://github.com/music-assistant/server/commit/df52361a4357e10f5b9433d8268b670f89d0b2f6))
+- Shorten the delay of a line-in on Sendspin groups and let you choose it (#9476) ([a4a64e4](https://github.com/music-assistant/server/commit/a4a64e4b8e0dd0ed8afb4a9345df4fd04a56b2ec))
+- Let an administrator switch off password sign-in and open a sign-in method automatically (#9461) ([cc56310](https://github.com/music-assistant/server/commit/cc5631001a328a2f934271b1cc3aac2ef1c87380))
+- Play line-in and other live PCM sources a little sooner on Sendspin and AirPlay speakers (#9475) ([dc3bfa3](https://github.com/music-assistant/server/commit/dc3bfa3c1694734e3bc9a1e97ac9e4592d5d8c00))
+- Bump `aiosendspin` to 14.0.2 (#9472) ([304ccab](https://github.com/music-assistant/server/commit/304ccab2d504df28728cb28b5f266e8d37cfe753))
+- ⬆️ Update music-assistant-models to 1.1.278 (#9479) ([02aca04](https://github.com/music-assistant/server/commit/02aca049ae10d439421fe0644aab588aa2485352))
+- ⬆️ Update music-assistant-frontend to 2.17.419 (#9478) ([b5ad985](https://github.com/music-assistant/server/commit/b5ad9850515c76fecd227ea113b3caa401444ed7))
+- Stop logging an error when an MCP client drops its connection (#9474) ([00cb84b](https://github.com/music-assistant/server/commit/00cb84ba2374d945b6c22f8e13dc01ce39e789e4))
+- Run MCP calls as the Home Assistant user who asked, also outside the add-on (#9473) ([c57a5fa](https://github.com/music-assistant/server/commit/c57a5fa0de6963d39b8675922164fb063fba2690))
+- Show embedded covers from a WebDAV share when Verify SSL is off (#9471) ([3902fd0](https://github.com/music-assistant/server/commit/3902fd08a77a2e03cd73a7b574c1066b83cb0d26))
+- Import star ratings from Plex and OpenSubsonic (#9463) ([b9ee8b5](https://github.com/music-assistant/server/commit/b9ee8b5d981db7000b39d4624eb1d077c82aed63))
+- Play music under the questions of a Trivia game (#9469) ([07cd819](https://github.com/music-assistant/server/commit/07cd8199509d8bcfdc6a382f0ecd8227e662db6e))
+- Hide the song to guess in the Music Quiz on speaker displays (#9462) ([f8facd7](https://github.com/music-assistant/server/commit/f8facd72c5bb902bf175cb819d5884fa87772ba1))
+- Open the web app when the server's sign-in page is opened without a return address (#9470) ([fdc04a1](https://github.com/music-assistant/server/commit/fdc04a12cdba52da991ce3c08c951088ce901d63))
+- Bring WiiM speakers back as their own players after the main speaker of their set is removed (#9452) ([2e83f85](https://github.com/music-assistant/server/commit/2e83f856a7813ef69cdbea158f5b58184a15d08c))
+- Add more variety to an Endless Mix from a track with few similar tracks (#9460) ([28849cc](https://github.com/music-assistant/server/commit/28849cc20c284c84092bf199df502696c86aeb1b))
+- Let a track play to its end when Home Assistant restarts (#9445) ([a568c67](https://github.com/music-assistant/server/commit/a568c6792ca98070586a4beaedc532df126b9407))
+- Call the AI engine in one shared way from every AI feature (#9449) ([7ab674c](https://github.com/music-assistant/server/commit/7ab674cc5eb0ed78e41ae76c45c6fde95eb9d313))
+- Remove songs from a playlist one after another without waiting (#9454) ([d71cba1](https://github.com/music-assistant/server/commit/d71cba1891819147efbca93b2a2814ccd305f23a))
+- Send 24-bit audio to a player that only accepts 24-bit (#9453) ([e28bc7c](https://github.com/music-assistant/server/commit/e28bc7c42af6470902f75e6b1cccb695a581bee5))
+- Allow accounts without a password and ask for the current password on a change (#9447) ([b39f1ee](https://github.com/music-assistant/server/commit/b39f1ee1b2c9ead521a5359ada03405c661e0c48))
+- Keep an Endless Mix from one track going when its similar tracks were played recently (#9456) ([cbbd86f](https://github.com/music-assistant/server/commit/cbbd86fe395d7fb12f2992b8320c50b44bdb38e1))
+- Ask before a sign-in returns to another address on the local network (#9425) ([38661be](https://github.com/music-assistant/server/commit/38661be8701552786460605604fe20d6fac7e024))
+- …and more, see the compare link
+
 ## 2.12.0.dev202612271804
 
 Built 2026-12-27 18:31 UTC from:
