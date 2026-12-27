@@ -1,10 +1,10 @@
 {
   "edge": {
-    "frontend_sha": "5d6e861177dfe7c2decb7fdf1d6a3d439850126e",
+    "frontend_sha": "7664906902abf2d7481e5ed25be26a126de07b9c",
     "plugin_sha": "",
     "server_sha": "08b3eaf318ce7f2911192338df7cf585d8965508",
-    "tag": "2.12.0.dev202612261649",
-    "version": "2.12.0.dev202612261649"
+    "tag": "2.12.0.dev202612271432",
+    "version": "2.12.0.dev202612271432"
   },
   "stable": {
     "frontend_sha": "e17247ceba99e76cff423a60416e8d16dc905ae0",

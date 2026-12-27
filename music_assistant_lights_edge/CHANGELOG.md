@@ -1,5 +1,42 @@
 # Changelog
 
+## 2.12.0.dev202612271432
+
+Built 2026-12-27 14:44 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/08b3eaf318ce7f2911192338df7cf585d8965508) (08b3eaf31)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/7664906902abf2d7481e5ed25be26a126de07b9c) (766490690)
+
+### My changes
+
+None in this build.
+
+### Upstream changes
+
+#### Frontend: 21 commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/5d6e861177df...7664906902ab))
+
+- Sign in through the system browser in the desktop app (#3806) ([d3ffbd0](https://github.com/music-assistant/frontend/commit/d3ffbd00200795940612614d7dbb41f59b177371))
+- Make the login page follow the sign-in policy (#3803) ([44b4d5a](https://github.com/music-assistant/frontend/commit/44b4d5a82ff9c604a75c60194204ba9779a84e6a))
+- Add the sign-in policy to the Sign-in methods settings (#3802) ([ea69e06](https://github.com/music-assistant/frontend/commit/ea69e068e51acd3dc26c93a6c0b17baca87949ea))
+- Name the music setting of a Trivia game after what it does (#3808) ([2311112](https://github.com/music-assistant/frontend/commit/231111249178895c746b85af4d6a415b66cbe2a0))
+- Allow copying the version number and server details on the About page (#3809) ([0949aee](https://github.com/music-assistant/frontend/commit/0949aee6af3b269c5bc909075be3c5ffb7dbd451))
+- Don't offer an admin players outside their player filter in the group controls (#3799) ([ae77a74](https://github.com/music-assistant/frontend/commit/ae77a7433a635f4b2970909e98a341abd86a0376))
+- Make the title on detail pages selectable again (#3807) ([8095e33](https://github.com/music-assistant/frontend/commit/8095e33de6b95ad7eabc5d1d1bf0b073ba607243))
+- Return to the page you were on after signing in with Home Assistant (#3781) ([9845f92](https://github.com/music-assistant/frontend/commit/9845f9234587b44507c47627ce1067c8fa806d29))
+- Rebuild the login page with shadcn-vue components (#3801) ([96d08b3](https://github.com/music-assistant/frontend/commit/96d08b3dd0d7f2f7962a4e97c8b8b8bb3ace8847))
+- Create users who sign in without a password and manage their linked sign-ins (#3793) ([2590d3f](https://github.com/music-assistant/frontend/commit/2590d3f152e770739e80acbfa4a86e5153157f0e))
+- Move the connection logic of the login page into composables (#3797) ([fa23823](https://github.com/music-assistant/frontend/commit/fa23823c78b02ad4626e5ec89503c795d2d8b750))
+- Show dialogs at their right size in Safari and the macOS app (#3798) ([65b2e02](https://github.com/music-assistant/frontend/commit/65b2e02661b4c331e42164f269c5a5d3d00d2b8b))
+- Sign in and link with an identity provider on a plain http address (#3795) ([fe94925](https://github.com/music-assistant/frontend/commit/fe949252b8d3b1faeff05c72fae158b0d340c5b5))
+- Sign in with an identity provider in the remote app (#3794) ([bf09e79](https://github.com/music-assistant/frontend/commit/bf09e799b6be32de6263a64b8535a76088f0114b))
+- Ask for your current password when you change it on your profile (#3792) ([618db72](https://github.com/music-assistant/frontend/commit/618db72f76bb0a164917bcda40698d487aad8dbe))
+- Show why a sign-in with an identity provider failed, next to its button (#3788) ([dc0b048](https://github.com/music-assistant/frontend/commit/dc0b0486f22a51423263fdd2c45c75cbd20790e2))
+- Remove Vuetify from thumbnail cards (#3742) ([5f05bad](https://github.com/music-assistant/frontend/commit/5f05bad471f119a76adbffa305eb59c8c85e532e))
+- Replace the player settings loading overlay (#3695) ([35da72b](https://github.com/music-assistant/frontend/commit/35da72b76ef489b3963e96256e9dd6c3a5afde49))
+- Remove Vuetify from the menu icons and detail page colours (#3790) ([ad25a91](https://github.com/music-assistant/frontend/commit/ad25a91a83db95ced8d97a7439d9440134cdbaa7))
+- Migrate MediaItemImages away from Vuetify (#3743) ([d846aeb](https://github.com/music-assistant/frontend/commit/d846aebbafd95d6e7a34a5f6be061d797f1d771e))
+- Keep listing controls visible while scrolling (#3702) ([7a01c38](https://github.com/music-assistant/frontend/commit/7a01c38f7e303eb377adb0d9892159066cd20dda))
+
 ## 2.12.0.dev202612261649
 
 Built 2026-12-26 17:10 UTC from:
