@@ -1,5 +1,48 @@
 # Changelog
 
+## 2.12.0.dev202612281746
+
+Built 2026-12-28 17:56 UTC from:
+
+- server [`edge`](https://github.com/jrhubott/music-assistant-server/tree/8eeed6565d26ebb7e9cdf55a0ab9b173c86d5ffb) (8eeed6565)
+- frontend [`edge`](https://github.com/jrhubott/music-assistant-frontend/tree/781f5c2e11ae635e853572f1be9de4af39c2d7c6) (781f5c2e1)
+
+### My changes
+
+None in this build.
+
+### Upstream changes
+
+#### Server: 16 commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/7fae708d4a84...8eeed6565d26))
+
+- Sign in with a passkey (#9490) ([70092bf](https://github.com/music-assistant/server/commit/70092bf2efb6c888df59520afce42dd7491a3803))
+- Let users add passkeys to their account (#9489) ([6e294da](https://github.com/music-assistant/server/commit/6e294da21c0acba1c6b100849ddbae4e5b2ffa35))
+- ⬆️ Update music-assistant-models to 1.1.280 (#9534) ([77a593c](https://github.com/music-assistant/server/commit/77a593c35e06e47d6f3653fe16b6f8ab73c6f12b))
+- ⬆️ Update music-assistant-frontend to 2.17.421 (#9533) ([93a954f](https://github.com/music-assistant/server/commit/93a954f855afce605bb9347eacda4d65e212ae67))
+- Play 5.1 music in surround on a Sonos Beam (Gen 2) (#9498) ([69dc507](https://github.com/music-assistant/server/commit/69dc50714ab67ced77c082ca5fd679b7cea3c892))
+- Play surround music as loud as stereo music (#9507) ([b400415](https://github.com/music-assistant/server/commit/b400415824f46b1abb53d035fbd625b02ddfa665))
+- Crossfade into the next track when you skip on a Sendspin player (#9506) ([4b344e5](https://github.com/music-assistant/server/commit/4b344e5b292cf0dd0fb5624f0c7b969890e62edc))
+- Play 24-bit lossless on Chromecast Audio, Nest Hub and Samsung Cast speakers (#9519) ([1530791](https://github.com/music-assistant/server/commit/153079125d71394a53f4ae37fbddffd9b9441d21))
+- Support 5.1 in Dolby Digital Plus for players that take it in no other codec (#9497) ([c4396da](https://github.com/music-assistant/server/commit/c4396dadd877b922f2aa9b6fd2271f4654a9cdff))
+- ⬆️ Update music-assistant-models to 1.1.279 (#9525) ([afcac66](https://github.com/music-assistant/server/commit/afcac6653b39b679754ad73ed3b2f880b0ee6cbb))
+- ⬆️ Update music-assistant-frontend to 2.17.420 (#9523) ([d78a9ce](https://github.com/music-assistant/server/commit/d78a9cec44060c42ffd90612a745706c7c298acd))
+- Keep the DLNA renderer of a Sonos headphone zone off the speaker (#7901) ([d8b7170](https://github.com/music-assistant/server/commit/d8b7170c7d3ddeb15ed933917132662c460fed32))
+- Read the format a Sendspin player asks for through the library's public property (#9484) ([d993550](https://github.com/music-assistant/server/commit/d9935506f41edf0e1bcd0b020cbc538cb766c3ce))
+- Tidy up how the Sonos provider reads whether a source can be played or paused (#9483) ([dd7ff75](https://github.com/music-assistant/server/commit/dd7ff758b76166b576e982891cdaf568ec9a5b4e))
+- Update airplay-cli to v0.5.35 (#9518) ([01b8e39](https://github.com/music-assistant/server/commit/01b8e3958c89dc77bff21b1fa7dc53ff687062f1))
+- Search with AI: ask something new without waiting for the last answer (#9517) ([e0d2143](https://github.com/music-assistant/server/commit/e0d214337ca10d0f25700795cae14f30cf1bff78))
+
+#### Frontend: 8 commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/2c4101f236ec...781f5c2e11ae))
+
+- Use a lucide icon for the select mark on cards (#3826) ([29d0164](https://github.com/music-assistant/frontend/commit/29d01642e35e2834191bdc5feda6abad388d4c31))
+- Read the screen size without Vuetify (#3827) ([2e038fd](https://github.com/music-assistant/frontend/commit/2e038fd556f6195217ae0abbec7ef2f4e73551f9))
+- Split the provider settings page into smaller components (#3828) ([b7a562e](https://github.com/music-assistant/frontend/commit/b7a562efbfaa65e207d6fdf14f8b98be82f1709a))
+- Let the dev server skip the server selection (#3829) ([260836c](https://github.com/music-assistant/frontend/commit/260836c0ab060fa0495e1401bd0f59042647d709))
+- Let toasts be used while a dialog is open (#3825) ([27df50f](https://github.com/music-assistant/frontend/commit/27df50f95fcefe58d0e40c093080e309f23ea06e))
+- Show an error when music fails to start from a menu or shuffle button (#3824) ([26c1cbb](https://github.com/music-assistant/frontend/commit/26c1cbb268cedd898ab6521e6c8aae2bd1a28d7f))
+- Use shared item rows for chapters and bookmarks (#3800) ([c8fae70](https://github.com/music-assistant/frontend/commit/c8fae70176720e14b89bfb231b568ac98863f172))
+- Make the search window calmer and offer the AI search below the results (#3822) ([ac075e3](https://github.com/music-assistant/frontend/commit/ac075e3c2d019de8654213be49cfb22f057229b5))
+
 ## 2.12.0.dev202612271944
 
 Built 2026-12-27 19:52 UTC from:
