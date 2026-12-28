@@ -1,5 +1,64 @@
 # Changelog
 
+## 2.11.3.post202612280626
+
+Built 2026-12-28 06:52 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/b0348a2b11f09f73240f094278c1fbaf24cf9bc6) (b0348a2b1)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/09baf4af01b22e3621f1a899a78a5295ad225a7a) (09baf4af0)
+
+### My changes
+
+None in this build.
+
+### Upstream changes
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.3
+
+#### Server: 48 commits ([compare](https://github.com/jrhubott/music-assistant-server/compare/eb406243af76...b0348a2b11f0))
+
+- Fix radio stations that are slow to answer not starting (#9510) ([b219a61](https://github.com/music-assistant/server/commit/b219a61c03eba898622533daacf8b08ea3f55b51))
+- ⬆️ Update music-assistant-frontend to 2.17.405.post3 (#9509) ([dc9421c](https://github.com/music-assistant/server/commit/dc9421ca2b1235d547372d39334fccbd8c6fdf16))
+- Fix Spotify podcast episodes sometimes starting partway through (#9503) ([71b2690](https://github.com/music-assistant/server/commit/71b2690d9ec6153022fcf1fb905961d8b2389803))
+- Fix lossless playback staying silent on some Google Cast speakers (#9488) ([1dac66f](https://github.com/music-assistant/server/commit/1dac66f54effba5c0e812385369b7c2bbd8f0784))
+- Round volume reported by Home Assistant and DLNA players (#9485) ([6008a07](https://github.com/music-assistant/server/commit/6008a078ac292a202bf742dbc89d5c26048038d0))
+- Keep live stream now-playing info up to date on players without a position (#8908) ([50de7d4](https://github.com/music-assistant/server/commit/50de7d4a7f07367666b399cc74f050a055d702d4))
+- Reconnect a browser or app player when its user's access changes (#9501) ([d06043e](https://github.com/music-assistant/server/commit/d06043e58c9983d057723314595c1f19cad04c8e))
+- Count a password sign-in attempt from the moment it starts (#9499) ([69d468c](https://github.com/music-assistant/server/commit/69d468c6cedfc1279e93541d835dd914663efc2c))
+- Fix a short dropout at the start of Spotify tracks on a Raspberry Pi 5 (#9480) ([7fcbe72](https://github.com/music-assistant/server/commit/7fcbe728a772ab1cddbc60a000b750d6329e72f9))
+- Show embedded covers from a WebDAV share when Verify SSL is off (#9471) ([e2f5d66](https://github.com/music-assistant/server/commit/e2f5d6657125a68f2baba67b1db5e4b995b4d306))
+- Bring WiiM speakers back as their own players after the main speaker of their set is removed (#9452) ([ae78862](https://github.com/music-assistant/server/commit/ae78862f5bfcc1b62be27f882a3742192a5cac64))
+- Send 24-bit audio to a player that only accepts 24-bit (#9453) ([c1178fa](https://github.com/music-assistant/server/commit/c1178fa446fde96370b5a6bfb6d0fd85e5884e25))
+- Keep an Endless Mix from one track going when its similar tracks were played recently (#9456) ([488a2fe](https://github.com/music-assistant/server/commit/488a2fed83c7a8b0bc06d5b41e333560afa96439))
+- Keep the Spotify app's volume in step when you change one speaker of a group (#9433) ([f91370d](https://github.com/music-assistant/server/commit/f91370d0125ddc9e106345ef13950fe0a5593ecf))
+- Avoid unnecessary lookups after a restart or when a music service was down (#9442) ([733fd16](https://github.com/music-assistant/server/commit/733fd16826866ca4ea69fbfa52a4a6863aa9ca2a))
+- Fix Plexamp draining the phone battery while it controls a Plex Connect player (#9432) ([5f08559](https://github.com/music-assistant/server/commit/5f08559cdaf68949d10171dfdae16852da936d1e))
+- Stop WLED Audio Sync repeating the last frame when frames stop coming (#9405) ([c97cca4](https://github.com/music-assistant/server/commit/c97cca4fb229f556ce28488ffa81fee17cb2da68))
+- Declare get_playback_locks for the type checker (#9429) ([77611a7](https://github.com/music-assistant/server/commit/77611a72d897b81b1e0cf802592366dac31bd08a))
+- Fix QQ Music recommendation rows failing once they are cached (#9404) ([d8e71ab](https://github.com/music-assistant/server/commit/d8e71ab252b06dcaa220f4e421a52836f618958e))
+- Bring a Sonos Port back into its AirPlay group after a network outage (#9438) ([77269c5](https://github.com/music-assistant/server/commit/77269c5249adb47dc10331363031908c1afaade8))
+- Show accented and non-Latin characters correctly on UPnP/DLNA players (#9427) ([e30a4bb](https://github.com/music-assistant/server/commit/e30a4bb3e45b54d5ca874f4d924cadea343860d8))
+- Continue music after an announcement to a group that isn't playing (#9429) ([d2f37a3](https://github.com/music-assistant/server/commit/d2f37a393ab200bac74fa0232736f93d88ae0194))
+- Start the repeat of a resumed track from its beginning on Sonos (#9132) ([2d28952](https://github.com/music-assistant/server/commit/2d28952a84957f6302776c3b6f47b4e892a858d8))
+- Keep the position of a repeating track after a seek or resume (#9118) ([6191126](https://github.com/music-assistant/server/commit/6191126cb0653aaf672579da41b5e0272fbf98bf))
+- Fix clearing a like on a track or radio station played from a URL (#9423) ([01f5d6e](https://github.com/music-assistant/server/commit/01f5d6e158ed81d3bf4c1f73a497950101f07164))
+- Don't show an AirPlay Receiver as paused right after it starts (#9399) ([cddf689](https://github.com/music-assistant/server/commit/cddf68958457f37957936e86affe1a7dc6fae854))
+- Fix HEOS failing on 2GB of continuous WAV data  (#9367) ([bbb8d86](https://github.com/music-assistant/server/commit/bbb8d861e1f629a310723fe5261f5da2f0ecafbf))
+- Keep a skip when music is added to the queue right after it (#9394) ([78020f0](https://github.com/music-assistant/server/commit/78020f0b121fa467a389a7ee75b0533b714822dc))
+- Keep AirPlay speakers in their group when they briefly drop off the network (#9393) ([4faaf1a](https://github.com/music-assistant/server/commit/4faaf1a1a3039e6c80fcc773a8b6bf843b048987))
+- Sync the library of streaming services once a day instead of twice (#9346) ([9b36ef7](https://github.com/music-assistant/server/commit/9b36ef7c1015700f0bb5a820aa3cc38249cbe756))
+- YouTube Music: pace every request of a library sync (#9392) ([1feadb2](https://github.com/music-assistant/server/commit/1feadb2554edc17d873ddad34c5cdbb64edf16fe))
+- Skip an unchanged library sync again when the same item keeps failing (#9389) ([f4e17e7](https://github.com/music-assistant/server/commit/f4e17e7a179a32c1d8786126b319a73299e631f6))
+- Show an external source when another app plays to a Sonos speaker (#9385) ([8159bce](https://github.com/music-assistant/server/commit/8159bcef07f398e59063415d746d7b0602b45d74))
+- Skip the Tidal library sync when the collection did not change (#9354) ([79bcbff](https://github.com/music-assistant/server/commit/79bcbfffe6d7b689a1e9ab8c11148d31d549497b))
+- Keep a Tidal track in the library after Tidal replaced its id (#9359) ([6e47057](https://github.com/music-assistant/server/commit/6e470574113d043d12600290e6a24bca6c1de909))
+- Skip the Spotify library sync when the library did not change (#9356) ([96fd8af](https://github.com/music-assistant/server/commit/96fd8af4b29697172ee69edaa1a8699ac5677af5))
+- Skip the Qobuz library sync when the favourites did not change (#9353) ([376ab5a](https://github.com/music-assistant/server/commit/376ab5a6deddac577ebb472e69ac5c1131b16097))
+- Read only what is new from a Spotify library after a change (#9345) ([dfd5718](https://github.com/music-assistant/server/commit/dfd5718bb2eeb193a4c4b51c616e97b9d8ef6769))
+- Let every music provider skip a library sync when nothing changed (#9343) ([d9c832c](https://github.com/music-assistant/server/commit/d9c832cb84e9d9d53b2773bfe401bd9c1e10ca6f))
+- Send fewer requests to ARD Audiothek for podcast episodes (#9327) ([809e7c5](https://github.com/music-assistant/server/commit/809e7c5bf0d5e721c933ba60dab2d02894d2e5db))
+- …and more, see the compare link
+
 ## 2.11.2.post202612271804
 
 Built 2026-12-27 18:31 UTC from:
