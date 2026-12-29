@@ -7,10 +7,10 @@
     "version": "2.12.0.dev202612281746"
   },
   "stable": {
-    "frontend_sha": "09baf4af01b22e3621f1a899a78a5295ad225a7a",
+    "frontend_sha": "b2f0a313fcad49967e4e51dd3662f38719d02fb6",
     "plugin_sha": "",
     "server_sha": "b0348a2b11f09f73240f094278c1fbaf24cf9bc6",
-    "tag": "2.11.3.post202612280626",
-    "version": "2.11.3.post202612280626"
+    "tag": "2.11.3.post202612291758",
+    "version": "2.11.3.post202612291758"
   }
 }

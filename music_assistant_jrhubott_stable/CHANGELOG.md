@@ -1,5 +1,25 @@
 # Changelog
 
+## 2.11.3.post202612291758
+
+Built 2026-12-29 18:16 UTC from:
+
+- server [`stable`](https://github.com/jrhubott/music-assistant-server/tree/b0348a2b11f09f73240f094278c1fbaf24cf9bc6) (b0348a2b1)
+- frontend [`stable`](https://github.com/jrhubott/music-assistant-frontend/tree/b2f0a313fcad49967e4e51dd3662f38719d02fb6) (b2f0a313f)
+
+### My changes
+
+None in this build.
+
+### Upstream changes
+
+Upstream release notes: https://github.com/music-assistant/server/releases/tag/2.11.3
+
+#### Frontend: 2 commits ([compare](https://github.com/jrhubott/music-assistant-frontend/compare/09baf4af01b2...b2f0a313fcad))
+
+- Ask before signing in to a server that is new on this device (#3819) ([e2b69f1](https://github.com/music-assistant/frontend/commit/e2b69f1912636191b538791aab6fbb305b0c31cb))
+- Use a saved sign-in only for the server it belongs to (#3817) ([4be1b5b](https://github.com/music-assistant/frontend/commit/4be1b5be03648b4aeb9e27ebdcdbeb695bf2f883))
+
 ## 2.11.3.post202612280626
 
 Built 2026-12-28 06:52 UTC from:
